@@ -1,0 +1,233 @@
+# Cube World Thai UI Translation Table (format: 0xRVA|Original|Thai)
+# แก้ไขข้อความภาษาไทยหลังเครื่องหมาย | ตัวที่ 2 แล้วรีสตาร์ทเกมเพื่อดูผลได้ทันที
+0x42FF48|You were invited by |คุณได้รับคำเชิญจาก 
+0x4303B8|Normal Attack|โจมตีปกติ
+0x4303D8|Special Attack|โจมตีพิเศษ
+0x4303F8|Move Forward|เดินหน้า
+0x430418|Move Backward|ถอยหลัง
+0x430438|Move Left|เดินซ้าย
+0x430450|Move Right|เดินขวา
+0x430468|Jump|กระโดด
+0x430478|Dodge|กลิ้งหลบ
+0x430488|Use/Interact|ใช้/โต้ตอบ
+0x4304A8|Lamp|ตะเกียง
+0x4304B8|Ultimate Skill|สกิลอัลติ
+0x4304D8|Class Skill|สกิลอาชีพ
+0x4304F0|Walk|เดินช้า
+0x430500|Call Pet|เรียกสัตว์เลี้ยง
+0x430518|World Map|แผนที่โลก
+0x430530|Use Quick Item|ใช้ไอเทมด่วน
+0x430550|Ring Menu|เมนูวงกลม
+0x430568|Inventory|กระเป๋า
+0x430580|Multiplayer Menu|เมนูหลายคน
+0x4305A8|Crafting Menu|เมนูคราฟต์
+0x4305C8|System Menu|เมนูระบบ
+0x4305E0|Zoom In|ซูมเข้า
+0x4305F0|Zoom Out|ซูมออก
+0x430608|Unknown |ไม่ทราบ 
+0x436900|You don't have any usable items.|คุณไม่มีไอเทมที่ใช้ได้
+0x436968| XP.| XP
+0x436978|You gain |คุณได้รับ 
+0x4369B8|You reached level |คุณเลเวลอัปเป็น 
+0x437238|Reserved|สงวนไว้
+0x437250|Full|เต็ม
+0x437260|Pick up|เก็บ
+0x437350|Cancel|ยกเลิก
+0x4373B0|[Item Vendor]|[พ่อค้าไอเทม]
+0x4373D0|[Weapon Vendor]|[พ่อค้าอาวุธ]
+0x4373F0| [Armor Vendor]| [พ่อค้าชุดเกราะ]
+0x437410|[Analyzer]|[นักวิเคราะห์]
+0x437428|[Innkeeper]|[เจ้าของโรงเตี๊ยม]
+0x437440|[Archaeologist]|[นักโบราณคดี]
+0x437460|[Alchemist]|[นักเล่นแร่แปรธาตุ]
+0x437478|[Smith]|[ช่างตีเหล็ก]
+0x437488|[Carpenter]|[ช่างไม้]
+0x4374A0|[Tailor]|[ช่างตัดเสื้อ]
+0x4374B8|[Flight Master]|[ผู้คุมจุดบิน]
+0x4374D8|[Guild Receptionist]|[พนักงานกิลด์]
+0x437508|[Gem Trader]|[พ่อค้าอัญมณี]
+0x437528|[Shop Supplier]|[ผู้ส่งสินค้า]
+0x437548|[Master Sailor]|[ปรมาจารย์เดินเรือ]
+0x437568|[Master Glider]|[ปรมาจารย์ร่อนเวหา]
+0x437588|[Warrior Master]|[อาจารย์นักรบ]
+0x4375B0|[Rogue Master]|[อาจารย์โจร]
+0x4375D0|[Ranger Master]|[อาจารย์นักธนู]
+0x4375F0|[Mage Master]|[อาจารย์นักเวท]
+0x437610|LV |เลเวล 
+0x437618|Possessed |ถูกสิง 
+0x437640|Increases hang gliding speed.|เพิ่มความเร็วการร่อน
+0x437680|You can climb faster.|ปีนเร็วขึ้น
+0x4376B0|Increases sailing speed.|เพิ่มความเร็วเดินเรือ
+0x4376E8|Increases swimming speed.|เพิ่มความเร็วว่ายน้ำ
+0x437720|You consume less stamina when diving.|ใช้พลังกายน้อยลงเมื่อดำน้ำ
+0x437770|Increases riding speed.|เพิ่มความเร็วขี่สัตว์
+0x4377A0|Increases the radius of your lamp.|เพิ่มรัศมีแสงตะเกียง
+0x4377E8|RANK |ระดับ 
+0x4377F8|Warrior |นักรบ 
+0x437810|Ranger |นักธนู 
+0x437820|Mage |นักเวท 
+0x437830|Rogue |โจร 
+0x437840|Ridable|ขี่ได้
+0x4378B8| seconds| วินาที
+0x437A00|Effect lasts 10 Minutes|แสดงผลนาน 10 นาที
+0x437AD8|Singleplayer worlds...|โลกเล่นคนเดียว...
+0x437B08|Multiplayer worlds...|โลกเล่นหลายคน...
+0x437B68|You receive |คุณได้รับ 
+0x437B88| receives | ได้รับ 
+0x437BA8|Fall|ตก
+0x437BB8|Climb|ปีน
+0x437BC8|Revive|ชุบชีวิต
+0x437BD8|Throw|ขว้าง
+0x437BE8|Examine|ตรวจสอบ
+0x437C18|Talk|คุย
+0x437C28|Pet|ลูบ
+0x437C30|Interact|โต้ตอบ
+0x437C48|Open|เปิด
+0x437C58|Use|ใช้
+0x437C60|Sleep|นอน
+0x437C78|Close|ปิด
+0x437C88|Sit|นั่ง
+0x437C90|Teleport|เทเลพอร์ต
+0x437CD0|Furnace|เตาหลอม
+0x437CE0|Anvil|ทั่งตีเหล็ก
+0x437CF0|Spinning Wheel|ล้อปั่นด้าย
+0x437D10|Loom|กี่ทอผ้า
+0x437D20|Saw|เลื่อยไม้
+0x437D28|Workbench|โต๊ะช่าง
+0x437D40|Customization Bench|โต๊ะปรับแต่งอาวุธ
+0x437D68|Campfire|กองไฟ
+0x437E40| lore increased to | ความรู้เพิ่มเป็น 
+0x440AD8|Please wait...|กรุณารอสักครู่...
+0x4410E0|Back|ย้อนกลับ
+0x4410F0|Select|เลือก
+0x441100|Delete Character|ลบตัวละคร
+0x441128|Create Character|สร้างตัวละคร
+0x441180|Delete World|ลบโลก
+0x4411A0|Name|ชื่อ
+0x4411C8|Seed (must be a number)|Seed (ต้องเป็นตัวเลข)
+0x441210|Create World|สร้างโลก
+0x441250|Multiplayer Worlds...|โลกเล่นหลายคน...
+0x441672|Weapon|อาวุธ
+0x44168C|Weapon|อาวุธ
+0x4416A0|Left Ring|แหวนซ้าย
+0x4416B8|Right Ring|แหวนขวา
+0x4416D0|Neck|สร้อยคอ
+0x4416E0|Shoulder|ไหล่
+0x4416F8|Chest|เสื้อ
+0x441708|Hands|ถุงมือ
+0x441718|Feet|รองเท้า
+0x441870|COORDS |พิกัด 
+0x441888|TIME |เวลา 
+0x441900|Stealth|ซ่อนตัว
+0x441928|Block Power|พลังป้องกัน
+0x46D850|New character|ตัวละครใหม่
+0x46DE48|Face |ใบหน้า 
+0x46DE68|Haircut |ทรงผม 
+0x46DE90|Hair color|สีผม
+0x46E130|LEVEL |เลเวล 
+0x46E140|Weapon Level|ระดับอาวุธ
+0x46E160|Armor Level|ระดับชุดเกราะ
+0x46E190|HIT POINTS|พลังชีวิต
+0x46E1A8|SPELL POWER |พลังเวท 
+0x46E1C8|ATTACK POWER |พลังโจมตี 
+0x46E1E8|ARMOR|เกราะ
+0x46E1F8|RESISTANCE|ต้านทาน
+0x46E210|CRITICAL|คริติคอล
+0x46E228|HASTE|ความเร็ว
+0x46E238|REGENERATION|ฟื้นฟู
+0x46E258|MANA GENERATION|ฟื้นฟูมานา
+0x46E278|Hang Gliding Speed|ความเร็วร่อน
+0x46E2A0|Climbing Speed|ความเร็วปีน
+0x46E2C0|Sailing Speed|ความเร็วเดินเรือ
+0x46E2E0|Swimming Speed|ความเร็วว่ายน้ำ
+0x46E300|Diving Skill|ทักษะดำน้ำ
+0x46E320|Riding Speed|ความเร็วขี่สัตว์
+0x46E340|Light Radius|รัศมีแสง
+0x46E360| stam/s| พลังกาย/วิ
+0x46E5D8|Defaults|ค่าเริ่มต้น
+0x46E5EC|OK|ตกลง
+0x46E5F8|Press a key|กดปุ่มที่ต้องการ
+0x46E820|Identification|ตรวจสอบไอเทม
+0x46EA18|[25 STAMINA]|[25 พลังกาย]
+0x46EA38|HOLD |กดค้าง 
+0x46EA48|[ALL MP]|[มานาทั้งหมด]
+0x46EA60|[CHARGE]|[ชาร์จ]
+0x46EA78|Hold |กดค้าง 
+0x46EA88|[STAMINA]|[พลังกาย]
+0x46EAA0|Move + |เคลื่อนที่ + 
+0x46EAB0|Tap |แตะ 
+0x46EAC0|[100 STAMINA]|[100 พลังกาย]
+0x46EAE0|[100 MANA]|[100 มานา]
+0x46EAF8|[50 STAMINA]|[50 พลังกาย]
+0x46EB18|Call/Ride Pet|เรียก/ขี่สัตว์
+0x46ED58|Leave|ออก
+0x46ED68|Friends|เพื่อน
+0x46ED78| (host)| (โฮสต์)
+0x46ED88| (joined)| (เข้าร่วมแล้ว)
+0x46EDA0| (invited)| (เชิญแล้ว)
+0x46EDB8|uninvite|ยกเลิกเชิญ
+0x46EDD0|invite|เชิญ
+0x46EDE0|leave|ออก
+0x46EDF0|join|เข้าร่วม
+0x46F0E8|Equipment|อุปกรณ์
+0x46F100|Items|ไอเทม
+0x46F110|Ingredients|วัตถุดิบ
+0x46F128|Pets|สัตว์เลี้ยง
+0x46F138|Specials|ของพิเศษ
+0x46F150|Artifacts|อาร์ติแฟกต์
+0x46F168|Crafting: |คราฟต์: 
+0x46F180|Weapons|อาวุธ
+0x46F190|Armor|ชุดเกราะ
+0x46F1A0|Amulets|เครื่องประดับ
+0x46F1B0|Cooking|ทำอาหาร
+0x46F1C0|Alchemy|ปรุงยา
+0x46F1D0|Repair|ซ่อมแซม
+0x46F1E0|Formulas|สูตรคราฟต์
+0x46F1F8|Vendor|ร้านค้า
+0x46F578|NEW|ใหม่
+0x46F7A8|Apply|นำไปใช้
+0x46F7B8|Windowed|หน้าต่าง
+0x46F7D0|Fullscreen|เต็มจอ
+0x46F7E8|Mode|โหมด
+0x46F7F8|Resolution|ความละเอียด
+0x46F818|Refresh Rate|อัตรารีเฟรช
+0x46F838|OFF|ปิด
+0x46F840|ON|เปิด
+0x46F848|VSync|VSync
+0x46F858|Render Distance|ระยะมองเห็น
+0x46F878|FULL|เต็ม
+0x46F888|REDUCED|ลดลง
+0x46F898|CPU Usage|การใช้ CPU
+0x46F8B0|Sound FX Volume|เสียงเอฟเฟกต์
+0x46F8D0|Music Volume|เสียงเพลง
+0x46F8F0|Loop Music|เล่นเพลงวนซ้ำ
+0x46F908|Camera Speed|ความเร็วกล้อง
+0x46F928|Camera Smoothness|ความนุ่มนวลกล้อง
+0x46F950|Invert Y Axis|กลับแกน Y
+0x46F978|FPS Limit|จำกัด FPS
+0x46F990|Language|ภาษา
+0x46F9C8|Rarity|ความหายาก
+0x46FD28|Currently equipped:|ที่สวมใส่อยู่:
+0x46FFE0|Lore |ความรู้ 
+0x46FFF0|Flight point|จุดบิน
+0x470010|Distance: |ระยะทาง: 
+0x470028|Flight time: |เวลาบิน: 
+0x470048| gold| ทอง
+0x470058|Purchase for: |ซื้อในราคา: 
+0x470078|Cost: |ราคา: 
+0x4707A0|Start Game|เริ่มเกม
+0x4707B8|Continue|เล่นต่อ
+0x4707E0|Exit|ออก
+0x470A28|Controls|การควบคุม
+0x470A40|Start Menu|เมนูหลัก
+0x470A58|Exit Game|ออกจากเกม
+0x470C50|Weapon Customization|ปรับแต่งอาวุธ
+0x470C80|Upgrades |อัปเกรด 
+0x470E60|New world|โลกใหม่
+0x470E88|Explored: |สำรวจแล้ว: 
+0x470EA0|Seed: |Seed: 
+0x441898|  TEMP -|  อุณหภูมิ -
+0x4418B0|  HUM -|  ความชื้น -
+0x4418C8|  TEMP |  อุณหภูมิ 
+0x4418D8|  HUM |  ความชื้น 
+0x4418E8|  ZOOM 1:|  ซูม 1:

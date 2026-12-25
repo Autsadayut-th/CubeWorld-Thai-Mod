@@ -1,0 +1,728 @@
+# Cube World Retouch + Native DrawString Thai Table (UTF-8)
+# Format:
+#   Exact match : EX|English|Thai
+#   Prefix match: PF|EnglishPrefix|ThaiPrefix
+# แก้ไขข้อความภาษาไทยหลังเครื่องหมาย | ตัวที่ 2 แล้วรีสตาร์ทเกมเพื่อดูผลได้ทันที
+
+# --- Start Menu (Retouch & Native) ---
+EX|Start Game|เริ่มเกม
+EX|Continue|เล่นต่อ
+EX|Options|ตั้งค่า
+EX|Exit|ออก
+EX|Exit Game|ออกจากเกม
+EX|Start Menu|เมนูหลัก
+EX|Controls|การควบคุม
+EX|Back|ย้อนกลับ
+EX|Apply|นำไปใช้
+EX|Cancel|ยกเลิก
+EX|Select|เลือก
+EX|Create Character|สร้างตัวละคร
+EX|Delete Character|ลบตัวละคร
+EX|Create World|สร้างโลก
+EX|Delete World|ลบโลก
+EX|New character|ตัวละครใหม่
+EX|New world|โลกใหม่
+EX|Friends|เพื่อน
+EX|Mods|ม็อด
+
+# --- Retouch Options / Inventory / Equipment / Races ---
+EX|Borderless|ไร้ขอบ
+EX|Windowed|หน้าต่าง
+EX|Fullscreen|เต็มจอ
+EX|Light|ตะเกียง
+EX|All regions|ทุกภูมิภาค
+EX|Vampire|แวมไพร์
+EX|Werewolf|มนุษย์หมาป่า
+EX|None|ไม่มี
+EX|none|ไม่มี
+EX|No|ไม่
+EX|as stars|ตามดาว
+EX|Ridable|ขี่ได้
+
+# --- Retouch Dungeons & Biomes ---
+EX|Buried Crypt|สุสานใต้ดิน
+EX|Undead Keep|ป้อมอันเดด
+EX|Royal Castle|ปราสาทหลวง
+EX|Elven Refuge|ที่พักพิงเอลฟ์
+EX|Orc Stronghold|ป้อมออร์ค
+EX|Desert Pyramid|พีระมิดทะเลทราย
+EX|Ocean|มหาสมุทร
+
+# --- Retouch Floating Texts / Popups ---
+EX|PET LEVEL UP!|สัตว์เลี้ยงเลเวลอัป!
+EX|RED LANTERN!|ตะเกียงแดง!
+EX|QUEST COMPLETE!|เควสสำเร็จ!
+EX|DUNGEON COMPLETE!|พิชิตดันเจี้ยนสำเร็จ!
+EX|TETHER|สายใยรักษา
+EX|DEATH COMBO|คอมโบมรณะ
+EX|UNDYING|อมตะ
+EX|COMPLETE|สำเร็จ
+EX|DODGE|หลบหลีก
+EX|HOMING BARRAGE|ศรนำวิถี
+EX|BLOODBOUND|พันธสัญญาเลือด
+EX|SECOND WIND|ลมหายใจที่สอง
+EX|PROTECTED|คุ้มกัน
+EX|SMOKE BOMB|ระเบิดควัน
+
+# --- Retouch Creature Renames ---
+EX|Yellow Slime|สไลม์เหลือง
+EX|Green Slime|สไลม์เขียว
+EX|Pink Slime|สไลม์ชมพู
+EX|Blue Slime|สไลม์ฟ้า
+EX|Yellow Slimes|สไลม์เหลือง
+EX|Green Slimes|สไลม์เขียว
+EX|Pink Slimes|สไลม์ชมพู
+EX|Blue Slimes|สไลม์ฟ้า
+EX|Blue Turtle|เต่าฟ้า
+EX|Blue Turtles|เต่าฟ้า
+EX|Brown Alpaca|อัลปาก้าสีน้ำตาล
+EX|Brown Alpacas|อัลปาก้าสีน้ำตาล
+EX|Brown Cat|แมวสีน้ำตาล
+EX|Brown Cats|แมวสีน้ำตาล
+EX|White Cat|แมวสีขาว
+EX|White Cats|แมวสีขาว
+
+# --- Retouch UI Labels / Uppercase ---
+EX|SKILLS|สกิล
+EX|QUESTS|เควส
+EX|SKILL POINT|แต้มสกิล
+EX|NO SKILL POINTS LEFT|ไม่มีแต้มสกิลเหลือ
+EX|NEXT LEVEL|เลเวลถัดไป
+EX|REFUND ALL SPENT SKILL POINTS|รีเซ็ตแต้มสกิลทั้งหมด
+EX|CLICK A SKILL TO LEARN IT  -  HOVER FOR DETAILS|คลิกที่สกิลเพื่อเรียนรู้ - ชี้เมาส์เพื่อดูรายละเอียด
+EX|TRAITS TURNED OFF|ปิดความสามารถประจำเผ่าแล้ว
+EX|DONE FOR TODAY|ทำครบแล้ววันนี้
+EX|ALL DONE HERE. NEW QUESTS WAIT IN EVERY OTHER REGION.|เควสเขตนี้ครบแล้ว เควสใหม่รออยู่ในภูมิภาคอื่น
+EX|THE SAME SEED IS THE SAME WORLD, FOR ANYONE.|Seed เดียวกันจะสร้างโลกเดียวกันสำหรับทุกคน
+EX|TYPE A SEED|พิมพ์ Seed
+EX|TYPE A SEED_|พิมพ์ Seed_
+EX|THE GAME'S OWN WORLD|โลกปกติของเกม
+EX|YOU ARE HERE|คุณอยู่ที่นี่
+
+# --- Retouch Skill Tree Categories & Skills ---
+EX|General|ทั่วไป
+EX|Adventure|ผจญภัย
+EX|Race|เผ่าพันธุ์
+EX|Toughness|ความอึด
+EX|Vitality|พลังชีวิต
+EX|Endurance|ความทนทาน
+EX|Fortitude|จิตใจแข็งแกร่ง
+EX|Iron Body|ร่างเหล็ก
+EX|Iron Constitution|ร่างกายแข็งแกร่ง
+EX|Mana Flow|สายธารมานา
+EX|Mana Tide|กระแสมานา
+EX|Wellspring|บ่อน้ำมานา
+EX|Arcane Power|พลังเวทเร้นลับ
+EX|Versatility|รอบด้าน
+EX|Brutality|ความดุดัน
+EX|Lethality|ความเฉียบคม
+EX|Executioner|เพชฌฆาต
+EX|Blood Fury|โทสะเลือด
+EX|Bloodthirst|กระหายเลือด
+EX|Bloodrage|คลั่งเลือด
+EX|Blood Rush|เลือดสูบฉีด
+EX|Blood Oath|คำสาบานเลือด
+EX|Blood Pact|พันธสัญญาเลือด
+EX|Blood Drain|ดูดเลือด
+EX|Rampage|อาละวาด
+EX|Flurry|ฟันรัว
+EX|Momentum|แรงส่ง
+EX|Weapon Mastery|ชำนาญอาวุธ
+EX|Battle Drills|ฝึกฝนการรบ
+EX|Battle Hardened|กรำศึก
+EX|Warlord|จอมทัพ
+EX|Steadfast|มั่นคง
+EX|Stand Firm|ยืนหยัด
+EX|Mountain Stance|ท่ายืนขุนเขา
+EX|Bastion|ป้อมปราการ
+EX|Aegis|โล่เทพ
+EX|Last Stand|เฮือกสุดท้าย
+EX|Second Wind|ลมหายใจที่สอง
+EX|Death's Door|ปากเหวความตาย
+EX|Undying Rage|โทสะอมตะ
+EX|Undying Hunger|ความหิวอมตะ
+EX|Evasion|หลบหลีก
+EX|Nimble|คล่องแคล่ว
+EX|Wind Step|ก้าวสายลม
+EX|Hit and Run|ตีแล้วหนี
+EX|Skirmisher|นักรบกองโจร
+EX|Acrobatics|กายกรรม
+EX|Steady Aim|เล็งนิ่ง
+EX|Eagle Eye|สายตาเหยี่ยว
+EX|Eagle Sight|เนตรเหยี่ยว
+EX|Keen Eye|สายตาเฉียบคม
+EX|Killshot|ยิงสังหาร
+EX|Split Shot|ยิงแยก
+EX|Cheap Shot|โจมตีทีเผลอ
+EX|Combo Shot|ยิงคอมโบ
+EX|Dirty Tricks|เล่ห์เหลี่ยม
+EX|Sticky Fingers|มือไว
+EX|Cunning|เจ้าเล่ห์
+EX|Smoke Veil|ม่านควัน
+EX|Night Hunter|นักล่ากลางคืน
+EX|Night Walker|ผู้เดินกลางคืน
+EX|Night Shroud|เงาราตรี
+EX|Lord of the Night|จ้าวแห่งรัตติกาล
+EX|Moon Hunt|ล่าใต้แสงจันทร์
+EX|Pack Hunter|นักล่าเป็นฝูง
+EX|Alpha of the Pack|จ่าฝูง
+EX|Comradeship|มิตรภาพ
+EX|Soul Bond|สายใยวิญญาณ
+EX|Soul Siphon|ดูดกลืนวิญญาณ
+EX|Regrowth|งอกเงย
+EX|Healing Waters|สายน้ำรักษา
+EX|Combustion|เผาไหม้
+EX|Inferno|นรกเพลิง
+EX|Firestorm|พายุเพลิง
+EX|Eye of the Storm|ตาพายุ
+EX|Kindling|จุดไฟ
+EX|Pet Master|ผู้ฝึกสัตว์
+EX|Climbing|การปีน
+EX|Swimming|การว่ายน้ำ
+EX|Riding|การขี่สัตว์
+EX|Hang Gliding|การร่อน
+EX|Sailing|การเดินเรือ
+EX|Deep Delver|นักสำรวจถ้ำ
+EX|Treasure Hunter|นักล่าสมบัติ
+EX|Forager|นักเก็บของ
+EX|Haggler|นักต่อรองราคา
+EX|Scholar|ปราชญ์
+EX|Adventurer|นักผจญภัย
+EX|Item Picker|นักเก็บไอเทม
+EX|Scrappy|ใจสู้
+EX|Relentless|ไม่ลดละ
+EX|Predator|ผู้ล่า
+EX|Feral Claws|กรงเล็บสัตว์ป่า
+EX|Thick Fur|ขนหนา
+EX|Thick Blood|เลือดข้น
+EX|Wild Blood|เลือดป่า
+EX|Dragon Blood|เลือดมังกร
+EX|Trader's Blood|เลือดพ่อค้า
+EX|Pale Hide|ผิวซีด
+EX|Tough Hide|หนังเหนียว
+EX|Bone Armor|เกราะกระดูก
+EX|Bat Wings|ปีกค้างคาว
+EX|Slime Coat|เมือกสไลม์
+EX|Wet Skin|ผิวเปียกชื้น
+EX|Swamp Born|ผู้เกิดในหนองน้ำ
+EX|Bog Strength|พละกำลังหนองบึง
+EX|Bog King|ราชาหนองบึง
+EX|Tadpole's Gift|พรลูกอ๊อด
+EX|Hardened Scales|เกล็ดแข็ง
+EX|Darting Strikes|โจมตีรวดเร็ว
+EX|Ancient Arts|ศิลปะโบราณ
+EX|Timeless Grace|ความสง่างามเหนือกาลเวลา
+EX|Starlight Ward|เกราะแสงดาว
+EX|Woodland Kin|ญาติพงไพร
+EX|Forge Strength|พละกำลังเตาหลอม
+EX|King under the Mountain|ราชาใต้ขุนเขา
+EX|Rat King|ราชาหนู
+EX|Unholy Strength|พลังอธรรม
+EX|Old Grudge|ความแค้นเก่า
+EX|Hero of the People|วีรบุรุษของประชาชน
+EX|Wide Weave|ทอละเอียด
+
+# --- Retouch Class/Spec 4th Skills ---
+EX|Bloodbound Protection|พันธสัญญาเลือด
+EX|Guardian's Protection|คุ้มกันผู้พิทักษ์
+EX|Homing Barrage|ศรนำวิถี
+EX|Grappling Hook|ตะขอเกี่ยว
+EX|Infernal Tornado|ทอร์นาโดเพลิงนรก
+EX|Tether|สายใยรักษา
+EX|Death Combo|คอมโบมรณะ
+EX|Smoke Bomb|ระเบิดควัน
+EX|Water Explosion|ระเบิดน้ำ
+EX|Fire Explosion|ระเบิดไฟ
+EX|Flame Torrent|กระแสเพลิง
+EX|Mana Shield|โล่มานา
+EX|Healing Stream|สายน้ำฟื้นฟู
+
+# --- Dynamic Prefixes (exact prefix replacement keeping suffix/number intact!) ---
+PF|Requires level |ต้องการเลเวล 
+PF|Mount |ขี่ 
+PF|Light radius +|รัศมีแสง +
+PF|LVL |เลเวล 
+PF|LV |เลเวล 
+PF|LEVEL |เลเวล 
+PF|TIER |ระดับ 
+PF|Quests in |เควสใน 
+PF|You are in the seed world |คุณอยู่ในโลก Seed 
+PF|Seed |Seed 
+PF|Quest tracker size |ขนาดหน้าต่างเควส 
+PF|Quest tracker hidden: |ซ่อนหน้าต่างเควส: 
+PF|PvP can be switched again in |สลับ PvP ได้อีกครั้งใน 
+PF|You're in a fight: PvP can be turned off |กำลังต่อสู้: ปิด PvP ได้ 
+PF|This is |นี่คือ 
+PF|The wilds of |ป่ารอบ 
+PF|Today's daily dungeon: |ดันเจี้ยนประจำวัน: 
+PF|Today's daily dungeons: |ดันเจี้ยนประจำวัน: 
+PF|Elite: level |มอนชั้นยอด: เลเวล 
+PF|Defeat |กำจัด 
+PF|Clear |พิชิต 
+PF|Gather |เก็บ 
+PF|Visit |เยี่ยมชม 
+PF|Travel to |เดินทางไป 
+PF|Ride your pet for |ขี่สัตว์เลี้ยงเป็นระยะทาง 
+PF|Earn |สะสม 
+PF|Red Lantern (6 Stars)|ตะเกียงแดง (6 ดาว)
+PF|Lantern (|ตะเกียง (
+
+# --- Food / Potion / Buff / Class Tooltips ---
+EX|Class|อาชีพ
+EX|Specialization|สายอาชีพ
+EX|Warrior|นักรบ
+EX|Ranger|นักธนู
+EX|Mage|นักเวท
+EX|Rogue|โจร
+EX|HP +20%|พลังชีวิต +20%
+EX|DAMAGE +20%|ความเสียหาย +20%
+EX|ARMOR +20%|เกราะ +20%
+EX|RESISTANCE +20%|ต้านทาน +20%
+EX|A refreshing drink that helps against extreme heat.|เครื่องดื่มเย็นชื่นใจ ช่วยต้านทานความร้อนจัด
+EX|A warming drink that helps against extreme coldness.|เครื่องดื่มอุ่นร่างกาย ช่วยต้านทานความหนาวจัด
+EX|A very healthy drink that helps against toxic environments.|เครื่องดื่มบำรุงสุขภาพ ช่วยต้านทานสภาพแวดล้อมเป็นพิษ
+PF|Restores health over |ฟื้นฟูพลังชีวิตใน 
+PF|Increases damage against demons by |เพิ่มความเสียหายต่อปีศาจ 
+PF|HASTE |ความเร็ว 
+PF|CRITICAL |คริติคอล 
+PF|REGENERATION |ฟื้นฟู 
+
+# --- Retouch SKILLS & QUESTS Screen (ImGui UTF-8) ---
+EX|GENERAL|ทั่วไป
+EX|ADVENTURE|ผจญภัย
+EX|MAGE|นักเวท
+EX|WARRIOR|นักรบ
+EX|RANGER|นักธนู
+EX|ROGUE|โจร
+EX|UNDEAD|อันเดด
+EX|HUMAN|มนุษย์
+EX|ELF|เอลฟ์
+EX|ORC|ออร์ค
+EX|GOBLIN|ก็อบลิน
+EX|DWARF|คนแคระ
+EX|FROGMAN|มนุษย์กบ
+EX|LIZARDMAN|มนุษย์กิ้งก่า
+EX|VAMPIRE|แวมไพร์
+EX|WEREWOLF|มนุษย์หมาป่า
+EX|RESET|รีเซ็ต
+EX|HERE|อยู่ที่นี่
+EX|WATER MAGIC|เวทน้ำ
+EX|FIRE MAGIC|เวทไฟ
+EX|ARCANE POWER|พลังเวทเร้นลับ
+EX|MANA FLOW|สายธารมานา
+EX|MANA TIDE|กระแสมานา
+EX|WELLSPRING|บ่อน้ำมานา
+EX|TOUGHNESS|ความอึด
+EX|VITALITY|พลังชีวิต
+EX|ENDURANCE|ความทนทาน
+EX|FORTITUDE|จิตใจแข็งแกร่ง
+EX|IRON BODY|ร่างเหล็ก
+EX|CLIMBING|การปีน
+EX|SWIMMING|การว่ายน้ำ
+EX|RIDING|การขี่สัตว์
+EX|HANG GLIDING|การร่อน
+EX|SAILING|การเดินเรือ
+EX|PET MASTER|ผู้ฝึกสัตว์
+EX|CHAMPIONS: BOSSES|แชมเปี้ยน: บอส
+EX|NIGHT HUNT|ล่ากลางคืน
+EX|GATHER MATERIALS|เก็บวัตถุดิบ
+EX|MUCH STRONGER THAN YOU|แข็งแกร่งกว่าคุณมาก
+EX|MUCH WEAKER THAN YOU|อ่อนแอกว่าคุณมาก
+EX|AROUND YOUR LEVEL|ระดับใกล้เคียงกับคุณ
+EX|A LITTLE ABOVE YOU|สูงกว่าคุณเล็กน้อย
+EX|YOUR SPELLS ARE STRONGER.|เวทมนตร์ของคุณแรงขึ้น
+EX|YOUR SPELLS, INCLUDING HEALS, ARE STRONGER.|เวทมนตร์และสกิลรักษาของคุณแรงขึ้น
+EX|YOUR ATTACKS HIT HARDER.|การโจมตีของคุณแรงขึ้น
+EX|YOUR ATTACKS AND SPELLS HIT HARDER.|การโจมตีและเวทของคุณแรงขึ้น
+EX|YOUR PETS BECOME STRONGER.|สัตว์เลี้ยงของคุณแข็งแกร่งขึ้น
+EX|MORE MAXIMUM HEALTH.|เพิ่มพลังชีวิตสูงสุด
+EX|MORE ARMOR AND RESISTANCE.|เพิ่มเกราะและต้านทาน
+EX|MANA COMES BACK FASTER.|ฟื้นฟูมานาเร็วขึ้น
+EX|KILLS GIVE MORE XP.|ฆ่ามอนสเตอร์ได้ XP มากขึ้น
+EX|HEAL FASTER AND TIRE LESS.|ฟื้นฟูเร็วขึ้นและเหนื่อยน้อยลง
+EX|FASTER BOATS.|เดินเรือเร็วขึ้น
+EX|FASTER SWIMMING IN WATER.|ว่ายน้ำเร็วขึ้น
+EX|FASTER FLIGHTS WITH HANG GLIDERS.|ร่อนเร็วขึ้น
+EX|HITS HURT YOU LESS.|ได้รับความเสียหายลดลง
+EX|FALLS HURT LESS.|ความเสียหายจากการตกลดลง
+EX|EACH KILL HEALS YOU.|ฆ่ามอนสเตอร์จะฟื้นฟูพลังชีวิต
+EX|DEFEAT A BOSS IN THIS REGION TODAY.|กำจัดบอสในภูมิภาคนี้วันนี้
+EX|DEFEAT A BOSS OF THIS REGION.|กำจัดบอสของภูมิภาคนี้
+EX|TODAY'S DAILY DUNGEONS ARE DONE. NEW ONES COME TOMORROW.|ดันเจี้ยนประจำวันครบแล้ว พบกันใหม่พรุ่งนี้
+EX|CLICK A SKILL TO LEARN IT  -  HOVER FOR DETAILS  -  K, L OR ESC TO CLOSE|คลิกที่สกิลเพื่อเรียน - ชี้เพื่อดูรายละเอียด - K, L หรือ ESC เพื่อปิด
+EX|K, L OR ESC TO CLOSE|K, L หรือ ESC เพื่อปิด
+EX|F7 AND F8 SIZE THE TRACKER  -  K, L OR ESC TO CLOSE|F7/F8 ปรับขนาดหน้าต่าง - K, L หรือ ESC เพื่อปิด
+EX|1 QUEST DONE|เสร็จแล้ว 1 เควส
+PF|YOUR SPELL POWER IS INCREASED BY |พลังเวทเพิ่มขึ้น 
+PF|YOUR ATTACK AND SPELL POWER IS INCREASED BY |พลังโจมตีและเวทเพิ่มขึ้น 
+PF|YOUR HEALTH IS INCREASED BY |พลังชีวิตเพิ่มขึ้น 
+PF|YOUR HEALTH REGENERATION IS INCREASED BY |การฟื้นฟูพลังชีวิตเพิ่มขึ้น 
+PF|YOUR HEALTH REGENERATION IS REDUCED BY |การฟื้นฟูพลังชีวิตลดลง 
+PF|YOUR ARMOR AND RESISTANCE ARE REDUCED BY |เกราะและต้านทานลดลง 
+PF|THE HEALTH OF YOUR PET IS INCREASED BY |พลังชีวิตสัตว์เลี้ยงเพิ่มขึ้น 
+PF|YOUR BOAT SPEED AMOUNTS TO |ความเร็วเรือของคุณคือ 
+PF|YOUR FLYING SPEED AMOUNTS TO |ความเร็วร่อนของคุณคือ 
+PF|YOUR SWIMMING SPEED AMOUNTS TO |ความเร็วว่ายน้ำของคุณคือ 
+PF|YOUR RIDING SPEED AMOUNTS TO |ความเร็วขี่สัตว์ของคุณคือ 
+PF|YOUR CLIMBING SPEED AMOUNTS TO |ความเร็วปีนของคุณคือ 
+PF|SKILL POINTS |แต้มสกิล 
+PF|DUNGEON: |ดันเจี้ยน: 
+PF|DEFEAT |กำจัด 
+PF|CLEAR |พิชิต 
+PF|GATHER |เก็บ 
+PF|VISIT |เยี่ยมชม 
+PF|TRAVEL TO |เดินทางไป 
+PF|RIDE YOUR PET FOR |ขี่สัตว์เลี้ยง 
+PF|EARN |สะสม 
+PF|0 OF 4 DONE|เสร็จ 0 จาก 4
+PF|1 OF 4 DONE|เสร็จ 1 จาก 4
+PF|2 OF 4 DONE|เสร็จ 2 จาก 4
+PF|3 OF 4 DONE|เสร็จ 3 จาก 4
+PF|4 OF 4 DONE|เสร็จ 4 จาก 4
+PF|QUESTS DONE|เควสสำเร็จ
+PF|QUEST DONE|เควสสำเร็จ
+
+# --- Additional SKILLS/QUESTS lines from untranslated_imgui.txt & screenshots ---
+EX|SKILL POINTS|แต้มสกิล
+EX|TRACKER |ติดตามเควส 
+EX|ON|เปิด
+EX|OFF|ปิด
+EX|: MUCH STRONGER THAN YOU|: แข็งแกร่งกว่าคุณมาก
+EX|: MUCH WEAKER THAN YOU|: อ่อนแอกว่าคุณมาก
+EX|: AROUND YOUR LEVEL|: ระดับใกล้เคียงกับคุณ
+EX|: A LITTLE ABOVE YOU|: สูงกว่าคุณเล็กน้อย
+EX|DEFEAT 2 BOSSES OR MINI-BOSSES IN THIS REGION.|กำจัดบอสหรือมินิบอส 2 ตัวในภูมิภาคนี้
+EX|GATHER 6 CRAFTING MATERIALS: PLANTS, ORES, FEATHERS, CLAWS AND THE LIKE.|เก็บวัตถุดิบคราฟต์ 6 ชิ้น: พืช แร่ ขนนก กรงเล็บ ฯลฯ
+EX|DEFEAT 4 ENEMIES IN THIS REGION AT NIGHT.|กำจัดศัตรู 4 ตัวในภูมิภาคนี้ตอนกลางคืน
+PF|YOUR SPELLS, INCLUDING HEALS, ARE |เวทมนตร์และสกิลรักษาของคุณ 
+PF|YOUR ATTACKS AND SPELLS HIT |การโจมตีและเวทของคุณแรงขึ้น 
+
+# --- ImGui Tooltip Words & Full Skill Sentences (v3.4) ---
+EX|SKILLS [K]|สกิล [K]
+EX|QUESTS [L]|เควส [L]
+EX|HEALING WATERS|สายน้ำรักษา
+EX|ACROBATICS|กายกรรม
+EX|HAGGLER|นักต่อรองราคา
+EX|TREASURE HUNTER|นักล่าสมบัติ
+EX|UNHOLY STRENGTH|พลังอธรรม
+EX|UNDYING HUNGER|ความหิวอมตะ
+EX|DIVING, CLIMBING AND RUNNING DRAIN STAMINA MORE SLOWLY.|ดำน้ำ ปีน และวิ่งใช้พลังกายน้อยลง
+EX|SHOPS CHARGE YOU LESS AND PAY YOU MORE.|ร้านค้าขายถูกขึ้นและรับซื้อแพงขึ้น
+EX|MORE GOLD FROM GOLD BAGS, AND ENEMIES DROP GEAR MORE OFTEN.|ได้ทองจากถุงทองมากขึ้น และศัตรูดรอปของบ่อยขึ้น
+EX|HEAL MUCH FASTER WHEN WOUNDED.|ฟื้นฟูพลังชีวิตเร็วขึ้นมากเมื่อบาดเจ็บ
+EX|WHILE BELOW 50% HEALTH|เมื่อพลังชีวิตต่ำกว่า 50%
+EX|EVERY KILL FILLS YOU WITH UNHOLY POWER FOR A WHILE.|ทุกครั้งที่สังหารจะได้รับพลังอธรรมชั่วคราว
+EX|FOR 8 SECONDS AFTER A KILL|นาน 8 วินาทีหลังสังหาร
+EX|SPEND 10 POINTS IN GENERAL TO UNLOCK|ใช้ 10 แต้มในสายทั่วไปเพื่อปลดล็อก
+EX|SPEND 25 POINTS IN GENERAL TO UNLOCK|ใช้ 25 แต้มในสายทั่วไปเพื่อปลดล็อก
+EX|SPEND 10 POINTS IN MAGE TO UNLOCK|ใช้ 10 แต้มในสายนักเวทเพื่อปลดล็อก
+EX|SPEND 25 POINTS IN MAGE TO UNLOCK|ใช้ 25 แต้มในสายนักเวทเพื่อปลดล็อก
+EX|SPEND 10 POINTS IN WARRIOR TO UNLOCK|ใช้ 10 แต้มในสายนักรบเพื่อปลดล็อก
+EX|SPEND 25 POINTS IN WARRIOR TO UNLOCK|ใช้ 25 แต้มในสายนักรบเพื่อปลดล็อก
+EX|SPEND 10 POINTS IN RANGER TO UNLOCK|ใช้ 10 แต้มในสายนักธนูเพื่อปลดล็อก
+EX|SPEND 25 POINTS IN RANGER TO UNLOCK|ใช้ 25 แต้มในสายนักธนูเพื่อปลดล็อก
+EX|SPEND 10 POINTS IN ROGUE TO UNLOCK|ใช้ 10 แต้มในสายโจรเพื่อปลดล็อก
+EX|SPEND 25 POINTS IN ROGUE TO UNLOCK|ใช้ 25 แต้มในสายโจรเพื่อปลดล็อก
+EX|SPEND 10 POINTS IN ADVENTURE TO UNLOCK|ใช้ 10 แต้มในสายผจญภัยเพื่อปลดล็อก
+EX|SPEND 25 POINTS IN ADVENTURE TO UNLOCK|ใช้ 25 แต้มในสายผจญภัยเพื่อปลดล็อก
+EX|SPEND 10 POINTS IN UNDEAD TO UNLOCK|ใช้ 10 แต้มในสายอันเดดเพื่อปลดล็อก
+EX|SPEND 25 POINTS IN UNDEAD TO UNLOCK|ใช้ 25 แต้มในสายอันเดดเพื่อปลดล็อก
+EX|YOUR|ของคุณ
+EX|YOU|คุณ
+EX|SPELL|เวท
+EX|ATTACK|โจมตี
+EX|POWER|พลัง
+EX|IS|คือ
+EX|INCREASED|เพิ่ม
+EX|REDUCED|ลดลง
+EX|BY|ขึ้น
+EX|MANA|มานา
+EX|HEALTH|พลังชีวิต
+EX|REGENERATION|ฟื้นฟู
+EX|ARMOR|เกราะ
+EX|RESISTANCE|ต้านทาน
+EX|TAKE|รับ
+EX|LESS|น้อยลง
+EX|MORE|มากขึ้น
+EX|FALL|ตก
+EX|DAMAGE.|ความเสียหาย
+EX|THE|ของ
+EX|OF|ของ
+EX|PET|สัตว์เลี้ยง
+EX|SPEED|ความเร็ว
+EX|AMOUNTS|อยู่ที่
+EX|TO|ถึง
+EX|USE|ใช้
+EX|STAMINA.|พลังกาย
+EX|SHOPS|ร้านค้า
+EX|CHARGE|คิดราคา
+EX|LESS.|น้อยลง
+EX|PAY|จ่าย
+EX|MORE.|มากขึ้น
+EX|GOLD|ทอง
+EX|GOLD.|ทอง
+EX|BAGS|ถุง
+EX|GIVE|ให้
+EX|ENEMIES|ศัตรู
+EX|ARE|จะ
+EX|LIKELY|มีโอกาส
+EX|DROP|ดรอป
+EX|THEIR|ของตน
+EX|GEAR.|อุปกรณ์
+EX|HEAL|ฟื้นฟู
+
+# --- Item Stats, Crafting Requirements, Mouse & Soul Siphon (v3.5) ---
+PF|ARMOR |เกราะ 
+PF|RESISTANCE |ต้านทาน 
+PF|HP |พลังชีวิต 
+EX|Requires Campfire|ต้องใช้กองไฟ
+EX|Requires water|ต้องใช้น้ำ
+EX|Mouse 1|เมาส์ซ้าย
+EX|Mouse 2|เมาส์ขวา
+EX|SOUL SIPHON|ดูดกลืนวิญญาณ
+EX|EVERY KILL GIVES YOU BACK HEALTH AND MANA.|ทุกครั้งที่สังหารจะฟื้นฟูพลังชีวิตและมานา
+EX|EACH KILL HEALS|การสังหารแต่ละครั้งฟื้นฟู
+EX|EACH KILL GIVES BACK|การสังหารแต่ละครั้งคืนค่า
+EX|HEALTH.|พลังชีวิต
+EX|MANA.|มานา
+PF|LEVEL UP! You are now level |เลเวลอัป! ตอนนี้คุณเลเวล 
+
+# --- Final Retouch ImGui audit strings (from untranslated_imgui.txt) ---
+EX|DONE|เสร็จสิ้น
+EX|2 QUESTS DONE|เสร็จแล้ว 2 เควส
+EX|3 QUESTS DONE|เสร็จแล้ว 3 เควส
+EX|4 QUESTS DONE|เสร็จแล้ว 4 เควส
+EX|EACH|แต่ละ
+EX|KILL|สังหาร
+EX|HEALS|ฟื้นฟู
+EX|GIVES|ให้
+EX|BACK|คืน
+EX|BONE ARMOR|เกราะกระดูก
+EX|MORE EFFECTIVE CLIMBING ON STEEP WALLS.|ปีนกำแพงชันได้ดีขึ้น
+EX|UNDEAD TRAITS|คุณสมบัติอันเดด
+EX|WHAT YOUR RACE IS GOOD AND BAD AT, WITH NO POINTS SPENT.|จุดเด่นและจุดด้อยของเผ่าคุณ โดยไม่ต้องใช้แต้ม
+EX|REFUND|รีเซ็ต
+EX|CANCEL|ยกเลิก
+EX|CLICK TO LEARN|คลิกเพื่อเรียนรู้
+EX|BOAT|เรือ
+EX|NEEDS 5 LEVELS OF CLIMBING|ต้องการการปีนเลเวล 5
+EX|NIGHT WALKER|ผู้เดินกลางคืน
+EX|AT NIGHT YOUR AIM IS DEADLY AND YOUR WOUNDS CLOSE.|ตอนกลางคืนเล็งแม่นขึ้นและฟื้นฟูบาดแผล
+EX|AT NIGHT|ตอนกลางคืน
+EX|CRITICAL|คริติคอล
+EX|CHANCE|โอกาส
+PF|REFUND |รีเซ็ต 
+
+# --- ALL Remaining Retouch Skill Descriptions, Quests & Chat Messages (v3.6) ---
+EX|FIND THIS REGION'S MONSTERS: ONE KIND OF THEM WILL BE YOUR QUARRY.|ตามหามอนสเตอร์ในภูมิภาคนี้เพื่อล่า
+EX|EVERY KILL MAKES YOU STRIKE FASTER AND MORE CRITICALLY.|ทุกครั้งที่สังหารจะโจมตีเร็วขึ้นและติดคริติคอลมากขึ้น
+EX|WHILE YOU MOVE YOU STRIKE FASTER AND MORE CRITICALLY.|ขณะเคลื่อนที่จะโจมตีเร็วขึ้นและติดคริติคอลมากขึ้น
+EX|WITH YOUR PET OR A FRIEND NEAR, YOU STRIKE FASTER AND MORE CRITICALLY.|เมื่ออยู่ใกล้สัตว์เลี้ยงหรือเพื่อนจะโจมตีเร็วขึ้นและคริติคอลมากขึ้น
+EX|CLOSE TO DEATH, YOU STRIKE FASTER AND MORE CRITICALLY.|เมื่อใกล้ตายจะโจมตีเร็วขึ้นและคริติคอลมากขึ้น
+EX|STANDING YOUR GROUND, YOU STRIKE FASTER AND MORE CRITICALLY.|เมื่อยืนนิ่งจะโจมตีเร็วขึ้นและคริติคอลมากขึ้น
+EX|GUARDIAN'S PROTECTION BLOCKS MORE OF EACH BLOW, WITH MORE SHIELDS AROUND YOUR ALLY.|คุ้มกันผู้พิทักษ์ป้องกันแรงขึ้นและมีโล่ล้อมเพื่อนมากขึ้น
+EX|WARMED BY THE SUN, YOU HIT HARDER BY DAY.|รับพลังจากดวงอาทิตย์ โจมตีแรงขึ้นในตอนกลางวัน
+EX|HEAL FASTER, AND EVERY KILL HEALS YOU.|ฟื้นฟูเร็วขึ้น และทุกครั้งที่สังหารจะฟื้นฟูพลังชีวิต
+EX|YOU TAKE LESS OF THE DAMAGE BLOODBOUND PROTECTION PASSES TO YOU.|ลดความเสียหายที่ได้รับจากพันธสัญญาเลือด
+EX|WHILE BLOODBOUND PROTECTION LASTS, YOUR HITS HEAL YOU.|ระหว่างใช้พันธสัญญาเลือด การโจมตีจะฟื้นฟูพลังชีวิต
+EX|HIT HARDER WHILE YOUR PET OR A FRIEND FIGHTS BESIDE YOU.|โจมตีแรงขึ้นเมื่อสู้เคียงข้างสัตว์เลี้ยงหรือเพื่อน
+EX|FASTER AND TOUGHER WITH YOUR PET OR A FRIEND BESIDE YOU.|เร็วขึ้นและอึดขึ้นเมื่ออยู่ใกล้สัตว์เลี้ยงหรือเพื่อน
+EX|EVERY KILL HEALS YOU, AND YOUR WOUNDS CLOSE FAST.|ทุกครั้งที่สังหารจะฟื้นฟูพลังชีวิตและแผลหายเร็วขึ้น
+EX|DEADLY ACCURACY WHILE UNHURT.|แม่นยำถึงตายเมื่อไม่บาดเจ็บ
+EX|FASTER, HARDER ATTACKS WHILE UNHURT.|โจมตีเร็วและแรงขึ้นเมื่อไม่บาดเจ็บ
+EX|FASTER AND DEADLIER AT NIGHT.|เร็วขึ้นและอันตรายขึ้นในตอนกลางคืน
+EX|FASTER AND TOUGHER AT NIGHT.|เร็วขึ้นและอึดขึ้นในตอนกลางคืน
+EX|HIT HARDER AT NIGHT.|โจมตีแรงขึ้นในตอนกลางคืน
+EX|MORE ARMOR AND RESISTANCE AT NIGHT.|เพิ่มเกราะและต้านทานในตอนกลางคืน
+EX|HOMING BARRAGE SPLITS INTO MORE ARROWS.|ศรนำวิถีแตกออกเป็นลูกศรมากขึ้น
+EX|DEATH COMBO STRIKES MORE BLOWS.|คอมโบมรณะฟันโจมตีได้หลายครั้งขึ้น
+EX|YOUR WINGS BREAK YOUR FALLS AND SPEED YOUR FLIGHTS.|ปีกช่วยลดแรงตกและร่อนเร็วขึ้น
+EX|HEAL MUCH FASTER BETWEEN FIGHTS.|ฟื้นฟูพลังชีวิตเร็วขึ้นมากนอกการต่อสู้
+EX|YOUR INFERNAL TORNADO GROWS WIDER AND BURNS HOTTER.|ทอร์นาโดเพลิงนรกกว้างขึ้นและเผาแรงขึ้น
+EX|YOU SWIM FASTER, AND YOUR BOATS SAIL FASTER.|ว่ายน้ำและเดินเรือเร็วขึ้น
+EX|YOU SWIM FASTER AND HEAL FASTER.|ว่ายน้ำเร็วขึ้นและฟื้นฟูเร็วขึ้น
+EX|YOU CLIMB LIKE A SQUIRREL AND HEAL FASTER.|ปีนไวดุจกระรอกและฟื้นฟูเร็วขึ้น
+EX|BEING HIT DRIVES YOU TO ATTACK FASTER.|เมื่อถูกโจมตีจะทำให้โจมตีเร็วขึ้น
+EX|MORE RESISTANCE, AND YOUR MANA COMES BACK FASTER.|เพิ่มต้านทานและฟื้นฟูมานาเร็วขึ้น
+EX|A LONG STRING OF HITS MAKES YOU STRIKE FASTER.|คอมโบต่อเนื่องทำให้โจมตีเร็วขึ้น
+EX|WHILE YOU MOVE YOU STRIKE FASTER.|ขณะเคลื่อนที่จะโจมตีเร็วขึ้น
+EX|LAND CRITICAL HITS MORE OFTEN AND STRIKE FASTER.|ติดคริติคอลบ่อยขึ้นและโจมตีเร็วขึ้น
+EX|A LONG STRING OF HITS MAKES YOUR SHOTS DEADLIER.|คอมโบต่อเนื่องทำให้การยิงแรงขึ้น
+EX|A LONG STRING OF HITS MAKES YOUR FIRE DEADLIER.|คอมโบต่อเนื่องทำให้ไฟแรงขึ้น
+EX|BY DAY YOU ARE TOUGHER AND DEADLIER.|ตอนกลางวันอึดขึ้นและโจมตีแรงขึ้น
+EX|THE KICK AT THE END OF YOUR GRAPPLING HOOK HITS HARDER AND THROWS ENEMIES FARTHER.|ลูกเตะจากตะขอเกี่ยวแรงขึ้นและกระเด็นไกลขึ้น
+EX|YOUR GRAPPLING HOOK REACHES FARTHER.|ตะขอเกี่ยวพุ่งได้ไกลขึ้น
+EX|YOUR INFERNAL TORNADO DRAGS ENEMIES INTO IT AND LASTS LONGER.|ทอร์นาโดเพลิงนรกดูดศัตรูเข้ากลางและอยู่นานขึ้น
+EX|WHILE YOU MOVE YOU HIT HARDER.|ขณะเคลื่อนที่จะโจมตีแรงขึ้น
+EX|HOMING BARRAGE LASTS LONGER AND ITS SPLIT ARROWS HIT HARDER.|ศรนำวิถีอยู่นานขึ้นและลูกศรแตกตัวแรงขึ้น
+EX|EVERY KILL MAKES YOUR NEXT BLOWS HIT HARDER.|ทุกครั้งที่สังหารจะทำให้การโจมตีถัดไปแรงขึ้น
+EX|TRAINED IN EVERY ART OF WAR: YOUR ATTACKS AND SPELLS HIT HARDER.|เชี่ยวชาญศาสตร์การรบ: โจมตีและเวทแรงขึ้น
+EX|RAW STRENGTH: YOUR ATTACKS AND SPELLS HIT HARDER.|พละกำลังดิบ: โจมตีและเวทแรงขึ้น
+EX|ARMS OF THE FORGE: YOUR ATTACKS AND SPELLS HIT HARDER.|แขนจากเตาหลอม: โจมตีและเวทแรงขึ้น
+EX|CENTURIES OF PRACTICE: YOUR ATTACKS AND SPELLS HIT HARDER.|ฝึกฝนมานับศตวรรษ: โจมตีและเวทแรงขึ้น
+EX|YOUR TETHER REACHES ALLIES FARTHER AWAY AND MAKES THEM HIT HARDER.|สายใยรักษาเชื่อมได้ไกลขึ้นและเพิ่มพลังโจมตีให้เพื่อน
+EX|YOUR SMOKE BOMB SPREADS WIDER AND CHOKES HARDER.|ระเบิดควันกว้างขึ้นและรบกวนศัตรูแรงขึ้น
+EX|BEING HIT MAKES YOU HIT BACK HARDER.|เมื่อถูกโจมตีจะสวนกลับแรงขึ้น
+EX|WHILE YOU MOVE YOU HIT MUCH HARDER.|ขณะเคลื่อนที่จะโจมตีแรงขึ้นมาก
+EX|WHILE UNHURT, YOU HIT MUCH HARDER.|เมื่อไม่บาดเจ็บจะโจมตีแรงขึ้นมาก
+EX|FIGHTING BESIDE YOUR PET OR A FRIEND, YOU HIT MUCH HARDER.|สู้เคียงข้างสัตว์เลี้ยงหรือเพื่อนจะโจมตีแรงขึ้นมาก
+EX|WHILE UNHURT, YOUR ATTACKS AND SPELLS HIT MUCH HARDER.|เมื่อไม่บาดเจ็บ การโจมตีและเวทแรงขึ้นมาก
+EX|DEATH COMBO HITS ENEMIES BELOW HALF HEALTH MUCH HARDER.|คอมโบมรณะโจมตีศัตรูเลือดต่ำกว่าครึ่งแรงขึ้นมาก
+EX|BEING HIT DRIVES YOU TO STRIKE FASTER AND HARDER.|เมื่อถูกโจมตีจะทำให้โจมตีเร็วและแรงขึ้น
+EX|WHILE GUARDIAN'S PROTECTION LASTS, YOU ARE SHIELDED TOO.|ระหว่างคุ้มกันผู้พิทักษ์ คุณเองก็ได้รับโล่ด้วย
+EX|INSIDE YOUR SMOKE BOMB, BLOWS MISS YOU MORE OFTEN.|ในหมอกควัน การโจมตีศัตรูจะพลาดเป้ามากขึ้น
+EX|STRIKE FASTER AND LAND CRITICAL HITS MORE OFTEN.|โจมตีเร็วขึ้นและติดคริติคอลบ่อยขึ้น
+EX|LAND CRITICAL HITS MORE OFTEN.|ติดคริติคอลบ่อยขึ้น
+EX|GOLD BAGS GIVE MORE GOLD AND ENEMIES DROP THEIR GEAR MORE OFTEN.|ถุงทองให้ทองมากขึ้นและศัตรูดรอปของบ่อยขึ้น
+EX|EVERY KILL QUICKENS YOUR BLOWS AND SHARPENS YOUR AIM.|ทุกครั้งที่สังหารจะโจมตีเร็วและแม่นยำขึ้น
+EX|YOUR MANA GUARDS YOU: HITS DO LESS DAMAGE WHILE IT IS AT LEAST HALF FULL.|มานาคุ้มกันคุณ: ลดความเสียหายเมื่อมานาเกินครึ่ง
+EX|YOUR SHOTS HIT MUCH HARDER WHILE YOU STAND STILL.|ยืนนิ่งแล้วยิงแรงขึ้นมาก
+EX|WHILE UNHURT, YOUR AIM IS DEADLY AND YOUR HAND QUICK.|เมื่อไม่บาดเจ็บ เล็งแม่นและโจมตีเร็วขึ้น
+EX|BECOME HARDER TO KILL WHEN CLOSE TO DEATH.|อึดขึ้นมากเมื่อใกล้ตาย
+EX|MUCH STRONGER SPELLS WHILE YOUR MANA IS HIGH.|เวทแรงขึ้นมากเมื่อมานาสูง
+EX|BEING HIT MAKES YOU FASTER AND HARDER TO CATCH.|เมื่อถูกโจมตีจะเร็วขึ้นและหลบหลีกง่ายขึ้น
+EX|ENABLES PET RIDING FOR FAST TRAVELING.|ปลดล็อกการขี่สัตว์เลี้ยงเพื่อเดินทางไว
+EX|MORE MAXIMUM HEALTH AND FASTER HEALING.|เพิ่มพลังชีวิตสูงสุดและฟื้นฟูเร็วขึ้น
+EX|HIT MUCH HARDER WHILE SNEAKING.|ลอบโจมตีแรงขึ้นมาก
+EX|CRITICAL HITS ARE ALMOST CERTAIN WHILE SNEAKING.|ลอบโจมตีแทบจะติดคริติคอลเสมอ
+EX|ATTACK FASTER WHILE ON THE MOVE.|โจมตีเร็วขึ้นขณะเคลื่อนที่
+EX|GOLD BAGS GIVE MORE GOLD AND SHOPS PAY YOU MORE.|ถุงทองให้ทองมากขึ้นและร้านค้ารับซื้อแพงขึ้น
+EX|YOUR TETHER HEALS MORE.|สายใยรักษารักษาได้มากขึ้น
+EX|STANDING YOUR GROUND, YOU ARE AS HARD AS STONE.|ยืนหยัดมั่นคงแข็งแกร่งดุจศิลา
+EX|EVERY KILL SENDS YOU INTO A FURY FOR A WHILE.|ทุกครั้งที่สังหารจะเข้าสู่สภาวะคลุ้มคลั่งชั่วคราว
+EX|EVERY KILL FEEDS YOUR FLAMES FOR A WHILE.|ทุกครั้งที่สังหารจะเร่งเปลวเพลิงชั่วคราว
+EX|EVERY KILL QUICKENS YOU AND SHARPENS YOUR AIM FOR A WHILE.|ทุกครั้งที่สังหารจะเร็วขึ้นและแม่นยำขึ้นชั่วคราว
+EX|EVERY KILL SPEEDS UP YOUR BLADE FOR A WHILE.|ทุกครั้งที่สังหารจะฟันเร็วขึ้นชั่วคราว
+EX|NOW AND THEN YOU SLIP PAST A BLOW AND TAKE NO DAMAGE.|มีโอกาสหลบการโจมตีโดยไม่เสียพลังชีวิต
+EX|HITS HURT YOU LESS WHILE YOU HOLD YOUR GROUND.|รับความเสียหายน้อยลงมากเมื่อยืนนิ่ง
+EX|ENEMIES DROP THEIR GEAR MORE OFTEN AND GOLD BAGS GIVE MORE GOLD.|ศัตรูดรอปของบ่อยขึ้นและถุงทองให้ทองมากขึ้น
+EX|A BLOW THAT WOULD KILL YOU LEAVES YOU STANDING INSTEAD.|รอดตายจากการโจมตีถึงชีวิต (เหลือ HP 1)
+EX|EVERY KILL GIVES BACK SOME OF YOUR MANA.|ทุกครั้งที่สังหารจะคืนมานาบางส่วน
+EX|PvP on.|เปิด PvP แล้ว
+EX|PvP off.|ปิด PvP แล้ว
+EX|PvP can be turned off |ปิด PvP ได้ใน 
+EX|Your skill points are yours to spend again (|รีเซ็ตแต้มสกิลทั้งหมดแล้ว (
+EX|Skills reset|รีเซ็ตสกิลแล้ว
+PF|You have |คุณมี 
+PF|PvP on.|เปิด PvP แล้ว
+PF|PvP off.|ปิด PvP แล้ว
+PF|Your friend is in another world: you went to them (|เพื่อนอยู่อีกโลกหนึ่ง: กำลังย้ายไปหา (
+
+# --- Race Traits & Hotbar Badges (v3.7) ---
+EX|SHOPS CHARGE 15% LESS|ร้านค้าคิดราคาถูกลง 15%
+EX|[25 STAMINA]|[25 พลังกาย]
+EX|[50 STAMINA]|[50 พลังกาย]
+EX|[100 STAMINA]|[100 พลังกาย]
+EX|[ALL STAMINA]|[พลังกายทั้งหมด]
+PF|KILLS HEAL |ฆ่าฟื้นฟู 
+PF|SHOPS CHARGE |ร้านค้าคิดราคา
+EX|Human|มนุษย์
+EX|Elf|เอลฟ์
+EX|Dwarf|คนแคระ
+EX|Orc|ออร์ค
+EX|Goblin|ก็อบลิน
+EX|Lizard|มนุษย์กิ้งก่า
+EX|Lizardman|มนุษย์กิ้งก่า
+EX|Undead|อันเดด
+EX|Frogman|มนุษย์กบ
+EX|Gender|เพศ
+EX|Male|ชาย
+EX|Female|หญิง
+EX|Face|ใบหน้า
+EX|Haircut|ทรงผม
+EX|VSync|ซิงค์ภาพแนวตั้ง
+EX|New|ใหม่
+EX|NEW|ใหม่
+EX|CHOOSE A WORLD|เลือกโลก
+EX|WORLDS|โลกทั้งหมด
+EX|OPEN WORLD|เปิดโลก
+EX|NEW WORLD SEED|รหัสสร้างโลกใหม่
+EX|RANDOM|สุ่ม
+EX|GO|เริ่ม
+EX|MOUSE 1|เมาส์ซ้าย
+EX|MOUSE 2|เมาส์ขวา
+EX|MOUSE 3|เมาส์กลาง
+EX|SALVO|ยิงเป็นชุด
+EX|HOLD LEFT SHIFT|กด Shift ซ้ายค้างไว้
+EX|SNEAK|ย่อง
+EX|KICK|เตะ
+EX|RETREAT|ถอยหลบ
+EX|AIM|เล็ง
+EX|SHADOW SHOOTER|นักยิงเงา
+EX|[30 S]|[30 วินาที]
+EX|MOVE + MOUSE 3|เคลื่อนที่ + เมาส์กลาง
+EX|TAP MOUSE 3|แตะเมาส์กลาง
+EX|CALL/RIDE PET|เรียก/ขี่สัตว์เลี้ยง
+EX|MINIMAP SIZE|ขนาดแผนที่ย่อ
+EX|TRACKER SIZE|ขนาดหน้าต่างติดตามภารกิจ
+EX|QUEST TRACKER|ติดตามภารกิจ
+EX|PERFORATE|แทงทะลวง
+EX|INTERCEPT|สกัดกั้น
+EX|HOLD 2|กด 2 ค้างไว้
+EX|CAMOUFLAGE|พรางตัว
+EX|POISON VIAL|ขวดยาพิษ
+EX|+15% XP FROM KILLS|ค่าประสบการณ์จากการสังหาร +15%
+EX|-10% RESISTANCE|ความต้านทาน -10%
+EX|Specialization: Water Mage|สายอาชีพ: จอมเวทน้ำ
+EX|Specialization: Assassin|สายอาชีพ: นักลอบสังหาร
+EX|-8% HEALTH|พลังชีวิต -8%
+EX|+6% DAMAGE|ความเสียหาย +6%
+EX|+5% HEALTH|พลังชีวิต +5%
+EX|+6% HEALTH|พลังชีวิต +6%
+EX|CHARGED SHOT|ยิงชาร์จพลัง
+PF|DAMAGE |ความเสียหาย 
+PF|ELITE: LEVEL |มอนชั้นยอด: เลเวล 
+EX|KEEN EYE|สายตาเฉียบคม
+EX|STEADY AIM|เล็งนิ่ง
+EX|WHILE STANDING STILL|ขณะยืนนิ่ง
+EX|SPLIT SHOT|ยิงแยก
+EX|HIT|การโจมตี
+EX|SPLITS|แตก
+EX|INTO|เป็น
+EX|ARROW.|ลูกศร
+EX|ARROWS.|ลูกศร
+EX|FERAL CLAWS|กรงเล็บสัตว์ป่า
+EX|THICK FUR|ขนหนา
+
+EX|Retouch| 
+EX|AMBUSH|ซุ่มโจมตี
+EX|Specialization: Sniper|สายอาชีพ: นักแม่นปืน
+EX|FORTUNE: EARN GOLD|โชคลาภ: สะสมทอง
+EX|FORTUNE: EARN|โชคลาภ: สะสม
+EX|CLEAR|พิชิต
+EX|DEFEAT THE BOSS THAT GUARDS IT.|กำจัดบอสที่เฝ้าอยู่
+EX|DEFEAT 1 ENEMIES OF LEVEL 2 OR HIGHER IN THIS REGION (ABOVE YOUR PARTY'S BEST).|กำจัดศัตรูเลเวล 2 ขึ้นไป 1 ตัวในเขตนี้ (สูงกว่าคนเลเวลสูงสุดในปาร์ตี้)
+EX|EARN 50 GOLD, ANY WAY YOU LIKE: LOOT, GOLD BAGS, SELLING.|สะสม 50 ทองจากการเก็บของ ถุงทอง หรือขายสินค้า
+
+EX|The moon calls, and you answer. You are a werewolf.|คุณขานรับเสียงเรียกแห่งจันทร์และกลายเป็นมนุษย์หมาป่า
+EX|No enemy in reach.|ไม่มีศัตรูในระยะโจมตี
+EX|No ally in reach to aim it at.|ไม่มีพันธมิตรในระยะ
+EX|The moon rises. Your werewolf strength awakens.|จันทร์ขึ้นแล้ว พลังมนุษย์หมาป่าของคุณตื่นขึ้น
+EX|Night falls. Your vampire strength awakens.|ราตรีมาเยือน พลังแวมไพร์ของคุณตื่นขึ้น
+EX|Dawn breaks. Your strength sleeps until nightfall.|รุ่งเช้าแล้ว พลังของคุณจะพักจนถึงพลบค่ำ
+EX|Nothing in reach for the hook.|ไม่มีสิ่งใดอยู่ในระยะตะขอ
+EX|Too close for the hook.|ใกล้เกินกว่าจะใช้ตะขอ
+EX|You fell into the depths.|คุณตกลงไปในห้วงลึก
+EX|Quest tracker shown.|แสดงตัวติดตามเควสแล้ว
+EX|Identify|ตรวจสอบไอเทม
+EX|Goodbye!|ลาก่อน!
+EX|COST: |ราคา: 
+EX|Specialization: Berserker|สายอาชีพ: เบอร์เซิร์กเกอร์
+EX|Specialization: Guardian|สายอาชีพ: ผู้พิทักษ์
+EX|Specialization: Fire Mage|สายอาชีพ: จอมเวทไฟ
+EX|Specialization: Scout|สายอาชีพ: นักลาดตระเวน
+EX|Specialization: Ninja|สายอาชีพ: นินจา
+EX|Left Shift|Shift ซ้าย
+EX|Right Shift|Shift ขวา
+EX|Left Control|Ctrl ซ้าย
+EX|Right Control|Ctrl ขวา
+EX|Left Alt|Alt ซ้าย
+EX|Right Alt|Alt ขวา
+EX|Space|สเปซบาร์
+EX|Tab|แท็บ
+EX|Mouse 3|เมาส์กลาง
+EX|Mouse 4|เมาส์ปุ่ม 4
+EX|Mouse 5|เมาส์ปุ่ม 5
+EX|Unassigned|ไม่ได้ตั้งค่า
+EX|unknown|ไม่ทราบ
+EX|If you change something   the game restarts to   reload all the mods!|หากคุณเปลี่ยนการตั้งค่า เกมจะรีสตาร์ทเพื่อโหลดม็อดใหม่ทั้งหมด!
