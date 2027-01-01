@@ -1,12 +1,25 @@
 # Cube World ภาษาไทย
 
+## [v1.2.1](https://github.com/Autsadayut-th/CubeWorld-Thai-Mod/releases/tag/v1.2.1)
+
+[ตัวติดตั้งเต็ม](https://github.com/Autsadayut-th/CubeWorld-Thai-Mod/releases/download/v1.2.1/CubeWorld-Thai-Setup-v1.2.1.exe) · [แพตช์สำหรับ v1.2.0](https://github.com/Autsadayut-th/CubeWorld-Thai-Mod/releases/download/v1.2.1/ThaiMod-Patch-v1.2.1.zip)
+
+เพิ่มการจดจำชื่อไทยตอนสร้างตัวละครและขยับชื่อให้พ้นเลขเลเวลบน HUD ชื่อเก่าที่เหลือเพียง ?? อาจกู้คืนไม่ได้ หากย้ายเครื่องให้เก็บไฟล์ Mods/ThaiMod/thai_names.tsv ไปพร้อมเซฟ
+
+- **ติดตั้งใหม่** ปิดเกม เปิด CubeWorld-Thai-Setup-v1.2.1.exe เลือกโฟลเดอร์ Cube World แล้วตั้งภาษาเกมเป็น English หากใช้ R4 ให้คืนไฟล์เดิมก่อน
+- **อัปเดตจาก v1.2.0** ปิดเกม สำรอง Mods/ThaiMod.dll แล้วแตก ThaiMod-Patch-v1.2.1.zip ลงโฟลเดอร์ที่มี CubeWorld.exe
+
+**ข้อควรทราบ** รุ่นนี้ยังไม่ได้ทดสอบในเกมหรือสแกนไวรัส ตัวติดตั้งไม่มีลายเซ็นดิจิทัล DLL รุ่นเก่าเคยถูกแจ้งเตือน 2 ค่าย ยังไม่ยืนยันสาเหตุ หากระบบแจ้งเตือนให้หยุดติดตั้งและอย่าปิดระบบป้องกัน
+
+## รุ่นเดิม Universal Data R4
+
 **[ดาวน์โหลด Universal Data R4 (.zip)](https://github.com/Autsadayut-th/CubeWorld-Thai-Mod/releases/download/v1.1.0/CubeWorld-Thai-v1.1.0-Universal-Data-R4.zip)** · [ตรวจสอบ SHA-256](https://github.com/Autsadayut-th/CubeWorld-Thai-Mod/releases/download/v1.1.0/SHA256-R4.txt) · [รายละเอียดรุ่น](https://github.com/Autsadayut-th/CubeWorld-Thai-Mod/releases/tag/v1.1.0)
 
 **Windows 64 บิต · Steam · v1.1.0** ใช้ ZIP เดียวกันได้ทั้งเกมปกติ (Vanilla) และ Cube World Retouch 1.1
 
 R4 เพิ่มฟอนต์ไทยและแปลข้อความที่เกมอ่านจากพจนานุกรม เช่น ชื่อพื้นที่ ไอเทม และสกิลบางส่วน เมนู หน้าสร้างตัวละคร และข้อความที่เกมประกอบระหว่างเล่นยังมีภาษาอังกฤษ ชุดนี้ไม่มี EXE, DLL หรือสคริปต์ติดตั้ง และไม่ต้องลง CubeModLoader เพิ่มเพื่อใช้ชุดภาษา
 
-## วิธีติดตั้งหรืออัปเดต
+### วิธีติดตั้งหรืออัปเดต
 
 1. ปิดเกม ถ้าเล่นด้วย Retouch ให้ติดตั้ง Retouch 1.1 ก่อน ส่วนเกมปกติข้ามขั้นตอนลง Retouch ได้เลย
 2. ใน Steam คลิกขวาที่ **Cube World → Manage → Browse local files** เพื่อเปิดโฟลเดอร์ที่มี `cubeworld.exe`
@@ -25,13 +38,13 @@ R4 เพิ่มฟอนต์ไทยและแปลข้อควา�
 
 **เคยใช้รุ่น DLL มาก่อนหรือไม่** R4 ไม่ลบไฟล์ม็อดเดิม หากต้องการใช้เฉพาะชุดข้อมูล ให้ถอนรุ่นเดิมตามคู่มือของรุ่นนั้นก่อนลง R4
 
-## ถ้าชื่อเควสขึ้นเครื่องหมายคำถาม
+### ถ้าชื่อเควสขึ้นเครื่องหมายคำถาม
 
 ปิดเกมแล้วคัดลอกทุกอย่างจาก `Install` ทับอีกครั้ง โดยเฉพาะเมื่อเปลี่ยนจาก Vanilla มาใช้ Retouch ชุดหลักใช้ชื่อเป้าหมายบางชนิดเป็นอังกฤษเพื่อให้ตัวติดตามเควสอ่านได้ เช่น **Altar of Anion** และ **Circle of Power** ซึ่งตรวจแล้วในเซฟทดสอบ Retouch 1.1
 
 หลังเปิด Retouch พจนานุกรมยังเก็บชื่อสัตว์ 8 รายการและสกิล 2 รายการเป็นภาษาไทย แต่ยังไม่ได้ทดสอบทุกเควส หากพบปัญหา [แจ้งพร้อมภาพหน้าจอ](https://github.com/Autsadayut-th/CubeWorld-Thai-Mod/issues) และระบุว่าใช้ Vanilla หรือ Retouch รวมถึงเคยลงชุดเสริมหรือไม่
 
-## วิธีถอนการติดตั้ง
+### วิธีถอนการติดตั้ง
 
 ปิดเกม คืนไฟล์ที่สำรองไว้ไปยังตำแหน่งเดิม แล้วลบเฉพาะไฟล์ที่ R4 เพิ่มใหม่ เก็บโฟลเดอร์ `Mods` และไฟล์ม็อดอื่นไว้
 

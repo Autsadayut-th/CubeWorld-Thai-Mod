@@ -1408,7 +1408,7 @@ EX|levels of|เลเวลของ
 PF| levels of | เลเวลของ 
 EX|CHARACTER|ตัวละคร
 EX|LOOT|ของดรอป
-EX|XP|ค่าประสบการณ์
+EX|XP|XP
 EX|RED GEAR ODDS|โอกาสได้อุปกรณ์สีแดง
 EX|2X|2 เท่า
 EX|Pet %s reached level %d|สัตว์เลี้ยง %s เลเวลถึง %d แล้ว
@@ -2153,7 +2153,7 @@ EX|TRACKER: OFF|ติดตามภารกิจ ปิด
 EX|%d QUESTS DONE|สำเร็จแล้ว %d ภารกิจ
 EX|%d QUEST DONE|สำเร็จแล้ว %d ภารกิจ
 EX|THIS REGION|เขตนี้
-EX|+%d XP|ค่าประสบการณ์ +%d
+EX|+%d XP|+%d XP
 EX|%d/%d XP|ค่าประสบการณ์ %d/%d
 EX|%d / %d XP|ค่าประสบการณ์ %d / %d
 EX|LANDMARKS.|จุดสำคัญ
@@ -2419,8 +2419,8 @@ EX|DEFEAT ITS BOSS, OR DESTROY ITS DEMON|กำจัดบอสหรือท
 EX|PORTAL.|ประตูปีศาจ
 EX|DEFEAT ITS BOSS, OR DESTROY ITS|กำจัดบอสหรือทำลาย
 EX|DEMON PORTAL.|ประตูปีศาจ
-EX|%d DONE  -  BONUS FOR ALL: +%d XP  +%d GOLD|สำเร็จ %d ภารกิจ  -  โบนัสครบชุด +%d ค่าประสบการณ์ +%d ทอง
-EX|+%d XP  +%d GOLD|ค่าประสบการณ์ +%d ทอง +%d
+EX|%d DONE  -  BONUS FOR ALL: +%d XP  +%d GOLD|สำเร็จ %d ภารกิจ  -  โบนัสครบชุด +%d +%d XP ทอง
+EX|+%d XP  +%d GOLD|+%d XP ทอง +%d
 EX|+%d GOLD|ทอง +%d
 EX|DEFEAT %d ENEMIES AT NIGHT.|กำจัดศัตรู %d ตัวตอนกลางคืน
 EX|DESTROY ALL %d OF ITS STATIONS.|ทำลายสถานีทั้งหมด %d แห่ง
@@ -2937,3 +2937,62 @@ EX|%d%% of hits, taking no damage.|หลบการโจมตีได้ %d
 EX|%d hits are sure criticals.|โจมตีติดคริติคอลแน่นอน %d ครั้ง
 EX|%d%% harder on enemies below half health.|โจมตีศัตรูที่เหลือพลังชีวิตต่ำกว่าครึ่งแรงขึ้น %d%%
 EX|%d%% of it at once, once a minute.|ฟื้นทันที %d%% ได้หนึ่งครั้งต่อนาที
+
+PF|ITEMS (|ไอเทม (
+PF|SPECIALS (|ของพิเศษ (
+PF|INGREDIENTS (|วัตถุดิบ (
+PF|PETS (|สัตว์เลี้ยง (
+PF|ARTIFACTS (|วัตถุโบราณ (
+PF|EQUIPMENT (|อุปกรณ์ (
+EX|Every race now has a skill tree of its own and traits,|แต่ละเผ่ามีผังสกิล ลักษณะเฉพาะ จุดแข็ง
+EX|/skills).|หรือพิมพ์ /skills
+EX|FLYING|กำลังบิน
+EX|CLICK TO LEARN (SHIFT: UP TO MASTERY)|คลิกเพื่อเรียนรู้ (Shift เพื่ออัปจนเต็ม)
+EX|ITEMS|ไอเทม
+EX|FULL|เต็ม
+EX|strengths and a weakness: see the Dwarf tree (K or|และจุดอ่อน ดูผังสกิลคนแคระ ได้โดยกด K
+EX|Every race now has a skill tree of its own and traits, strengths and a weakness: see the Dwarf tree (K or /skills).|แต่ละเผ่ามีผังสกิล ลักษณะเฉพาะ จุดแข็งและจุดอ่อน กด K หรือพิมพ์ /skills เพื่อดูผังสกิลคนแคระ
+EX|SPEND 10 POINTS IN DWARF TO UNLOCK|ใช้ 10 แต้มในสายคนแคระ เพื่อปลดล็อก
+EX|SPEND 25 POINTS IN DWARF TO UNLOCK|ใช้ 25 แต้มในสายคนแคระ เพื่อปลดล็อก
+EX|strengths and a weakness: see the Elf tree (K or|และจุดอ่อน ดูผังสกิลเอลฟ์ ได้โดยกด K
+EX|Every race now has a skill tree of its own and traits, strengths and a weakness: see the Elf tree (K or /skills).|แต่ละเผ่ามีผังสกิล ลักษณะเฉพาะ จุดแข็งและจุดอ่อน กด K หรือพิมพ์ /skills เพื่อดูผังสกิลเอลฟ์
+EX|SPEND 10 POINTS IN ELF TO UNLOCK|ใช้ 10 แต้มในสายเอลฟ์ เพื่อปลดล็อก
+EX|SPEND 25 POINTS IN ELF TO UNLOCK|ใช้ 25 แต้มในสายเอลฟ์ เพื่อปลดล็อก
+EX|strengths and a weakness: see the Frogman tree (K or|และจุดอ่อน ดูผังสกิลมนุษย์กบ ได้โดยกด K
+EX|Every race now has a skill tree of its own and traits, strengths and a weakness: see the Frogman tree (K or /skills).|แต่ละเผ่ามีผังสกิล ลักษณะเฉพาะ จุดแข็งและจุดอ่อน กด K หรือพิมพ์ /skills เพื่อดูผังสกิลมนุษย์กบ
+EX|SPEND 10 POINTS IN FROGMAN TO UNLOCK|ใช้ 10 แต้มในสายมนุษย์กบ เพื่อปลดล็อก
+EX|SPEND 25 POINTS IN FROGMAN TO UNLOCK|ใช้ 25 แต้มในสายมนุษย์กบ เพื่อปลดล็อก
+EX|strengths and a weakness: see the Goblin tree (K or|และจุดอ่อน ดูผังสกิลก็อบลิน ได้โดยกด K
+EX|Every race now has a skill tree of its own and traits, strengths and a weakness: see the Goblin tree (K or /skills).|แต่ละเผ่ามีผังสกิล ลักษณะเฉพาะ จุดแข็งและจุดอ่อน กด K หรือพิมพ์ /skills เพื่อดูผังสกิลก็อบลิน
+EX|SPEND 10 POINTS IN GOBLIN TO UNLOCK|ใช้ 10 แต้มในสายก็อบลิน เพื่อปลดล็อก
+EX|SPEND 25 POINTS IN GOBLIN TO UNLOCK|ใช้ 25 แต้มในสายก็อบลิน เพื่อปลดล็อก
+EX|strengths and a weakness: see the Human tree (K or|และจุดอ่อน ดูผังสกิลมนุษย์ ได้โดยกด K
+EX|Every race now has a skill tree of its own and traits, strengths and a weakness: see the Human tree (K or /skills).|แต่ละเผ่ามีผังสกิล ลักษณะเฉพาะ จุดแข็งและจุดอ่อน กด K หรือพิมพ์ /skills เพื่อดูผังสกิลมนุษย์
+EX|SPEND 10 POINTS IN HUMAN TO UNLOCK|ใช้ 10 แต้มในสายมนุษย์ เพื่อปลดล็อก
+EX|SPEND 25 POINTS IN HUMAN TO UNLOCK|ใช้ 25 แต้มในสายมนุษย์ เพื่อปลดล็อก
+EX|strengths and a weakness: see the Lizard tree (K or|และจุดอ่อน ดูผังสกิลมนุษย์กิ้งก่า ได้โดยกด K
+EX|Every race now has a skill tree of its own and traits, strengths and a weakness: see the Lizard tree (K or /skills).|แต่ละเผ่ามีผังสกิล ลักษณะเฉพาะ จุดแข็งและจุดอ่อน กด K หรือพิมพ์ /skills เพื่อดูผังสกิลมนุษย์กิ้งก่า
+EX|SPEND 10 POINTS IN LIZARD TO UNLOCK|ใช้ 10 แต้มในสายมนุษย์กิ้งก่า เพื่อปลดล็อก
+EX|SPEND 25 POINTS IN LIZARD TO UNLOCK|ใช้ 25 แต้มในสายมนุษย์กิ้งก่า เพื่อปลดล็อก
+EX|strengths and a weakness: see the Lizardman tree (K or|และจุดอ่อน ดูผังสกิลมนุษย์กิ้งก่า ได้โดยกด K
+EX|Every race now has a skill tree of its own and traits, strengths and a weakness: see the Lizardman tree (K or /skills).|แต่ละเผ่ามีผังสกิล ลักษณะเฉพาะ จุดแข็งและจุดอ่อน กด K หรือพิมพ์ /skills เพื่อดูผังสกิลมนุษย์กิ้งก่า
+EX|SPEND 10 POINTS IN LIZARDMAN TO UNLOCK|ใช้ 10 แต้มในสายมนุษย์กิ้งก่า เพื่อปลดล็อก
+EX|SPEND 25 POINTS IN LIZARDMAN TO UNLOCK|ใช้ 25 แต้มในสายมนุษย์กิ้งก่า เพื่อปลดล็อก
+EX|strengths and a weakness: see the Lizard Man tree (K or|และจุดอ่อน ดูผังสกิลมนุษย์กิ้งก่า ได้โดยกด K
+EX|Every race now has a skill tree of its own and traits, strengths and a weakness: see the Lizard Man tree (K or /skills).|แต่ละเผ่ามีผังสกิล ลักษณะเฉพาะ จุดแข็งและจุดอ่อน กด K หรือพิมพ์ /skills เพื่อดูผังสกิลมนุษย์กิ้งก่า
+EX|SPEND 10 POINTS IN LIZARD MAN TO UNLOCK|ใช้ 10 แต้มในสายมนุษย์กิ้งก่า เพื่อปลดล็อก
+EX|SPEND 25 POINTS IN LIZARD MAN TO UNLOCK|ใช้ 25 แต้มในสายมนุษย์กิ้งก่า เพื่อปลดล็อก
+EX|strengths and a weakness: see the Orc tree (K or|และจุดอ่อน ดูผังสกิลออร์ค ได้โดยกด K
+EX|Every race now has a skill tree of its own and traits, strengths and a weakness: see the Orc tree (K or /skills).|แต่ละเผ่ามีผังสกิล ลักษณะเฉพาะ จุดแข็งและจุดอ่อน กด K หรือพิมพ์ /skills เพื่อดูผังสกิลออร์ค
+EX|SPEND 10 POINTS IN ORC TO UNLOCK|ใช้ 10 แต้มในสายออร์ค เพื่อปลดล็อก
+EX|SPEND 25 POINTS IN ORC TO UNLOCK|ใช้ 25 แต้มในสายออร์ค เพื่อปลดล็อก
+EX|strengths and a weakness: see the Undead tree (K or|และจุดอ่อน ดูผังสกิลอันเดด ได้โดยกด K
+EX|Every race now has a skill tree of its own and traits, strengths and a weakness: see the Undead tree (K or /skills).|แต่ละเผ่ามีผังสกิล ลักษณะเฉพาะ จุดแข็งและจุดอ่อน กด K หรือพิมพ์ /skills เพื่อดูผังสกิลอันเดด
+EX|strengths and a weakness: see the Vampire tree (K or|และจุดอ่อน ดูผังสกิลแวมไพร์ ได้โดยกด K
+EX|Every race now has a skill tree of its own and traits, strengths and a weakness: see the Vampire tree (K or /skills).|แต่ละเผ่ามีผังสกิล ลักษณะเฉพาะ จุดแข็งและจุดอ่อน กด K หรือพิมพ์ /skills เพื่อดูผังสกิลแวมไพร์
+EX|SPEND 10 POINTS IN VAMPIRE TO UNLOCK|ใช้ 10 แต้มในสายแวมไพร์ เพื่อปลดล็อก
+EX|SPEND 25 POINTS IN VAMPIRE TO UNLOCK|ใช้ 25 แต้มในสายแวมไพร์ เพื่อปลดล็อก
+EX|strengths and a weakness: see the Werewolf tree (K or|และจุดอ่อน ดูผังสกิลมนุษย์หมาป่า ได้โดยกด K
+EX|Every race now has a skill tree of its own and traits, strengths and a weakness: see the Werewolf tree (K or /skills).|แต่ละเผ่ามีผังสกิล ลักษณะเฉพาะ จุดแข็งและจุดอ่อน กด K หรือพิมพ์ /skills เพื่อดูผังสกิลมนุษย์หมาป่า
+EX|SPEND 10 POINTS IN WEREWOLF TO UNLOCK|ใช้ 10 แต้มในสายมนุษย์หมาป่า เพื่อปลดล็อก
+EX|SPEND 25 POINTS IN WEREWOLF TO UNLOCK|ใช้ 25 แต้มในสายมนุษย์หมาป่า เพื่อปลดล็อก

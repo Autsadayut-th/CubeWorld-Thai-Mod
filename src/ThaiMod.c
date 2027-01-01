@@ -340,6 +340,22 @@ static int ComparePrefixDesc(const void* a, const void* b) {
 
 static const DynEntry *g_formats[256];
 static size_t g_formatCount;
+// Consume one complete record. Never parse the tail of a truncated line.
+static int ReadTranslationLine(FILE *f, char *line, size_t cap) {
+    for (;;) {
+        size_t n = 0;
+        int ch, invalid = 0;
+        while ((ch = fgetc(f)) != EOF && ch != '\n') {
+            if (!ch || n + 1 >= cap) invalid = 1;
+            else line[n++] = (char)ch;
+        }
+        if (ferror(f) || (ch == EOF && !n)) return 0;
+        if (invalid) continue;
+        line[n] = 0;
+        return 1;
+    }
+}
+
 static void LoadRetouchTable(void) {
     FILE* f = _wfopen(g_retouchPath, L"rb");
     if (!f) {
@@ -356,10 +372,17 @@ static void LoadRetouchTable(void) {
     size_t eCap = 256, pCap = 64;
     g_exactEntries  = (DynEntry*)calloc(eCap, sizeof(DynEntry));
     g_prefixEntries = (DynEntry*)calloc(pCap, sizeof(DynEntry));
+    if (!g_exactEntries || !g_prefixEntries) {
+        free(g_exactEntries); g_exactEntries = NULL;
+        free(g_prefixEntries); g_prefixEntries = NULL;
+        free(g_dynPool); g_dynPool = NULL;
+        fclose(f);
+        return;
+    }
 
     char line[2048];
     int first = 1;
-    while (fgets(line, sizeof(line), f)) {
+    while (ReadTranslationLine(f, line, sizeof line)) {
         char* p = line;
         if (first && (unsigned char)p[0] == 0xEF && (unsigned char)p[1] == 0xBB && (unsigned char)p[2] == 0xBF) p += 3;
         first = 0;
@@ -384,8 +407,10 @@ static void LoadRetouchTable(void) {
 
         if (isPrefix) {
             if (g_prefixCount == pCap) {
+                DynEntry *next = realloc(g_prefixEntries, 2 * pCap * sizeof *next);
+                if (!next) { LogLine("[DRAW] Prefix allocation failed"); break; }
+                g_prefixEntries = next;
                 pCap *= 2;
-                g_prefixEntries = (DynEntry*)realloc(g_prefixEntries, pCap * sizeof(DynEntry));
             }
             g_prefixEntries[g_prefixCount].en = enW;
             g_prefixEntries[g_prefixCount].en_len = enLen;
@@ -395,8 +420,10 @@ static void LoadRetouchTable(void) {
             g_prefixCount++;
         } else {
             if (g_exactCount == eCap) {
+                DynEntry *next = realloc(g_exactEntries, 2 * eCap * sizeof *next);
+                if (!next) { LogLine("[DRAW] Entry allocation failed"); break; }
+                g_exactEntries = next;
                 eCap *= 2;
-                g_exactEntries = (DynEntry*)realloc(g_exactEntries, eCap * sizeof(DynEntry));
             }
             g_exactEntries[g_exactCount].en = enW;
             g_exactEntries[g_exactCount].en_len = enLen;
@@ -573,7 +600,7 @@ static void LoadSpellings(void){
     FILE *f=_wfopen(L"Mods\\ThaiMod\\player_names.txt",L"rb");
     if(!f)return;
     char line[512];
-    while(spellingCount<64 && fgets(line,sizeof line,f)){
+    while(spellingCount<64 && ReadTranslationLine(f,line,sizeof line)){
         line[strcspn(line,"\r\n")]=0;
         wchar_t *dst=spellings[spellingCount];
         const char *p=!strncmp(line,"\xef\xbb\xbf",3)?line+3:line;
@@ -592,6 +619,139 @@ static const wchar_t *OriginalSpelling(const wchar_t *s,size_t len){
         if(j==len)return name;
     }
     return NULL;
+}
+
+
+// Cube World Steam 1.0.0-1 only. Read the SDK's character name field,
+// never keyboard messages. Copy values while the game owns the widgets.
+static int NameLayout(void){
+    if(!g_base)return 0;
+    IMAGE_NT_HEADERS *nt=(void*)(g_base+((IMAGE_DOS_HEADER*)g_base)->e_lfanew);
+    return nt->FileHeader.TimeDateStamp==0x5D93AB0D && nt->OptionalHeader.SizeOfImage==0x5B7000;
+}
+static int nameReadable(const void *p,size_t n){
+    MEMORY_BASIC_INFORMATION m;
+    return p && VirtualQuery(p,&m,sizeof m)==sizeof m && m.State==MEM_COMMIT &&
+      !(m.Protect&(PAGE_GUARD|PAGE_NOACCESS)) && (uintptr_t)p-(uintptr_t)m.BaseAddress<=m.RegionSize &&
+      n<=m.RegionSize-((uintptr_t)p-(uintptr_t)m.BaseAddress);
+}
+static unsigned char *nameField(void *base,size_t at){
+    if(!base||!nameReadable(base,at+8))return NULL;
+    unsigned char *p;memcpy(&p,(unsigned char*)base+at,8);return p;
+}
+static size_t ReadCreationName(void *game,wchar_t dest[65]){
+    // Game.gui.charactername_node -> Node.text_shape -> TextShape.string.data
+    unsigned char *node=nameField(game,0x118+0x78);
+    unsigned char *shape=nameField(node,0x58);
+    if(!nameReadable(shape,0x120))return 0;
+    MsvcWStr *v=(void*)nameField(shape,0x108);
+    uintptr_t end=(uintptr_t)nameField(shape,0x110);
+    if(!v || end<=(uintptr_t)v || end-(uintptr_t)v<sizeof(*v))return 0;
+    if(!nameReadable(v,sizeof *v) || !v->size || v->size>64 || v->res<v->size)return 0;
+    const wchar_t *s=v->res>=8?v->u.ptr:v->u.buf;
+    if((v->res<8 && v->size>=8)||!nameReadable(s,2*v->size))return 0;
+    wmemcpy(dest,s,v->size);dest[v->size]=0;
+    return v->size;
+}
+
+// Only observe the character creation widget while the style panel is visible.
+// Bind a spelling to the saved name bytes and class, not to a screen position.
+static volatile LONG64 styleSeen;
+static wchar_t pendingThai[65],activeThai[17],activeRaw[17];
+static unsigned activeClass;
+static SRWLOCK spellingLock=SRWLOCK_INIT;
+static wchar_t aliasPath[MAX_PATH];
+static int ThaiChar(wchar_t c){
+    return (c>=0xe01&&c<=0xe3a)||(c>=0xe3f&&c<=0xe5b);
+}
+static int NameFits(const wchar_t *name,const wchar_t *raw,size_t n){
+    if(!n||n>16||wcslen(name)!=n)return 0;
+    int thai=0;
+    for(size_t i=0;i<n;i++){
+        if(ThaiChar(name[i]))thai=1;
+        else if(name[i]<32||name[i]>126)return 0;
+        if(raw[i]!=(name[i]&255))return 0;
+    }
+    return thai;
+}
+static void ReadAliases(const wchar_t *raw,unsigned job,wchar_t *out){
+    FILE *fp=_wfopen(aliasPath,L"rb");
+    if(!fp)return;
+    char line[256]; wchar_t name[65];
+    while(ReadTranslationLine(fp,line,sizeof line)){
+        line[strcspn(line,"\r\n")]=0;
+        char *end;
+        if(strtoul(line,&end,10)!=job||end==line||*end!='\t')continue;
+        if(MultiByteToWideChar(CP_UTF8,MB_ERR_INVALID_CHARS,end+1,-1,name,65)
+           &&NameFits(name,raw,wcslen(raw)))wcscpy(out,name);
+    }
+    fclose(fp);
+}
+static void SaveAlias(unsigned job,const wchar_t *name){
+    char bytes[100];
+    if(!WideCharToMultiByte(CP_UTF8,WC_ERR_INVALID_CHARS,name,-1,bytes,sizeof bytes,NULL,NULL))return;
+    FILE *fp=_wfopen(aliasPath,L"ab");
+    if(!fp){LogLine("[Names] Cannot persist Thai display name");return;}
+    fprintf(fp,"%u\t%s\n",job,bytes);fclose(fp);
+}
+static void NameTick(void *self,void *game){
+    (void)self;
+    static ULONGLONG nextTick,expiry;
+    ULONGLONG now=GetTickCount64();
+    if(!game||now<nextTick)return;
+    nextTick=now+50;
+    ULONGLONG seen=InterlockedCompareExchange64(&styleSeen,0,0);
+    if(seen && now-seen<200){
+        wchar_t label[65]={0};
+        size_t n=ReadCreationName(game,label);
+        if(n && n<=16){
+            wcscpy(pendingThai,label);expiry=now+60000;
+        }
+        return;
+    }
+    if(now>expiry)pendingThai[0]=0;
+    unsigned char *player=nameField(nameField(game,8),0x448);
+    if(!nameReadable(player,0x968))return;
+    unsigned job=player[0x14c];
+    wchar_t raw[17]={0},display[17]={0};
+    size_t n=0;
+    while(n<16 && player[0x958+n]){raw[n]=player[0x958+n];n++;}
+    if(!n || !job)return;
+    int confirmed=NameFits(pendingThai,raw,n);
+    if(!confirmed && activeClass==job&&!wcscmp(raw,activeRaw))return;
+    ReadAliases(raw,job,display);
+    if(confirmed){
+        if(wcscmp(display,pendingThai))SaveAlias(job,pendingThai);
+        wcscpy(display,pendingThai);pendingThai[0]=0;
+    }
+    AcquireSRWLockExclusive(&spellingLock);
+    activeClass=job;wcscpy(activeRaw,raw);wcscpy(activeThai,display);
+    ReleaseSRWLockExclusive(&spellingLock);
+}
+// Old saves store only low bytes. Never guess from printable Latin text,
+// question marks, underscores or Retouch's sanitized progress keys.
+static const wchar_t *DisplayName(const wchar_t *s,size_t n,int hud){
+    static _Thread_local wchar_t copy[17];
+    if(!s||!n||n>16)return NULL;
+    int control=0;
+    for(size_t i=0;i<n;i++)if(s[i]<32)control=1;
+    int local=0;
+    if(hud||control){
+        AcquireSRWLockShared(&spellingLock);
+        local=wcslen(activeRaw)==n && !wmemcmp(s,activeRaw,n);
+        int match=activeThai[0] && local;
+        if(match)wcscpy(copy,activeThai);
+        ReleaseSRWLockShared(&spellingLock);
+        if(match)return copy;
+    }
+    const wchar_t *manual=OriginalSpelling(s,n);
+    if(manual && (control || hud || !wmemcmp(manual,s,n)))return manual;
+    if(!control || (!hud && !local))return NULL;
+    for(size_t i=0;i<n;i++){
+        if(s[i]>0x5b||!ThaiChar(0xe00+s[i]))return NULL;
+        copy[i]=0xe00+s[i];
+    }
+    copy[n]=0;return copy;
 }
 
 // The character list may already contain a localized level prefix.
@@ -625,10 +785,12 @@ static float* HookDrawString(void* self, void* vec, MsvcWStr* text, float x, flo
         const wchar_t* s = (text->res >= 8) ? text->u.ptr : text->u.buf;
         size_t len = text->size;
         if (s) {
-            const wchar_t *original=OriginalSpelling(s,len);
+            if((len==4&&!wmemcmp(s,L"สีผม",4))||(len==10&&!wmemcmp(s,L"Hair color",10)))
+                InterlockedExchange64(&styleSeen,GetTickCount64());
+            const wchar_t *original=DisplayName(s,len,0);
             if(original || PlayerLabel(s,len)){
                 // The compact HUD name is drawn beside the level, unlike the character list.
-                if(x>=40 && x<120 && y>=0 && y<60) x+=48.0f;
+                if(x>=40 && x<128 && y>=0 && y<60) x=128.0f;
                 if(original){
                     MsvcWStr label={0};label.u.ptr=(wchar_t*)original;label.size=len;label.res=64;
                     return g_origDrawString(self,vec,&label,x,y);
@@ -963,7 +1125,7 @@ static int StatusLine(const wchar_t *line,size_t n,wchar_t *out){
         const wchar_t *spec=wcsstr(job,L" (");
         if(job>num && job-num<10 && *job==' ' && spec && spec>job+1 && line[n-1]==')' && spec+3<line+n){
             const DynEntry *a=SkillPhrase(job+1,spec-job-1),*b=SkillPhrase(spec+2,line+n-spec-3);
-            const wchar_t *name=OriginalSpelling(line,sep-line);
+            const wchar_t *name=DisplayName(line,sep-line,0);
             if(a && b && a->th_len+b->th_len<400)
                 return swprintf(out,512,L"%.*ls  -  เลเวล %.*ls %ls (%ls)",(int)(sep-line),name?name:line,(int)(job-num),num,a->th,b->th);
         }
@@ -1074,7 +1236,7 @@ static int TranslateRawUtf8(const char* s, size_t len, char* outBuf, size_t outC
     int wn = MultiByteToWideChar(CP_UTF8, 0, s, (int)len, wbuf, 511);
     if (wn <= 0) return 0;
     wbuf[wn] = L'\0';
-    const wchar_t *original=OriginalSpelling(wbuf,wn);
+    const wchar_t *original=DisplayName(wbuf,wn,0);
     if(original){
         int count=WideCharToMultiByte(CP_UTF8,0,original,wn,outBuf,(int)outCap-1,NULL,NULL);
         if(count<=0)return 0;
@@ -1293,16 +1455,16 @@ static size_t ModuleImageSize(const uint8_t* base) {
 // Retouch 1.1 uses a C string for centered labels and a UTF-8 span for outlines.
 static void (*center11)(void*,void*,uint64_t,uint32_t,const char*);
 static void (*outline11)(void*,void*,uint64_t,uint32_t,uint32_t,const char*,const char*);
-// Retouch 1.1 draws the player label at (72,18), even before progress.ini is saved.
+// Retouch 1.1 places short names at x=68 and longer names at other offsets.
 static int HudPlayer(uint64_t *pos,const char *str,size_t len,char *buf,size_t cap,size_t *size){
     float xy[2];
     memcpy(xy,pos,sizeof xy);
-    if(xy[0]!=72 || xy[1]!=18 || !len || len>256)return 0;
-    xy[0]+=48;
+    if(!(xy[0]>=48 && xy[0]<128 && xy[1]>=17 && xy[1]<=19) || !len || len>64)return 0;
+    xy[0]=128.0f;
     memcpy(pos,xy,sizeof xy);
     wchar_t w[257];
     int k=MultiByteToWideChar(CP_UTF8,0,str,(int)len,w,256);
-    const wchar_t *name=k?OriginalSpelling(w,k):NULL;
+    const wchar_t *name=k?DisplayName(w,k,1):NULL;
     int bytes=name?WideCharToMultiByte(CP_UTF8,0,name,k,buf,(int)cap-1,NULL,NULL):0;
     if(bytes>0){buf[bytes]=0;*size=bytes;}
     return 1;
@@ -1658,12 +1820,13 @@ static UiEntry* LoadUiTable(size_t* outCount, uint8_t* pool, size_t poolSize) {
 
     size_t cap = 512, cnt = 0;
     UiEntry* arr = (UiEntry*)calloc(cap, sizeof(UiEntry));
+    if (!arr) { fclose(f); return NULL; }
     uint8_t* cursor = pool;
     uint8_t* end = pool + poolSize;
 
     char line[2048];
     int first = 1;
-    while (fgets(line, sizeof(line), f)) {
+    while (ReadTranslationLine(f, line, sizeof line)) {
         char* p = line;
         if (first && (unsigned char)p[0] == 0xEF && (unsigned char)p[1] == 0xBB && (unsigned char)p[2] == 0xBF) p += 3;
         first = 0;
@@ -1700,8 +1863,10 @@ static UiEntry* LoadUiTable(size_t* outCount, uint8_t* pool, size_t poolSize) {
         }
 
         if (cnt == cap) {
+            UiEntry *next = realloc(arr, 2 * cap * sizeof *next);
+            if (!next) { LogLine("[UI] Entry allocation failed"); break; }
+            arr = next;
             cap *= 2;
-            arr = (UiEntry*)realloc(arr, cap * sizeof(UiEntry));
         }
         arr[cnt].rva = rva;
         arr[cnt].orig_check = origW;
@@ -1913,9 +2078,11 @@ static void PatchCubeModLoaderStartMenu(void) {
 
 static void ResolveModPaths(void) {
     wchar_t exeDir[MAX_PATH];
-    GetModuleFileNameW(NULL, exeDir, MAX_PATH);
+    DWORD length = GetModuleFileNameW(NULL, exeDir, MAX_PATH);
+    if (!length || length >= MAX_PATH) return;
     wchar_t* slash = wcsrchr(exeDir, L'\\');
     if (slash) *slash = L'\0';
+    _snwprintf(aliasPath,MAX_PATH-1,L"%s\\Mods\\ThaiMod\\thai_names.tsv",exeDir);aliasPath[MAX_PATH-1]=0;
     _snwprintf(g_fontPath,    MAX_PATH - 1, L"%s\\Mods\\ThaiMod\\font.ttf", exeDir); g_fontPath[MAX_PATH - 1] = L'\0';
     _snwprintf(g_logPath,     MAX_PATH - 1, L"%s\\Mods\\ThaiMod\\thai_log.txt", exeDir); g_logPath[MAX_PATH - 1] = L'\0';
     _snwprintf(g_uiPath,      MAX_PATH - 1, L"%s\\Mods\\ThaiMod\\ui_th.txt", exeDir); g_uiPath[MAX_PATH - 1] = L'\0';
@@ -1926,6 +2093,7 @@ static void ResolveModPaths(void) {
     g_fontPathA[sizeof(g_fontPathA) - 1] = '\0';
 }
 
+static GenericModVtable g_vtbl;
 static void ThaiModInitialize(void* self) {
     (void)self;
     ResolveModPaths();
@@ -1935,7 +2103,7 @@ static void ThaiModInitialize(void* self) {
     }
 
     FILE* f = _wfopen(g_logPath, L"wb");
-    if (f) { fprintf(f, "=== Cube World ThaiMod v3.9.12 + Retouch 1.1 (Full Thai + Retouch ImGui + Chat + Race Traits + ThaiRPG 3.4) ===\r\n"); fclose(f); }
+    if (f) { fprintf(f, "=== Cube World ThaiMod v1.2.1 + Retouch 1.1 (Full Thai + Retouch ImGui + Chat + Race Traits + ThaiRPG 3.4) ===\r\n"); fclose(f); }
     FILE* u = _wfopen(g_untransPath, L"wb");
     if (u) { fclose(u); }
     FILE* ui = _wfopen(g_imguiUntransPath, L"wb");
@@ -1957,6 +2125,7 @@ static void ThaiModInitialize(void* self) {
     PatchCubeModLoaderStartMenu();
 
     // 4. Load retouch_th.txt, hook BaseWidget::DrawString, Retouch ImGui font, and Retouch SKILLS/QUESTS text
+    if(NameLayout())g_vtbl.slots[4]=(void*)NameTick;
     LoadSpellings();
     LoadRetouchTable();
     InstallDrawStringHook();
@@ -1968,7 +2137,7 @@ static void ThaiModInitialize(void* self) {
     InstallRetouchTextHooks(modern);
 }
 
-static GenericModVtable g_vtbl;
+
 static ThaiModObj g_modObj;
 static int g_modInitDone = 0;
 
