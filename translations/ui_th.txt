@@ -101,6 +101,7 @@
 0x4410E0|Back|ย้อนกลับ
 0x4410F0|Select|เลือก
 0x441100|Delete Character|ลบตัวละคร
+0x441858|Create|สร้าง
 0x441128|Create Character|สร้างตัวละคร
 0x441180|Delete World|ลบโลก
 0x4411A0|Name|ชื่อ

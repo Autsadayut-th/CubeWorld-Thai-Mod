@@ -338,6 +338,8 @@ static int ComparePrefixDesc(const void* a, const void* b) {
     return wcscmp(da->en, db->en);
 }
 
+static const DynEntry *g_formats[256];
+static size_t g_formatCount;
 static void LoadRetouchTable(void) {
     FILE* f = _wfopen(g_retouchPath, L"rb");
     if (!f) {
@@ -345,7 +347,7 @@ static void LoadRetouchTable(void) {
         return;
     }
 
-    size_t poolSize = 256 * 1024;
+    size_t poolSize = 512 * 1024;
     g_dynPool = (uint8_t*)malloc(poolSize);
     if (!g_dynPool) { fclose(f); return; }
     uint8_t* cursor = g_dynPool;
@@ -408,6 +410,10 @@ static void LoadRetouchTable(void) {
 
     if (g_exactCount > 1)  qsort(g_exactEntries,  g_exactCount,  sizeof(DynEntry), CompareExactLen);
     if (g_prefixCount > 1) qsort(g_prefixEntries, g_prefixCount, sizeof(DynEntry), ComparePrefixDesc);
+    for(size_t i=0;i<g_exactCount && g_formatCount<_countof(g_formats);i++) {
+        const wchar_t *p=g_exactEntries[i].en;
+        if(wcsstr(p,L"%d")||wcsstr(p,L"%.0f"))g_formats[g_formatCount++]=g_exactEntries+i;
+    }
     LogLine("[DRAW] Loaded retouch_th.txt: %zu exact, %zu prefix entries.", g_exactCount, g_prefixCount);
 }
 
@@ -427,6 +433,81 @@ static const DynEntry* FindExact(const wchar_t* s, size_t len) {
     return NULL;
 }
 
+// Retouch names its character sections [name#class]. Read only section headers.
+// Keep exact spelling and case. Never rewrite the save or the progress file.
+static SRWLOCK nameLock=SRWLOCK_INIT;
+static wchar_t playerNames[256][65];
+static size_t playerCount;
+static FILETIME nameStamp;
+static ULONGLONG nextNameCheck;
+static void RefreshNames(void){
+    const wchar_t *path=L"Mods\\CubeWorldRetouch\\progress.ini";
+    WIN32_FILE_ATTRIBUTE_DATA info;
+    if(!GetFileAttributesExW(path,GetFileExInfoStandard,&info) ||
+       CompareFileTime(&info.ftLastWriteTime,&nameStamp)==0)return;
+    HANDLE h=CreateFileW(path,GENERIC_READ,FILE_SHARE_READ|FILE_SHARE_WRITE|FILE_SHARE_DELETE,
+                         NULL,OPEN_EXISTING,FILE_ATTRIBUTE_NORMAL,NULL);
+    if(h==INVALID_HANDLE_VALUE)return;
+    char line[512],chunk[4096];
+    DWORD got;
+    size_t used=0;
+    BOOL ok;
+    while((ok=ReadFile(h,chunk,sizeof chunk,&got,NULL)) && got){
+        for(DWORD i=0;i<got;i++){
+            char ch=chunk[i];
+            if(ch!='\n' && ch!='\r'){
+                if(used<sizeof(line)-1)line[used++]=ch;
+                continue;
+            }
+            line[used]=0;
+            if(used>=5 && line[0]=='[' && line[used-1]==']' && playerCount<256){
+                char *hash=strrchr(line,'#');
+                if(hash && hash>line+1 && hash+2==line+used-1 && hash[1]>='0' && hash[1]<='9'){
+                    wchar_t name[65];
+                    int n=MultiByteToWideChar(CP_UTF8,MB_ERR_INVALID_CHARS,line+1,(int)(hash-line-1),name,64);
+                    if(n>0){
+                        name[n]=0;
+                        size_t j=0;
+                        while(j<playerCount && wcscmp(playerNames[j],name))j++;
+                        if(j==playerCount)wcscpy(playerNames[playerCount++],name);
+                    }
+                }
+            }
+            used=0;
+        }
+    }
+    CloseHandle(h);
+    if(ok)nameStamp=info.ftLastWriteTime;
+}
+static int PlayerLabel(const wchar_t *s,size_t n){
+    if(!s || !n)return 0;
+    ULONGLONG now=GetTickCount64();
+    AcquireSRWLockShared(&nameLock);
+    if(now>=nextNameCheck){
+        ReleaseSRWLockShared(&nameLock);
+        AcquireSRWLockExclusive(&nameLock);
+        if(now>=nextNameCheck){nextNameCheck=now+3000;RefreshNames();}
+        ReleaseSRWLockExclusive(&nameLock);
+        AcquireSRWLockShared(&nameLock);
+    }
+    int found=0;
+    for(size_t i=0;i<playerCount;i++){
+        size_t len=wcslen(playerNames[i]);
+        if(len<=n && (len==n || s[len]==L':') && !wmemcmp(s,playerNames[i],len)){
+            found=1;break;
+        }
+    }
+    ReleaseSRWLockShared(&nameLock);
+    return found;
+}
+
+// Keep creature names scoped to hunts so player names are never rewritten.
+static const DynEntry *HuntTarget(const wchar_t *s,size_t len) {
+    if(!len || len>96)return NULL;
+    wchar_t key[104]=L"HUNT: ";
+    for(size_t i=0;i<len;i++)key[6+i]=(s[i]>=L'a'&&s[i]<=L'z')?s[i]-32:s[i];
+    return FindExact(key,len+6);
+}
 // Match Retouch quest descriptions before the generic prefix translations.
 static int QuestThai(const wchar_t *src,size_t len,wchar_t *out,size_t cap){
     if (!len || len>256 || cap<512) return 0;
@@ -434,6 +515,18 @@ static int QuestThai(const wchar_t *src,size_t len,wchar_t *out,size_t cap){
     while(len && (s[len-1]==L' ' || s[len-1]==L'\n'||s[len-1]==L'\r'))s[--len]=0;
     wchar_t *p=s; while(*p==L' ')p++;
     wchar_t *end=NULL; unsigned long a,b;
+    if(!_wcsnicmp(p,L"Hunt ",5) && p[5] && p[5]!=L'('){
+        const wchar_t *obj=p+5;
+        while(*obj==L' ')obj++;
+        const DynEntry *hit=HuntTarget(obj,wcslen(obj));
+        if(hit && !wcsncmp(hit->th,L"ล่า ",4))obj=hit->th+4;
+        else if(hit)return swprintf(out,cap,L"%ls",hit->th);
+        if(*obj)return swprintf(out,cap,L"ล่า%ls",obj);
+    }
+    if(!_wcsnicmp(p,L"Hunt: ",6)){
+        const DynEntry *target=HuntTarget(p+6,wcslen(p+6));
+        if(target)return swprintf(out,cap,L"%ls",target->th);
+    }
     if (!_wcsnicmp(p,L"Fortune: earn ",14))return swprintf(out,cap,L"โชคลาภ: สะสมทอง");
     if (!_wcsnicmp(p,L"Clear ",6)){
         wchar_t *colon=wcsstr(p+6,L": ");
@@ -454,6 +547,14 @@ static int QuestThai(const wchar_t *src,size_t len,wchar_t *out,size_t cap){
     }
     if(_wcsnicmp(p,L"Defeat ",7))return 0;
     a=wcstoul(p+7,&end,10); if(!a)return 0;
+    if(*end==L' ' && end[1]){
+        const wchar_t *name=end+1;
+        size_t size=wcslen(name);
+        if(name[size-1]==L'.')size--;
+        const DynEntry *target=HuntTarget(name,size);
+        if(target && !wcsncmp(target->th,L"ล่า ",4))
+            return swprintf(out,cap,L"กำจัด%ls %lu ตัว",target->th+4,a);
+    }
     if(!_wcsicmp(end,L" bosses or mini-bosses in this region."))return swprintf(out,cap,L"กำจัดบอสหรือมินิบอส %lu ตัวในเขตนี้",a);
     if(!_wcsicmp(end,L" enemies in this region at night."))return swprintf(out,cap,L"กำจัดศัตรู %lu ตัวในเขตนี้ตอนกลางคืน",a);
     if(!_wcsnicmp(end,L" enemies of level ",18)){
@@ -464,11 +565,76 @@ static int QuestThai(const wchar_t *src,size_t len,wchar_t *out,size_t cap){
     return 0;
 }
 
+// Cube World stores only the low byte of each UTF-16 character in some names.
+// Use opt-in spellings only, since those bytes alone are ambiguous.
+static wchar_t spellings[64][65];
+static size_t spellingCount;
+static void LoadSpellings(void){
+    FILE *f=_wfopen(L"Mods\\ThaiMod\\player_names.txt",L"rb");
+    if(!f)return;
+    char line[512];
+    while(spellingCount<64 && fgets(line,sizeof line,f)){
+        line[strcspn(line,"\r\n")]=0;
+        wchar_t *dst=spellings[spellingCount];
+        const char *p=!strncmp(line,"\xef\xbb\xbf",3)?line+3:line;
+        if(!*p || *p=='#' || !MultiByteToWideChar(CP_UTF8,MB_ERR_INVALID_CHARS,p,-1,dst,65))continue;
+        for(size_t j=0;dst[j];j++)if(dst[j]>=0xe01 && dst[j]<=0xe5b){spellingCount++;break;}
+    }
+    fclose(f);
+}
+static const wchar_t *OriginalSpelling(const wchar_t *s,size_t len){
+    if(!len || len>64)return NULL;
+    for(size_t i=0;i<spellingCount;i++){
+        const wchar_t *name=spellings[i];
+        if(wcslen(name)!=len)continue;
+        size_t j=0;
+        for(;j<len;j++)if(s[j]!=name[j] && s[j]!=(name[j]&255))break;
+        if(j==len)return name;
+    }
+    return NULL;
+}
+
+// The character list may already contain a localized level prefix.
+// Match the complete race/class pair so unrelated names stay untouched.
+static int CharacterRowThai(const wchar_t *s, size_t len, wchar_t out[512]) {
+    if (!len || len>256 || !wmemchr(s,L' ',len)) return 0;
+    size_t pos=0;
+    const wchar_t *prefixes[]={L"เลเวล ",L"Level ",L"LVL ",L"LV ",L"Lv. "};
+    for(size_t i=0;i<sizeof(prefixes)/sizeof(*prefixes);i++) {
+        size_t n=wcslen(prefixes[i]);
+        if(len>n && !_wcsnicmp(s,prefixes[i],n)){pos=n;break;}
+    }
+    if(!pos)return 0;
+    while(pos<len && s[pos]==L' ')pos++;
+    size_t start=pos;
+    while(pos<len && s[pos]>=L'0' && s[pos]<=L'9')pos++;
+    size_t digits=pos-start;
+    if(!digits || (pos<len && s[pos]!=L' '))return 0;
+    while(pos<len && s[pos]==L' ')pos++;
+    if(pos==len)return swprintf(out,512,L"เลเวล %.*ls",(int)digits,s+start);
+    while(len>pos && s[len-1]==L' ')len--;
+    if(pos>=len || !wmemchr(s+pos,L' ',len-pos))return 0;
+    const DynEntry *pair=FindExact(s+pos,len-pos);
+    if(!pair || digits+pair->th_len+8>=512)return 0;
+    return swprintf(out,512,L"เลเวล %.*ls %ls",(int)digits,s+start,pair->th);
+}
+
+static int TooltipThai(const wchar_t*,size_t,wchar_t*);
 static float* HookDrawString(void* self, void* vec, MsvcWStr* text, float x, float y) {
-    if (text && text->size > 0 && text->size <= 256) {
+    if (text && text->size > 0 && text->size <= 511) {
         const wchar_t* s = (text->res >= 8) ? text->u.ptr : text->u.buf;
         size_t len = text->size;
         if (s) {
+            const wchar_t *original=OriginalSpelling(s,len);
+            if(original || PlayerLabel(s,len)){
+                // The compact HUD name is drawn beside the level, unlike the character list.
+                if(x>=40 && x<120 && y>=0 && y<60) x+=48.0f;
+                if(original){
+                    MsvcWStr label={0};label.u.ptr=(wchar_t*)original;label.size=len;label.res=64;
+                    return g_origDrawString(self,vec,&label,x,y);
+                }
+                return g_origDrawString(self,vec,text,x,y);
+            }
             // Optional ItemDetails companion receives the visible label, never the save data.
             typedef void (*DetailText)(const void*,const wchar_t*,size_t,float,float);
             static DetailText observer;
@@ -497,7 +663,9 @@ static float* HookDrawString(void* self, void* vec, MsvcWStr* text, float x, flo
                 }
             }
             wchar_t quest[512];
-            int qlen=QuestThai(s,len,quest,512);
+            int qlen=CharacterRowThai(s,len,quest);
+            if(!qlen)qlen=QuestThai(s,len,quest,512);
+            if(!qlen)qlen=TooltipThai(s,len,quest);
             if(qlen>0){
                 MsvcWStr tmp={0}; tmp.u.ptr=quest; tmp.size=qlen; tmp.res=511;
                 return g_origDrawString(self,vec,&tmp,x,y);
@@ -592,6 +760,8 @@ static size_t DecodeSafePrologueLen(const uint8_t* code, size_t minBytes) {
     while (pos < minBytes && pos < 32) {
         uint8_t b0 = code[pos];
         uint8_t b1 = code[pos + 1];
+        // Retouch 1.1 outline loads its stack size before calling __chkstk.
+        if (b0==0xB8 && !memcmp(code+pos,"\xB8\x68\x14\x00\x00",5)) { pos+=5; continue; }
         // push rbx/rbp/rsi/rdi (53, 55, 56, 57) or push r12-r15 (41 54..57)
         if (b0 >= 0x50 && b0 <= 0x57) { pos += 1; continue; }
         if (b0 == 0x41 && b1 >= 0x50 && b1 <= 0x57) { pos += 2; continue; }
@@ -714,8 +884,184 @@ static void LogUntranslatedUtf8(const char* s, size_t len) {
     LeaveCriticalSection(&g_logCS);
 }
 
+
+// Match the limited Retouch placeholders as data. Never run table text as printf.
+static const wchar_t* FormatToken(const wchar_t *p) {
+    if (!wcsncmp(p,L"%.0f",4)) return p+4;
+    if (*p==L'%' && (p[1]==L'd'||p[1]==L's')) return p+2;
+    return NULL;
+}
+static int FormatThai(const wchar_t *text, wchar_t out[512]) {
+    if (!wcspbrk(text,L"0123456789")) return 0;
+    for (size_t i=0;i<g_formatCount;i++) {
+        // Longer, specific quests precede the generic monster name pattern.
+        const DynEntry *e=g_formats[g_formatCount-1-i];
+        const wchar_t *p=e->en,*s=text,*part[4],*token[4];
+        size_t length[4],count=0;
+        while (*p) {
+            const wchar_t *next=FormatToken(p);
+            if (!next) {
+                if (*p==L'%' && p[1]==L'%') p++;
+                if (*s!=*p && _wcsnicmp(s,p,1)) break;
+                s++;p++;continue;
+            }
+            if (count==4) break;
+            const wchar_t *start=s;
+            if (p[1]==L's') {
+                // Only the two known name formats end in these delimiters.
+                const wchar_t *end=next[0]==L'.' ? wcsrchr(s,L'.') : wcsstr(s,L" reached level ");
+                if (!end) break;
+                s=end;
+             } else {
+                while (*s>=L'0' && *s<=L'9')s++;
+                if(s>start && *next!='.' && *s=='.' && s[1]>=L'0' && s[1]<=L'9'){
+                    s++;
+                    while(*s>=L'0' && *s<=L'9')s++;
+                }
+            }
+            if (start==s) break;
+            token[count]=p;part[count]=start;length[count++]=(size_t)(s-start);
+            p=next;
+        }
+        if (*p || *s || !count) continue;
+        size_t k=0,n=0;
+        for (p=e->th;*p;) {
+            const wchar_t *next=FormatToken(p);
+            if (next) {
+                if(k>=count||wcsncmp(p,token[k],next-p)||n+length[k]>=512)return 0;
+                wmemcpy(out+n,part[k],length[k]);n+=length[k++];p=next;
+            } else {
+                if(n>=511)return 0;
+                if(*p==L'%' && p[1]==L'%')p++;
+                out[n++]=*p++;
+            }
+        }
+        if(k!=count)return 0;
+        out[n]=0;return (int)n;
+    }
+    return 0;
+}
+static const DynEntry *SkillPhrase(const wchar_t *s,size_t n){
+    if(!n)return NULL;
+    const DynEntry *e=FindExact(s,n);
+    if(e)return e;
+    size_t lo=0,hi=g_exactCount;
+    while(lo<hi){
+        size_t mid=lo+(hi-lo)/2;
+        if(g_exactEntries[mid].en_len<n)lo=mid+1;else hi=mid;
+    }
+    for(;lo<g_exactCount && g_exactEntries[lo].en_len==n;lo++)
+        if(!_wcsnicmp(g_exactEntries[lo].en,s,n))return g_exactEntries+lo;
+    return NULL;
+}
+
+static int StatusLine(const wchar_t *line,size_t n,wchar_t *out){
+    // Retouch joins the name and class into one string on death.
+    const wchar_t *sep=wcsstr(line,L" - ");
+    if(sep && sep>line && sep-line<=64 && !_wcsnicmp(sep+3,L"level ",6)){
+        const wchar_t *num=sep+9,*job=num+wcsspn(num,L"0123456789");
+        const wchar_t *spec=wcsstr(job,L" (");
+        if(job>num && job-num<10 && *job==' ' && spec && spec>job+1 && line[n-1]==')' && spec+3<line+n){
+            const DynEntry *a=SkillPhrase(job+1,spec-job-1),*b=SkillPhrase(spec+2,line+n-spec-3);
+            const wchar_t *name=OriginalSpelling(line,sep-line);
+            if(a && b && a->th_len+b->th_len<400)
+                return swprintf(out,512,L"%.*ls  -  เลเวล %.*ls %ls (%ls)",(int)(sep-line),name?name:line,(int)(job-num),num,a->th,b->th);
+        }
+    }
+    static const struct {const wchar_t *en,*th;} stats[]={
+        {L"HEALTH REGENERATION BY DAY",L"การฟื้นฟูพลังชีวิตตอนกลางวัน"},
+        {L"ARMOR, RESISTANCE BY DAY",L"เกราะและความต้านทานตอนกลางวัน"},
+        {L"DAMAGE AT NIGHT",L"ความเสียหายตอนกลางคืน"},
+        {L"XP FROM KILLS",L"ค่าประสบการณ์จากการสังหาร"},
+        {L"MANA/S",L"มานาต่อวินาที"},{L"SPELL POWER",L"พลังเวท"},
+        {L"ATTACK POWER",L"พลังโจมตี"},{L"ATTACK SPEED",L"ความเร็วโจมตี"},
+        {L"SWIMMING SPEED",L"ความเร็วว่ายน้ำ"},{L"CRITICAL CHANCE",L"โอกาสคริติคอล"},
+        {L"HEALTH REGENERATION",L"การฟื้นฟูพลังชีวิต"},{L"MANA REGENERATION",L"การฟื้นฟูมานา"},
+        {L"MAXIMUM HEALTH",L"พลังชีวิตสูงสุด"},{L"RESISTANCE",L"ความต้านทาน"},
+        {L"ARMOR",L"เกราะ"},{L"DAMAGE",L"ความเสียหาย"},{L"FALL DAMAGE",L"ความเสียหายจากการตกที่สูง"},
+        {L"LESS STAMINA USE",L"ใช้ความอึดลดลง"},{L"MORE STAMINA USE",L"ใช้ความอึดเพิ่มขึ้น"},
+        {L"LESS FALL DAMAGE",L"ความเสียหายจากการตกที่สูงลดลง"},{L"MORE FALL DAMAGE",L"ความเสียหายจากการตกที่สูงเพิ่มขึ้น"}
+    };
+    size_t k=wcsspn(line,L"+-0123456789.%");
+    if(k>18 || (k && line[k]!=' '))return 0;
+    const wchar_t *stat=line+k+(k?1:0);
+    for(size_t i=0;i<_countof(stats);i++){
+        size_t z=wcslen(stats[i].en);
+        if(_wcsnicmp(stat,stats[i].en,z))continue;
+        const wchar_t *p=stat+z;
+        if(k && !_wcsicmp(p,L" in water"))return swprintf(out,512,L"%ls %.*ls ในน้ำ",stats[i].th,(int)k,line);
+        if(!*p && k)return swprintf(out,512,L"%ls %.*ls",stats[i].th,(int)k,line);
+        if(*p!=' ')continue;
+        p++;
+        if(*p=='(' && line[n-1]==')')p++;
+        size_t l=line+n-p;
+        if(l && p[l-1]==')')l--;
+        if(!_wcsnicmp(p,L"while ",6)||!_wcsnicmp(p,L"with ",5)||!_wcsnicmp(p,L"in water",8)||!_wcsnicmp(p,L"at night",8)){
+            const DynEntry *cond=SkillPhrase(p,l);
+            if(cond && cond->th_len<400)return swprintf(out,512,L"%ls %.*ls %ls",stats[i].th,(int)k,line,cond->th);
+        }
+    }
+    return 0;
+}
+
+// Normalize wrapped tooltips before matching variable keys and numeric values.
+static int TooltipThai(const wchar_t *src,size_t len,wchar_t *out){
+    if(!len || len>511)return 0;
+    wchar_t line[512];size_t n=0;int gap=0;
+    for(size_t i=0;i<len;i++){
+        wchar_t ch=src[i];
+        if(ch==' '||ch=='\t'||ch=='\n'||ch=='\r'){gap=n>0;continue;}
+        if(gap)line[n++]=' ';
+        gap=0;line[n++]=ch;
+    }
+    line[n]=0;
+    static const wchar_t start[]=L"Move in any direction and press ";
+    static const wchar_t tail[]=L"to roll clear of attacks";
+    const wchar_t *key=line;
+    if(!_wcsnicmp(line,start,_countof(start)-1))key+=_countof(start)-1;
+    if(key!=line || !_wcsnicmp(line,tail,_countof(tail)-1)){
+        const wchar_t *p=key;
+        while(*p && p-key<64 && _wcsnicmp(p,tail,_countof(tail)-1))p++;
+        if(*p && !_wcsnicmp(p,tail,_countof(tail)-1)){
+            size_t k=p-key;
+            while(k && key[k-1]==' ')k--;
+            wchar_t button[65]={0};wmemcpy(button,key,k);
+            const DynEntry *bind=k?FindExact(button,k):NULL;
+            const wchar_t *label=bind?bind->th:button;
+            if(!_wcsicmp(button,L"mouse 3"))label=L"เมาส์กลาง";
+            return swprintf(out,512,L"%ls%ls%lsกลิ้งหลบการโจมตี ระหว่างกลิ้งจะไม่ถูกโจมตี%ls",
+                k?L"เคลื่อนที่ไปทิศใดก็ได้แล้วกด":L"",label,k?L" เพื่อ":L"",
+                wcschr(p,L'%')?L" กลิ้งได้ไกลขึ้นเล็กน้อย เมื่อกลิ้งเสร็จจะวิ่งเร็วขึ้น 30% แล้วค่อย ๆ กลับสู่ความเร็วปกติภายใน 1 วินาที ช่วยให้พ้นระยะโจมตี กายกรรมและกระโจนว่องไวของมนุษย์กบช่วยเพิ่มผลนี้":L"");
+        }
+    }
+    wchar_t raw[512];wmemcpy(raw,src,len);raw[len]=0;
+    int size=FormatThai(raw,out);
+    if(!size && wcscmp(raw,line))size=FormatThai(line,out);
+    if(size)return size;
+    if(n && (size=StatusLine(line,n,out))>0)return size;
+    const DynEntry *match=SkillPhrase(line,n);
+    if(match && match->th_len<512){
+        wmemcpy(out,match->th,match->th_len+1);return (int)match->th_len;
+    }
+    if(n>15 && !_wcsnicmp(line,L"Racial ability: ",16)){
+        const DynEntry *ability=SkillPhrase(line+16,n-16);
+        if(ability && ability->th_len<460)return swprintf(out,512,L"สกิลประจำเผ่า %ls",ability->th);
+    }
+    const wchar_t *tap=wcsstr(line,L"Tapping ");
+    if(!tap)tap=wcsstr(line,L"TAPPING ");
+    if(tap && !_wcsnicmp(line,L"Launches you forward",20)){
+        const wchar_t *key=tap+8,*end=wcschr(key,' ');
+        if(end && !_wcsnicmp(key,L"mouse ",6))end=wcschr(end+1,' ');
+        if(end && end-key<40 && !_wcsicmp(end,L" while standing still does it too.")){
+            const DynEntry *button=SkillPhrase(key,end-key);
+            return swprintf(out,512,L"พุ่งไปข้างหน้าแล้วทุบพื้นเมื่อถึงจุดลง โจมตีศัตรูรอบตัว กด %.*ls ขณะยืนนิ่งเพื่อใช้ท่านี้ได้เช่นกัน",button?(int)button->th_len:(int)(end-key),button?button->th:key);
+        }
+    }
+    return 0;
+}
+
 static int TranslateRawUtf8(const char* s, size_t len, char* outBuf, size_t outCap, size_t* outLen) {
-    if (!s || len == 0 || len > 256) return 0;
+    if (!s || len == 0 || len > 511) return 0;
     for (size_t i = 0; i + 1 < len; i++) {
         if (s[i] == '#' && s[i + 1] == '#') return 0;
     }
@@ -724,13 +1070,45 @@ static int TranslateRawUtf8(const char* s, size_t len, char* outBuf, size_t outC
         if ((unsigned char)s[i] >= 0x80) { hasNonAscii = 1; break; }
     }
 
-    wchar_t wbuf[260];
-    int wn = MultiByteToWideChar(CP_UTF8, 0, s, (int)len, wbuf, 259);
+    wchar_t wbuf[512];
+    int wn = MultiByteToWideChar(CP_UTF8, 0, s, (int)len, wbuf, 511);
     if (wn <= 0) return 0;
     wbuf[wn] = L'\0';
+    const wchar_t *original=OriginalSpelling(wbuf,wn);
+    if(original){
+        int count=WideCharToMultiByte(CP_UTF8,0,original,wn,outBuf,(int)outCap-1,NULL,NULL);
+        if(count<=0)return 0;
+        outBuf[count]=0;*outLen=count;return 1;
+    }
+    if(PlayerLabel(wbuf,wn))return 0;
 
     wchar_t quest[512];
-    int qlen=QuestThai(wbuf,wn,quest,512);
+    int qlen=CharacterRowThai(wbuf,wn,quest);
+    if(!qlen)qlen=QuestThai(wbuf,wn,quest,512);
+    // A vertical bar is the dictionary separator, so handle the combined cost here.
+    if (!qlen && !wcsncmp(wbuf,L"FREE   |   ",11)) {
+        wchar_t cooldown[512];
+        int size=FormatThai(wbuf+11,cooldown);
+        if(size>0 && size<470)qlen=swprintf(quest,512,L"ไม่ใช้พลัง   |   %ls",cooldown);
+    }
+    if(!qlen) {
+        wchar_t *bar=wcsstr(wbuf,L"   |   ");
+        if(bar && bar!=wbuf && bar[7]) {
+            wchar_t left[512],right[512];
+            *bar=0;
+            int l=FormatThai(wbuf,left),r=FormatThai(bar+7,right);
+            if (!l) {
+                const DynEntry *cost=FindExact(wbuf,(size_t)(bar-wbuf));
+                if(cost && cost->th_len<512) {
+                    l=(int)cost->th_len;
+                    wmemcpy(left,cost->th,l+1);
+                }
+            }
+            *bar=L' ';
+            if(l>0 && r>0 && l+r+7<512)qlen=swprintf(quest,512,L"%ls   |   %ls",left,right);
+        }
+    }
+    if(!qlen)qlen=TooltipThai(wbuf,wn,quest);
     if(qlen>0){
         int n=WideCharToMultiByte(CP_UTF8,0,quest,qlen,outBuf,(int)outCap-1,NULL,NULL);
         if(n>0){outBuf[n]=0;*outLen=n;return 1;}
@@ -738,6 +1116,21 @@ static int TranslateRawUtf8(const char* s, size_t len, char* outBuf, size_t outC
     if (!hasNonAscii) {
         // Fix duplicate "ของ ของคุณ" from OF + YOUR concatenation
         const DynEntry* ex = FindExact(wbuf, (size_t)wn);
+        if (!ex) {
+            // Wrapped character tooltips may contain line breaks or padding.
+            wchar_t flat[512];
+            size_t n=0;
+            int space=0;
+            for(int i=0;i<wn;i++) {
+                wchar_t ch=wbuf[i];
+                if(ch==' '||ch=='\r'||ch=='\n'||ch=='\t'){space=n>0;continue;}
+                if(space)flat[n++]=' ';
+                space=0;
+                flat[n++]=ch;
+            }
+            flat[n]=0;
+            if(n)ex=FindExact(flat,n);
+        }
         if (ex) {
             int un = WideCharToMultiByte(CP_UTF8, 0, ex->th, (int)ex->th_len, outBuf, (int)(outCap - 1), NULL, NULL);
             if (un > 0) {
@@ -896,19 +1289,73 @@ static size_t ModuleImageSize(const uint8_t* base) {
     return nt->OptionalHeader.SizeOfImage;
 }
 
-static void InstallRetouchTextHooks(void) {
+
+// Retouch 1.1 uses a C string for centered labels and a UTF-8 span for outlines.
+static void (*center11)(void*,void*,uint64_t,uint32_t,const char*);
+static void (*outline11)(void*,void*,uint64_t,uint32_t,uint32_t,const char*,const char*);
+// Retouch 1.1 draws the player label at (72,18), even before progress.ini is saved.
+static int HudPlayer(uint64_t *pos,const char *str,size_t len,char *buf,size_t cap,size_t *size){
+    float xy[2];
+    memcpy(xy,pos,sizeof xy);
+    if(xy[0]!=72 || xy[1]!=18 || !len || len>256)return 0;
+    xy[0]+=48;
+    memcpy(pos,xy,sizeof xy);
+    wchar_t w[257];
+    int k=MultiByteToWideChar(CP_UTF8,0,str,(int)len,w,256);
+    const wchar_t *name=k?OriginalSpelling(w,k):NULL;
+    int bytes=name?WideCharToMultiByte(CP_UTF8,0,name,k,buf,(int)cap-1,NULL,NULL):0;
+    if(bytes>0){buf[bytes]=0;*size=bytes;}
+    return 1;
+}
+static void Center11(void *dl,void *font,uint64_t pos,uint32_t color,const char *str) {
+    char buf[2048]; size_t n=0;
+    if(str){
+        size_t len=strlen(str);
+        if(!HudPlayer(&pos,str,len,buf,sizeof buf,&n))
+            TranslateRawUtf8(str,len,buf,sizeof buf,&n);
+        if(n)str=buf;
+    }
+    center11(dl,font,pos,color,str);
+}
+static void Outline11(void *dl,void *font,uint64_t pos,uint32_t color,uint32_t edge,const char *str,const char *end) {
+    char buf[2048]; size_t n=0;
+    if(str && end && (uintptr_t)end>(uintptr_t)str){
+        size_t len=(uintptr_t)end-(uintptr_t)str;
+        if(!HudPlayer(&pos,str,len,buf,sizeof buf,&n))
+            TranslateRawUtf8(str,len,buf,sizeof buf,&n);
+        if(n){str=buf;end=buf+n;}
+    }
+    outline11(dl,font,pos,color,edge,str,end);
+}
+static int Retouch11(uint8_t *base,size_t size) {
+    if (!base || size!=0x703000) return 0;
+    const IMAGE_NT_HEADERS *nt=(const IMAGE_NT_HEADERS*)(base+((IMAGE_DOS_HEADER*)base)->e_lfanew);
+    return nt->FileHeader.TimeDateStamp==0x6b35852b &&
+        !memcmp(base+0x78f90,"\x41\x57\x41\x56\x41\x55\x41\x54\x56\x57\x55\x53\x48\x81\xec\x98\x00\x00\x00\x44\x0f\x29\x8c\x24",24) &&
+        !memcmp(base+0x76a50,"\x41\x57\x41\x56\x41\x55\x41\x54\x56\x57\x55\x53\xb8\x68\x14\x00\x00\xe8\x4a\x03\x17\x00\x48\x29",24) &&
+        !memcmp(base+0x1d9a70,"\x41\x57\x41\x56\x41\x55\x41\x54\x56\x57\x55\x53\x48\x81\xec\xa8\x00\x00\x00\x44\x0f\x29\x94\x24",24) &&
+        !memcmp(base+0x19b450,"\x41\x56\x56\x57\x53\x48\x81\xec\xd8\x00\x00\x00\x0f\x29\xb4\x24\xc0\x00\x00\x00\x0f\x28\xf3\x44",24);
+}
+
+static void InstallRetouchTextHooks(int modern) {
     uint8_t* fip = (uint8_t*)GetModuleHandleA("CubeWorldRetouch.fip");
     size_t imgSize = ModuleImageSize(fip);
-    if (!fip || imgSize < 0x136D90 + 32) return;
+    if (modern) {
+        InstallSimpleHook(fip+0x78f90,Center11,&g_centeredTrampoline,(void**)&center11,"Retouch 1.1 centered");
+        InstallSimpleHook(fip+0x76a50,Outline11,&g_outlinedTrampoline,(void**)&outline11,"Retouch 1.1 outlined");
+        InstallSimpleHook(fip+0x1d9a70,HookImGuiTextEx,&g_textExTrampoline,(void**)&g_origImGuiTextEx,"Retouch 1.1 TextEx");
+        return;
+    }
+    if (!fip || imgSize!=0x215000) return;
     InstallSimpleHook(fip + 0x52280,  (void*)HookRetouchCenteredText, &g_centeredTrampoline, (void**)&g_origRetouchCentered, "Retouch DrawCenteredText (0x52280)");
     InstallSimpleHook(fip + 0x52F60,  (void*)HookRetouchOutlinedText, &g_outlinedTrampoline, (void**)&g_origRetouchOutlined, "Retouch DrawOutlinedText (0x52F60)");
     InstallSimpleHook(fip + 0x136D90, (void*)HookImGuiTextEx,         &g_textExTrampoline,   (void**)&g_origImGuiTextEx,     "Retouch ImGui::TextEx (0x136D90)");
 }
 
-static void InstallRetouchImGuiFontHook(void) {
+static void InstallRetouchImGuiFontHook(int modern) {
     uint8_t* fip = (uint8_t*)GetModuleHandleA("CubeWorldRetouch.fip");
     size_t imgSize = ModuleImageSize(fip);
-    if (!fip || imgSize < 0xF8980 + 32) return;
+    if (!fip || (!modern && imgSize!=0x215000)) return;
 
     // Load Mods\ThaiMod\font.ttf once into static memory (Retouch sets FontDataOwnedByAtlas=false)
     FILE* f = _wfopen(g_fontPath, L"rb");
@@ -933,8 +1380,8 @@ static void InstallRetouchImGuiFontHook(void) {
     fclose(f);
     g_imguiThaiFontSize = (int)sz;
 
-    // Verify exact AddFontFromMemoryTTF signature at fip + 0xF8980
-    uint8_t* target = fip + 0xF8980;
+    // Use the verified build-specific font entry point.
+    uint8_t* target = fip + (modern ? 0x19b450 : 0xF8980);
     size_t stolen = DecodeSafePrologueLen(target, 14);
     if (stolen < 14) {
         char hex[96]; int pos = 0;
@@ -956,7 +1403,7 @@ static void InstallRetouchImGuiFontHook(void) {
     VirtualProtect(target, stolen, oldProt, &oldProt);
     FlushInstructionCache(GetCurrentProcess(), target, stolen);
     FlushInstructionCache(GetCurrentProcess(), g_fontTrampoline, stolen + 14);
-    LogLine("[RETOUCH-FONT] Hooked AddFontFromMemoryTTF at fip+0xF8980 (stolen=%zu bytes, font=%d bytes)!",
+    LogLine("[RETOUCH-FONT] Hooked AddFontFromMemoryTTF (stolen=%zu bytes, font=%d bytes)!",
             stolen, g_imguiThaiFontSize);
 }
 
@@ -1024,9 +1471,11 @@ static int NotificationThai(const wchar_t *s, size_t len, wchar_t out[512]) {
     while(n && (s[n-1]==L'\n'||s[n-1]==L'\r'))--n;
     if(!n || len-n>2)return 0;
     wchar_t line[257];wmemcpy(line,s,n);line[n]=0;
+    if(PlayerLabel(line,n))return 0;
     int count=0;
     wchar_t title[257];wcscpy(title,line);
     int reward=RewardThai(title,out);
+    if(!reward && n==len) reward=FormatThai(line,out);
     if(reward>0){wmemcpy(out+reward,s+n,len-n);out[reward+len-n]=0;return reward+(int)(len-n);}
     // Retouch appends the requirement to the pickup message after a newline.
     const wchar_t *req=wcsstr(line,L"Requires level ");
@@ -1486,7 +1935,7 @@ static void ThaiModInitialize(void* self) {
     }
 
     FILE* f = _wfopen(g_logPath, L"wb");
-    if (f) { fprintf(f, "=== Cube World ThaiMod v3.9.12 (Full Thai + Retouch ImGui + Chat + Race Traits + ThaiRPG 3.4) ===\r\n"); fclose(f); }
+    if (f) { fprintf(f, "=== Cube World ThaiMod v3.9.12 + Retouch 1.1 (Full Thai + Retouch ImGui + Chat + Race Traits + ThaiRPG 3.4) ===\r\n"); fclose(f); }
     FILE* u = _wfopen(g_untransPath, L"wb");
     if (u) { fclose(u); }
     FILE* ui = _wfopen(g_imguiUntransPath, L"wb");
@@ -1508,11 +1957,15 @@ static void ThaiModInitialize(void* self) {
     PatchCubeModLoaderStartMenu();
 
     // 4. Load retouch_th.txt, hook BaseWidget::DrawString, Retouch ImGui font, and Retouch SKILLS/QUESTS text
+    LoadSpellings();
     LoadRetouchTable();
     InstallDrawStringHook();
     LoadRetouchNotices(); InstallChatPrintHook();
-    InstallRetouchImGuiFontHook();
-    InstallRetouchTextHooks();
+    uint8_t *retouch=(uint8_t*)GetModuleHandleA("CubeWorldRetouch.fip");
+    int modern=Retouch11(retouch,ModuleImageSize(retouch));
+    LogLine("[RETOUCH] Matched 1.1: %d",modern);
+    InstallRetouchImGuiFontHook(modern);
+    InstallRetouchTextHooks(modern);
 }
 
 static GenericModVtable g_vtbl;

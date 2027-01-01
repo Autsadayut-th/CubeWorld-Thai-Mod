@@ -338,7 +338,7 @@ EX|YOUR PETS BECOME STRONGER.|สัตว์เลี้ยงของคุ�
 EX|MORE MAXIMUM HEALTH.|เพิ่มพลังชีวิตสูงสุด
 EX|MORE ARMOR AND RESISTANCE.|เพิ่มเกราะและต้านทาน
 EX|MANA COMES BACK FASTER.|ฟื้นฟูมานาเร็วขึ้น
-EX|KILLS GIVE MORE XP.|ฆ่ามอนสเตอร์ได้ XP มากขึ้น
+EX|KILLS GIVE MORE XP.|ได้รับค่าประสบการณ์จากการสังหารมอนสเตอร์มากขึ้น
 EX|HEAL FASTER AND TIRE LESS.|ฟื้นฟูเร็วขึ้นและเหนื่อยน้อยลง
 EX|FASTER BOATS.|เดินเรือเร็วขึ้น
 EX|FASTER SWIMMING IN WATER.|ว่ายน้ำเร็วขึ้น
@@ -596,7 +596,7 @@ EX|EVERY KILL SPEEDS UP YOUR BLADE FOR A WHILE.|ทุกครั้งที�
 EX|NOW AND THEN YOU SLIP PAST A BLOW AND TAKE NO DAMAGE.|มีโอกาสหลบการโจมตีโดยไม่เสียพลังชีวิต
 EX|HITS HURT YOU LESS WHILE YOU HOLD YOUR GROUND.|รับความเสียหายน้อยลงมากเมื่อยืนนิ่ง
 EX|ENEMIES DROP THEIR GEAR MORE OFTEN AND GOLD BAGS GIVE MORE GOLD.|ศัตรูดรอปของบ่อยขึ้นและถุงทองให้ทองมากขึ้น
-EX|A BLOW THAT WOULD KILL YOU LEAVES YOU STANDING INSTEAD.|รอดตายจากการโจมตีถึงชีวิต (เหลือ HP 1)
+EX|A BLOW THAT WOULD KILL YOU LEAVES YOU STANDING INSTEAD.|รอดตายจากการโจมตีถึงชีวิต (เหลือพลังชีวิต 1 หน่วย)
 EX|EVERY KILL GIVES BACK SOME OF YOUR MANA.|ทุกครั้งที่สังหารจะคืนมานาบางส่วน
 EX|PvP on.|เปิด PvP แล้ว
 EX|PvP off.|ปิด PvP แล้ว
@@ -726,3 +726,2214 @@ EX|Mouse 5|เมาส์ปุ่ม 5
 EX|Unassigned|ไม่ได้ตั้งค่า
 EX|unknown|ไม่ทราบ
 EX|If you change something   the game restarts to   reload all the mods!|หากคุณเปลี่ยนการตั้งค่า เกมจะรีสตาร์ทเพื่อโหลดม็อดใหม่ทั้งหมด!
+
+# Retouch 1.1
+EX|Leap Strike Ready|พร้อมโจมตีกระโจน
+EX|Display|การแสดงผล
+EX|Ninjutsu|วิชานินจา
+EX|Scout|หน่วยลาดตระเวน
+EX|Soul Harvest|เก็บเกี่ยววิญญาณ
+EX|Crimson Feast|งานเลี้ยงโลหิต
+EX|Insert|แทรก
+EX|Expert|เชี่ยวชาญ
+EX|Instant Shoot|ยิงฉับพลัน
+EX|Combat|การต่อสู้
+EX|After Kill Bonus|โบนัสหลังสังหาร
+EX|Pets|สัตว์เลี้ยง
+EX|Effects|เอฟเฟกต์
+EX|Characters|ตัวละคร
+EX|Steps|จำนวนก้าว
+EX|Towns|เมือง
+EX|Lanterns|ตะเกียง
+EX|Dungeons|ดันเจียน
+EX|Guardians|ผู้พิทักษ์
+EX|Equals|เท่ากับ
+EX|Settings|ตั้งค่า
+EX|Buildings|อาคาร
+EX|Buffs|บัฟ
+EX|Shed Scales|ลอกเกล็ด
+EX|Places|สถานที่
+EX|Graphics|กราฟิก
+EX|Formulas|สูตร
+EX|Ancient Power|พลังโบราณ
+EX|Stoneform Counter|สวนกลับกายาศิลา
+EX|Sniper|พลซุ่มยิง
+EX|Berserker|เบอร์เซิร์กเกอร์
+EX|Hotbar|แถบลัด
+EX|Marksmanship|ความแม่นยำ
+EX|Shadow Step|ก้าวเงา
+EX|Springing Leap|กระโจนว่องไว
+EX|Audio|เสียง
+EX|Lantern|ตะเกียง
+EX|Mana Absorption|ดูดซับมานา
+EX|Battle Retaliation|โจมตีสวนกลับ
+EX|Assassin|นักลอบสังหาร
+EX|Fallen|เสียชีวิตแล้ว
+EX|Guardian|ผู้พิทักษ์
+EX|Arrow Storm|พายุศร
+EX|Demon Portal|ประตูปีศาจ
+EX|Armor Flask|ยาเพิ่มเกราะ
+EX|Attack Flask|ยาเพิ่มพลังโจมตี
+EX|Life Flask|ยาเพิ่มพลังชีวิต
+EX|Resistance Flask|ยาเพิ่มความต้านทาน
+EX|Bulwark|ปราการ
+EX|Death Mark|ตรามรณะ
+EX|Flying Kick|เตะเหินเวหา
+EX|Permadeath|ตายถาวร
+EX|Shadow Rush|พุ่งทะยานเงา
+EX|Flame Rush|พุ่งทะยานเพลิง
+EX|Leaving|กำลังออก
+EX|Closing|กำลังปิด
+EX|Remaining|คงเหลือ
+EX|Sun Basking|ผึ่งแดด
+EX|Rallying Resolve|ปลุกขวัญ
+EX|Grave|ปุ่มตัวหนอน
+EX|Delete|ลบ
+EX|Mouse|เมาส์
+EX|Pause|หยุดชั่วคราว
+EX|Instant Fire|ไฟฉับพลัน
+EX|Shape|รูปร่าง
+EX|Escape|ยกเลิก
+EX|Shadow Clone|ร่างเงา
+EX|Long Line|สายเกี่ยวระยะไกล
+EX|Home|บ้าน
+EX|Leaping Strike|กระโดดฟาด
+EX|Soul Surge|พลังวิญญาณพลุ่งพล่าน
+EX|Lunar Pounce|กระโจนจันทรา
+EX|Heat Resistance|ต้านทานความร้อน
+EX|Plague Resistance|ต้านทานโรคระบาด
+EX|Cold Resistance|ต้านทานความหนาว
+EX|Windstep Grace|พรแห่งสายลม
+EX|Backspace|ลบย้อนหลัง
+EX|Keyboard|แป้นพิมพ์
+EX|Self Bloodbound|พันธะเลือดตนเอง
+EX|Quicksand|ทรายดูด
+EX|Land|พื้นดิน
+EX|Spirit World|โลกวิญญาณ
+EX|Drowned|จมน้ำ
+EX|Poisoned|ติดพิษ
+EX|Gamepad|จอยเกม
+EX|Ninja|นินจา
+EX|WAR FRENZY|คลั่งศึก
+EX|DIFFICULTY|ความยาก
+EX|RARITY|ความหายาก
+EX|PRESS A KEY|กดปุ่ม
+EX|AWAY|ไม่อยู่
+EX|WATER RAY|รังสีน้ำ
+EX|FIRE RAY|รังสีไฟ
+EX|YOUR BUFFS UNDER THE XP BAR WHILE YOU PLAY|แสดงบัฟใต้แถบค่าประสบการณ์ขณะเล่น
+EX|YOUR QUESTS AT THE SIDE WHILE YOU PLAY|แสดงภารกิจด้านข้างขณะเล่น
+EX|INVERT Y|กลับแกน Y
+EX|SOUND FX|เสียงเอฟเฟกต์
+EX|WATER VORTEX|วังวนน้ำ
+EX|FIRE VORTEX|วังวนเพลิง
+EX|NONE RIGHT NOW|ตอนนี้ยังไม่มี
+EX|CHARACTER WINDOW|หน้าต่างตัวละคร
+EX|INVITED YOU|เชิญคุณแล้ว
+EX|CHARACTER MENU|เมนูตัวละคร
+EX|SYSTEM MENU|เมนูระบบ
+EX|RING MENU|เมนูวงกลม
+EX|HEROIC SHOUT|เสียงคำรามวีรชน
+EX|ZOOM OUT|ซูมออก
+EX|ROCK FIST|หมัดศิลา
+EX|CLICK YOUR SHRINES|คลิกศาลเจ้าของคุณ
+EX|TO TELEPORT|เพื่อวาร์ป
+EX|SPRINT|วิ่งเร็ว
+EX|EQUIPMENT|อุปกรณ์
+EX|MOVEMENT|การเคลื่อนที่
+EX|WATERBOLT|กระสุนน้ำ
+EX|FIREBOLT|กระสุนไฟ
+EX|FPS LIMIT|จำกัดเฟรมเรต
+EX|WHERE YOUR CHARACTERS STOOD IN IT|ตำแหน่งล่าสุดของตัวละครในโลกนี้
+EX|CLICK A KEY TO CHANGE IT|คลิกปุ่มเพื่อเปลี่ยน
+EX|MOVE RIGHT|เดินขวา
+EX|MOVE LEFT|เดินซ้าย
+EX|NOT SAVED YET|ยังไม่ได้บันทึก
+EX|ONE POINT IN RIDING|เพิ่มทักษะขี่สัตว์ 1 แต้ม
+EX|TO RIDE YOUR PET|เพื่อขี่สัตว์เลี้ยง
+EX|CALL PET|เรียกสัตว์เลี้ยง
+EX|THE RIGHT FOOD|ใช้อาหารที่ถูกชนิด
+EX|TAMES A PET|เพื่อฝึกสัตว์เลี้ยง
+EX|KEYS|ปุ่มควบคุม
+EX|MENUS|เมนู
+EX|CROSSED SWORDS MARK|สัญลักษณ์ดาบไขว้แสดง
+EX|YOUR DAILY QUESTS|ภารกิจรายวันของคุณ
+EX|SHRINES AND FLIGHT POINTS|ศาลเจ้าและจุดบิน
+EX|INGREDIENTS|วัตถุดิบ
+EX|ARTIFACTS|วัตถุโบราณ
+EX|ITEM SHOPS SELL|ร้านไอเทมขาย
+EX|GLIDERS AND BOATS|เครื่องร่อนและเรือ
+EX|SMOOTHNESS|ความลื่นไหล
+EX|COLORS|สี
+EX|STRONGER MONSTERS|มอนสเตอร์แข็งแกร่งขึ้น
+EX|GEAR LOSES STARS|ดาวของอุปกรณ์ลดลง
+EX|CAPS|ตัวพิมพ์ใหญ่
+EX|ACTIONS|การกระทำ
+EX|FINISHED QUESTS AND DUNGEONS|ภารกิจและดันเจียนที่สำเร็จแล้ว
+EX|SPECIALS|ท่าพิเศษ
+EX|SHIFT + CLICK|Shift + คลิก
+EX|LEARNS ALL RANKS|เรียนรู้ทุกขั้น
+EX|ATTACKS|การโจมตี
+EX|FIRE MISSILES|ห่ากระสุนเพลิง
+EX|WATER BUBBLES|ฟองน้ำเวท
+EX|OPENED CHESTS AND OTHER CHANGES|หีบที่เปิดแล้วและการเปลี่ยนแปลงอื่น ๆ
+EX|MONITOR|จอภาพ
+EX|HIGH COMBOS|คอมโบต่อเนื่องสูง
+EX|PIERCE ARMOR|เจาะเกราะได้
+EX|MULTIPLAYER|เล่นหลายคน
+EX|DIVINE HAMMER|ค้อนศักดิ์สิทธิ์
+EX|QUEST TRACKER SMALLER|ย่อแถบภารกิจ
+EX|CLICK TO SPECIALIZE FURTHER|คลิกเพื่อพัฒนาสายอาชีพ
+EX|QUEST TRACKER BIGGER|ขยายแถบภารกิจ
+EX|BOSS LOOT HAS|ของที่ได้จากบอส
+EX|ONE MORE STAR|มีดาวเพิ่ม 1 ดวง
+EX|IDENTIFIERS TURN|นักตรวจสอบเปลี่ยน
+EX|LEFTOVERS INTO GEAR|เศษของเป็นอุปกรณ์ได้
+EX|NEEDS THE HOTBAR|ต้องเปิดแถบลัด
+EX|JUMP|กระโดด
+EX|QUICKSAND TRAP|กับดักทรายดูด
+EX|MINIMAP|แผนที่ย่อ
+EX|TOWNSPEOPLE MARK|ชาวเมืองช่วยระบุ
+EX|PLACES ON YOUR MAP|สถานที่บนแผนที่
+EX|WORLD MAP|แผนที่โลก
+EX|THE EXPLORED MAP|แผนที่ที่สำรวจแล้ว
+EX|THEY RETURN|จะกลับมา
+EX|PRESS A KEY OR A MOUSE BUTTON|กดปุ่มบนแป้นพิมพ์หรือเมาส์
+EX|RESOLUTION|ความละเอียด
+EX|PERMADEATH: ON|ตายถาวร เปิด
+EX|JOIN|เข้าร่วม
+EX|ZOOM IN|ซูมเข้า
+EX|YOU HAVE FALLEN|คุณเสียชีวิตแล้ว
+EX|SHURIKEN|ดาวกระจาย
+EX|NAME ALREADY TAKEN|ชื่อนี้มีผู้ใช้แล้ว
+EX|MINIMAP ZOOM|ซูมแผนที่ย่อ
+EX|CAMERA ZOOM|ซูมกล้อง
+EX|QUICK ITEM|ไอเทมด่วน
+EX|NONE ON STEAM|ไม่มีใน Steam
+EX|WATER BEAM|ลำแสงวารี
+EX|FIRE BEAM|ลำแสงเพลิง
+EX|WATER SWIRL|น้ำวน
+EX|FIRE SWIRL|เพลิงหมุน
+EX|CTRL + SCROLL|Ctrl + เลื่อนล้อเมาส์
+EX|DODGE ROLL|กลิ้งหลบ
+EX|CLASS SKILL|สกิลอาชีพ
+EX|ULTIMATE SKILL|สกิลไม้ตาย
+EX|WATERBALL|ลูกแก้วน้ำ
+EX|FIREBALL|ลูกไฟ
+EX|RACIAL|ประจำเผ่า
+EX|FLASK|ขวดยา
+EX|WALK|เดิน
+EX|SPECIAL ATTACK|โจมตีพิเศษ
+EX|BASIC ATTACK|โจมตีปกติ
+EX|MOVE BACK|ถอยหลัง
+EX|CRUSH|บดขยี้
+EX|SMASH|ทุบ
+EX|CRAFTING|คราฟต์
+EX|SAY SOMETHING|พิมพ์ข้อความ
+EX|CHARGED BOOMERANG|ชาร์จบูมเมอแรง
+EX|DEBUFF|ดีบัฟ
+EX|PERMADEATH: OFF|ตายถาวร ปิด
+EX|INTERFACE SIZE|ขนาดหน้าจอเมนู
+EX|ACTIVE|ใช้งาน
+EX|PASSIVE|ติดตัว
+EX|UNINVITE|ยกเลิกคำเชิญ
+EX|REFRESH RATE|อัตรารีเฟรช
+EX|ULTIMATE|ท่าไม้ตาย
+EX|DEFENSE|ป้องกัน
+EX|NO QUESTS HERE|ไม่มีภารกิจที่นี่
+EX|CYCLONE|พายุหมุน
+EX|ONLINE|ออนไลน์
+EX|OFFLINE|ออฟไลน์
+EX|HOVER GEAR|ชี้ที่อุปกรณ์
+EX|TO SEE ITS HOME|เพื่อดูถิ่นกำเนิด
+EX|IN ANOTHER GAME|กำลังเล่นเกมอื่น
+EX|RECHARGE|ชาร์จใหม่
+EX|YOU RUN FASTER|คุณวิ่งเร็วขึ้น
+EX|AFTER A DODGE|หลังหลบหลีก
+EX|CPU USAGE|การใช้ซีพียู
+EX|RENDER DISTANCE|ระยะการมองเห็น
+EX|PERFORMANCE|ประสิทธิภาพ
+EX|CLICK A KEY TO CHANGE IT  -  RIGHT-CLICK: DEFAULT  -  RED: USED TWICE|คลิกเพื่อเปลี่ยนปุ่ม  -  คลิกขวาเพื่อคืนค่า  -  สีแดงคือปุ่มซ้ำ
+EX|INTERFACE|ส่วนติดต่อ
+EX|BUFF HUD|แถบบัฟ
+EX|MOVE FORWARD|เดินหน้า
+EX|SOUND|เสียง
+EX|SEND|ส่ง
+EX|IN YOUR WORLD|ในโลกของคุณ
+EX|YOU CAN INVITE THEM WHILE THEY ARE IN CUBE WORLD|เชิญได้เมื่อเพื่อนกำลังเล่น Cube World
+EX|INVITED|เชิญแล้ว
+EX|YOU JOINED|คุณเข้าร่วมแล้ว
+EX|PERMADEATH  -  JOURNEY ENDED|ตายถาวร  -  สิ้นสุดการเดินทาง
+EX|V-SYNC|ซิงก์แนวตั้ง
+EX|LOOP MUSIC|เล่นเพลงซ้ำ
+EX|ALLY AURA|ออร่าพันธมิตร
+EX|CAMERA|กล้อง
+EX|THIS WORLD'S PROGRESS WILL BE LOST:|ความคืบหน้าในโลกนี้จะหายไป
+EX|THE SKILL ON 4|สกิลปุ่ม 4
+EX|HOTBAR SLOT 3|แถบลัดช่อง 3
+EX|HOTBAR SLOT 2|แถบลัดช่อง 2
+EX|HOTBAR SLOT 1|แถบลัดช่อง 1
+EX|Next Charged Shot fires instantly.|ยิงชาร์จครั้งถัดไปได้ทันที
+EX|Special attacks dodge and strike critically.|การโจมตีพิเศษจะหลบหลีกและติดคริติคอล
+EX|Absorbing all damage taken by your bound ally.|รับความเสียหายทั้งหมดแทนพันธมิตรที่เชื่อมพันธะ
+EX|Calls a hammer of light down from the sky.|เรียกค้อนแสงลงมาจากฟ้า
+EX|Close-range kick that pushes an enemy away.|เตะศัตรูระยะประชิดให้กระเด็น
+EX|Quick roll out of harm's way.|กลิ้งหลบอย่างรวดเร็ว
+EX|Hold in the air to hover and fall slowly, to cross gaps or stay above the fray.|กดค้างกลางอากาศเพื่อลอยตัวและค่อย ๆ ร่อนลง ใช้ข้ามเหวหรือลอยเหนือสนามรบ
+EX|Basic water ray.|รังสีน้ำพื้นฐาน
+EX|Basic fire ray.|รังสีไฟพื้นฐาน
+EX|Defeat any boss here today.|กำจัดบอสตัวใดก็ได้ที่นี่ภายในวันนี้
+EX|Hold to draw a powerful arrow.|กดค้างเพื่อง้างธนูยิงศรทรงพลัง
+EX|Spinning boomerang throw.|ขว้างบูมเมอแรงหมุน
+EX| more of each blow.| ของความเสียหายแต่ละครั้งเพิ่มเติม
+EX|more of each blow.|ของความเสียหายแต่ละครั้งเพิ่มเติม
+EX|Barrier of water that takes hits for you.|เกราะน้ำรับการโจมตีแทนคุณ
+EX|Barrier of fire that takes hits for you.|เกราะไฟรับการโจมตีแทนคุณ
+EX| less damage to you.| ความเสียหายที่ได้รับลดลง
+EX|less damage to you.|ความเสียหายที่ได้รับลดลง
+EX|Spends mana to spin with your weapons, hitting every enemy around you.|ใช้มานาเพื่อหมุนอาวุธโจมตีศัตรูทุกตัวรอบกาย
+EX|Lets out a powerful shout that hits the enemies around you.|เปล่งเสียงคำรามทรงพลังโจมตีศัตรูรอบกาย
+EX|Leaping slam that hits the enemies around you.|กระโดดทุบพื้นโจมตีศัตรูรอบกาย
+EX|Warcry that shakes the enemies around you.|คำรามศึกสะเทือนศัตรูรอบกาย
+EX|Find this region's monsters first.|ค้นหามอนสเตอร์ในเขตนี้ก่อน
+EX|The list is full: remove a world first.|รายการเต็มแล้ว ลบโลกออกหนึ่งโลกก่อน
+EX|Slowed by frost.|เคลื่อนที่ช้าลงเพราะน้ำแข็ง
+EX|Next Fireball casts instantly with no mana cost.|ร่ายลูกไฟครั้งถัดไปได้ทันทีโดยไม่เสียมานา
+EX|Spends mana on a spinning fire blast.|ใช้มานาปล่อยเพลิงหมุนระเบิด
+EX|Run fast.|วิ่งเร็ว
+EX|While it lasts your special attacks evade blows and land critical hits, and your right button's special is Intercept.|ระหว่างที่มีผล ท่าพิเศษจะหลบการโจมตีและติดคริติคอล ท่าพิเศษคลิกขวาเปลี่ยนเป็นสกัดกั้น
+EX|Quick ranged water bolt.|ยิงกระสุนน้ำระยะไกลอย่างรวดเร็ว
+EX|Quick ranged fire bolt.|ยิงกระสุนไฟระยะไกลอย่างรวดเร็ว
+EX|Healing linked allies and boosting damage dealt.|รักษาพันธมิตรที่เชื่อมโยงและเพิ่มความเสียหายที่ทำได้
+EX|Scoring a kill triggers Bloodlust for 6 seconds, and fighting below 60% health keeps it going: your hits deal up to +35% bonus damage based on missing health and restore +8% stamina per hit.|เมื่อสังหารศัตรูจะกระหายเลือด 6 วินาที ผลคงอยู่หากต่อสู้ขณะพลังชีวิตต่ำกว่า 60% โจมตีแรงขึ้นสูงสุด 35% ตามพลังชีวิตที่หายไป และฟื้นความอึด 8% ต่อครั้ง
+EX|Up to +35% missing-HP hit damage and +8% stamina per hit.|โจมตีแรงขึ้นสูงสุด 35% ตามพลังชีวิตที่เสียไป และฟื้นความอึด 8% ต่อครั้ง
+EX|Opens a patch of quicksand that slows the enemies caught in it.|สร้างบ่อทรายดูดให้ศัตรูที่ติดอยู่เคลื่อนที่ช้าลง
+EX|It comes down where you aim, up to 20 blocks away: every enemy within 5 blocks takes 5 times your attack power and is stunned for 3 seconds. Its light heals you by 15% of your health, and every ally within 8 blocks of it.|ตกลงตรงจุดเล็งในระยะ 20 บล็อก ศัตรูในรัศมี 5 บล็อกได้รับความเสียหาย 5 เท่าของพลังโจมตีและมึนงง 3 วินาที แสงจะฟื้นพลังชีวิตให้คุณ 15% และรักษาพันธมิตรในรัศมี 8 บล็อก
+EX|Defeat %d enemies at night.|กำจัดศัตรู %d ตัวตอนกลางคืน
+EX|Dash strike straight to your target.|พุ่งตรงเข้าโจมตีเป้าหมาย
+EX|Active status effect.|สถานะที่กำลังมีผล
+EX|Heavy earthen fist with massive impact.|หมัดปฐพีหนักหน่วงที่มีแรงกระแทกมหาศาล
+EX|Links you to the ally you aim at within 40 blocks: for 6 seconds the damage they take is yours instead (less with Blood Oath), and Blood Pact heals you for part of the damage you deal. With no ally around, Self Bloodbound: 25% less damage taken (more with Blood Oath) and your hits heal you (Blood Pact's share, at least 6%). Upgrades: Blood Oath and Blood Pact.|เชื่อมพันธะกับพันธมิตรที่เล็งในระยะ 40 บล็อก รับความเสียหายแทน 6 วินาที คำสาบานเลือดช่วยลดความเสียหาย สัญญาเลือดฟื้นพลังชีวิตตามความเสียหายที่ทำได้ หากอยู่ลำพังจะรับความเสียหายลดลง 25% และดูดเลือดอย่างน้อย 6% อัปเกรดด้วยคำสาบานเลือดและสัญญาเลือด
+EX|Protected against extreme heat.|ป้องกันความร้อนจัด
+EX|Strikes from behind the enemy you aim at.|โจมตีจากด้านหลังศัตรูที่เล็งไว้
+EX|Kicks the enemy in front of you away, making room for your shots.|เตะศัตรูตรงหน้าให้กระเด็นเพื่อเปิดระยะยิง
+EX|Kicks back enemies who get too close for your shots.|เตะศัตรูที่เข้ามาใกล้เกินระยะยิงให้ถอยไป
+EX|Rapid burst of crossbow bolts.|ยิงหน้าไม้รัวเป็นชุด
+EX|Raise your shield against hits.|ยกโล่ขึ้นป้องกันการโจมตี
+EX|Shatters where it lands, poisoning the enemies it hits.|แตกเมื่อกระทบพื้น ทำให้ศัตรูที่โดนติดพิษ
+EX|Special attacks automatically dodge and deal critical hits.|ท่าพิเศษหลบการโจมตีและติดคริติคอลโดยอัตโนมัติ
+EX|Needs an enemy within 6 blocks and at least a quarter of your stamina, then spends all of it on 4 to 8 slashes from all sides, up to twice as strong with a full bar. Upgrades: Executioner and Relentless.|ต้องมีศัตรูในระยะ 6 บล็อกและความอึดอย่างน้อยหนึ่งในสี่ ใช้ความอึดทั้งหมดฟันจากรอบทิศ 4–8 ครั้ง แรงขึ้นสูงสุดสองเท่าเมื่อความอึดเต็ม อัปเกรดด้วยเพชฌฆาตและไม่ลดละ
+EX|Destroy all %d of its stations.|ทำลายสถานีทั้งหมด %d แห่ง
+EX|Landing your 4th combat hit triggers Opportunist's Trick: pilfers 12% stamina, grants +20% attack speed for 3 seconds, and shakes loose bonus gold coins.|ทุกการโจมตีครั้งที่ 4 จะใช้กลฉวยโอกาส ขโมยความอึด 12% เพิ่มความเร็วโจมตี 20% นาน 3 วินาที และทำให้เหรียญทองหล่นเพิ่ม
+EX|Backflip throwing 4 shurikens.|ตีลังกาถอยหลังพร้อมขว้างดาวกระจาย 4 ดอก
+EX|Clear %d different dungeons: their bosses, stations or Demon Portals.|พิชิตดันเจียนต่างกัน %d แห่ง โดยกำจัดบอส ทำลายสถานีหรือประตูปีศาจ
+EX|Visit %d villages, dungeons or landmarks.|เยี่ยมชมหมู่บ้าน ดันเจียน หรือจุดสำคัญ %d แห่ง
+EX|Ride your pet for %d blocks.|ขี่สัตว์เลี้ยงเป็นระยะทาง %d บล็อก
+EX|Buff that speeds up your attacks.|บัฟเพิ่มความเร็วโจมตี
+EX|Heightened dodge against incoming attacks.|เพิ่มโอกาสหลบการโจมตี
+EX|A Mana Pump in this region reduces your mana generation. Destroy it to end this.|เครื่องสูบมานาในเขตนี้ทำให้ฟื้นมานาช้าลง ทำลายเครื่องเพื่อยกเลิกผล
+EX|Defeat a boss in one of the rooms in its depths.|กำจัดบอสในห้องใดก็ได้ที่อยู่ลึกเข้าไป
+EX|Defeat %d bosses.|กำจัดบอส %d ตัว
+EX|Taking hits builds Stoneform (up to 3 stacks, 6s, -7% damage taken each). At 3 stacks your next strike unleashes a Seismic Counter shockwave dealing +35% bonus damage and knocking back nearby foes.|เมื่อถูกโจมตีจะสะสมกายาศิลาสูงสุด 3 ชั้น นาน 6 วินาที ลดความเสียหายที่ได้รับชั้นละ 7% เมื่อครบ 3 ชั้น การโจมตีถัดไปจะปล่อยคลื่นสะเทือนสวนกลับ สร้างความเสียหายเพิ่ม 35% และผลักศัตรูใกล้เคียง
+EX|Barrage of fire missiles.|ระดมยิงกระสุนเพลิง
+EX|Close-range water strikes.|โจมตีระยะประชิดด้วยน้ำ
+EX|Weaving any active skill into combat triggers Rallying Resolve for 4 seconds, accelerating your weapon combos and sharpening critical strikes.|ใช้สกิลระหว่างต่อสู้เพื่อปลุกขวัญ 4 วินาที ทำคอมโบอาวุธเร็วขึ้นและเพิ่มโอกาสคริติคอล
+EX|Close-range fire strikes.|โจมตีระยะประชิดด้วยไฟ
+EX|Fiery funnel chasing and burning nearby enemies.|พายุเพลิงไล่เผาศัตรูใกล้เคียง
+EX|Burst of water that heals you and hits enemies.|ระเบิดน้ำรักษาคุณและโจมตีศัตรู
+EX|Summons a roving fiery tornado that burns enemies.|เรียกพายุเพลิงเคลื่อนที่ไปเผาศัตรู
+EX|Steerable stream of fire that burns enemies.|สายน้ำเพลิงบังคับทิศทางได้ เผาศัตรูที่โดน
+EX|Quicksand that holds enemies.|ทรายดูดตรึงศัตรู
+EX|Spends all your stamina on 4 to 8 lethal slashes.|ใช้ความอึดทั้งหมดฟันสังหาร 4–8 ครั้ง
+EX|Travel to %d different places.|เดินทางไปยังสถานที่ต่างกัน %d แห่ง
+EX|Regenerating 15% max HP over 4 seconds.|ฟื้น 15% ของพลังชีวิตสูงสุดใน 4 วินาที
+EX|Every dodge roll channels Windstep Grace, immediately refunding 15% mana and boosting critical hit chance by 25% for 3 seconds.|ทุกครั้งที่กลิ้งหลบจะได้รับพรแห่งสายลม ฟื้นมานาทันที 15% และเพิ่มโอกาสคริติคอล 25% นาน 3 วินาที
+EX|Rapid flurry of dagger stabs.|แทงมีดสั้นรัวอย่างรวดเร็ว
+EX|Wards an ally, or you alone, with orbiting shields for 8s.|สร้างโล่โคจรป้องกันพันธมิตรหรือตัวคุณเมื่ออยู่ลำพัง นาน 8 วินาที
+EX|Stuns enemies, then hurts them in smoke you are invisible in for 8s.|ทำให้ศัตรูมึนงงแล้วสร้างความเสียหายในควัน คุณล่องหนในควันนาน 8 วินาที
+EX|Arrows rain on the spot you aim at for 6s.|ห่าธนูตกตรงจุดเล็งนาน 6 วินาที
+EX|Casting skills fuels +15% attack speed & +10% crit for 4s.|ใช้สกิลแล้วเพิ่มความเร็วโจมตี 15% และโอกาสคริติคอล 10% นาน 4 วินาที
+EX|Dodge rolling restores 15% mana and grants +25% crit for 3s.|กลิ้งหลบแล้วฟื้นมานา 15% และเพิ่มโอกาสคริติคอล 25% นาน 3 วินาที
+EX|Defeat %d %s.|กำจัด %d ตัว ชนิด %s
+EX|Temporarily increases armor.|เพิ่มเกราะชั่วคราว
+EX|Levitate through the air.|ลอยตัวกลางอากาศ
+EX|Releases a water vortex that hits the enemies around you, stronger with spell power.|ปล่อยวังวนน้ำโจมตีศัตรูรอบตัว แรงขึ้นตามพลังเวท
+EX|Hurls a blazing vortex that scorches the enemies around you, stronger with spell power.|ปล่อยวังวนเพลิงเผาศัตรูรอบตัว แรงขึ้นตามพลังเวท
+EX|Hold to hit the enemies along a stream of water, stronger with spell power.|กดค้างเพื่อโจมตีศัตรูตามแนวสายน้ำ แรงขึ้นตามพลังเวท
+EX|Unleashes a wide burst of fire around you that hits the enemies near, stronger with spell power.|ระเบิดเพลิงเป็นวงกว้างโจมตีศัตรูใกล้ตัว แรงขึ้นตามพลังเวท
+EX|Hold to burn the enemies along a beam of flame, stronger with spell power.|กดค้างเพื่อเผาศัตรูตามแนวลำแสงเพลิง แรงขึ้นตามพลังเวท
+EX|Temporarily boosts attack and spell power.|เพิ่มพลังโจมตีและพลังเวทชั่วคราว
+EX|Hits build Stoneform (up to -21% dmg); 3 stacks trigger Seismic Counter.|ถูกโจมตีแล้วสะสมกายาศิลา ลดความเสียหายสูงสุด 21% ครบ 3 ชั้นจะสวนกลับด้วยคลื่นสะเทือน
+EX|Channeled stream of healing water.|ร่ายสายน้ำรักษาอย่างต่อเนื่อง
+EX|Floating bubbles of water.|ฟองน้ำเวทลอยกลางอากาศ
+EX|Channeled beam of water.|ร่ายลำแสงวารีอย่างต่อเนื่อง
+EX|Defeat %d enemies of level %d or higher.|กำจัดศัตรู %d ตัวที่มีเลเวลตั้งแต่ %d ขึ้นไป
+EX|Backflip away from danger.|ตีลังกาถอยหลังหลบอันตราย
+EX|Your Arrow Storm lasts longer and its arrows hit harder.|พายุศรมีผลนานขึ้นและลูกศรสร้างความเสียหายมากขึ้น
+EX|Buff that speeds you up.|บัฟเพิ่มความเร็ว
+EX|Vanish and come out behind an enemy up to 25 blocks away with a critical strike. Your next 3 hits within 10 seconds are sure criticals too.|หายตัวไปด้านหลังศัตรูในระยะ 25 บล็อกแล้วโจมตีติดคริติคอล การโจมตีอีก 3 ครั้งภายใน 10 วินาทีจะติดคริติคอลแน่นอน
+EX|A shadow that does what you do.|ร่างเงาที่เลียนแบบการกระทำของคุณ
+EX|Calls up a shadow of yourself that shoots with you and uses your skills on 1 to 4 as you do.|เรียกร่างเงามายิงและใช้สกิลปุ่ม 1 ถึง 4 พร้อมกับคุณ
+EX|Your staff's basic ranged attack: builds your hit combo.|การโจมตีระยะไกลพื้นฐานของไม้เท้า ช่วยสะสมคอมโบ
+EX|Spends mana on quick piercing stabs that grow stronger with your hit combo.|ใช้มานาแทงทะลวงอย่างรวดเร็ว แรงขึ้นตามคอมโบ
+EX|Spends mana on a charged, high-damage shot that grows stronger with your hit combo.|ใช้มานาชาร์จยิงอย่างรุนแรง แรงขึ้นตามคอมโบ
+EX|Your basic ranged spell: fast bolts of water that build your hit combo.|เวทระยะไกลพื้นฐาน ยิงกระสุนน้ำรวดเร็วเพื่อสะสมคอมโบ
+EX|Lethal-hit survival effect is on cooldown.|ความสามารถรอดจากการโจมตีถึงตายกำลังคูลดาวน์
+EX|Emergency heal below 25% health is on cooldown.|การรักษาฉุกเฉินเมื่อพลังชีวิตต่ำกว่า 25% กำลังคูลดาวน์
+EX|Out of mana; tornado dying down.|มานาหมด พายุกำลังสลาย
+EX|Throws a flask of poison.|ขว้างขวดยาพิษ
+EX|The ally you aim at within 40 blocks takes 40% less damage for 8 seconds (more with Aegis), and Bastion makes you take less damage while you protect them. With no ally around, the ward is on you. Upgrades: Aegis and Bastion.|พันธมิตรที่เล็งในระยะ 40 บล็อกรับความเสียหายลดลง 40% นาน 8 วินาที โล่พิทักษ์ช่วยลดได้อีก ปราการลดความเสียหายที่คุณได้รับขณะปกป้องผู้อื่น หากไม่มีพันธมิตรใกล้ตัว โล่จะป้องกันคุณแทน อัปเกรดด้วยโล่พิทักษ์และปราการ
+EX|Activates Scout's Swiftness, speeding up your movement and attacks for its duration.|ใช้ความปราดเปรียวของหน่วยลาดตระเวน เพิ่มความเร็วเคลื่อนที่และโจมตีตลอดระยะเวลาที่มีผล
+EX|Activates War Frenzy, greatly increasing your attack speed for its duration.|เข้าสู่ภาวะคลั่งศึก เพิ่มความเร็วโจมตีอย่างมากตลอดระยะเวลาที่มีผล
+EX|Hold to stay unseen: your attacks from hiding are Ambushes, and tree skills that work while sneaking come on.|กดค้างเพื่อซ่อนตัว การโจมตีจากที่ซ่อนจะเป็นการซุ่มโจมตี และสกิลที่มีผลขณะลอบเร้นจะทำงาน
+EX|Flies forward through enemies and comes back through them, hitting them again.|พุ่งทะลุศัตรูแล้ววกกลับมาโจมตีซ้ำ
+EX|You find more gold and enemies drop their gear more often.|พบทองมากขึ้นและศัตรูดรอปอุปกรณ์บ่อยขึ้น
+EX|You find more gold, and enemies drop gear more often.|พบทองมากขึ้นและศัตรูดรอปอุปกรณ์บ่อยขึ้น
+EX|Hold to crouch and sneak into position unseen.|กดค้างเพื่อย่อตัวและลอบเข้าประจำตำแหน่ง
+EX|Surging speed and fiery momentum.|เพิ่มความเร็วและแรงส่งแห่งเปลวเพลิง
+EX|Greatly boosts attack speed and combat momentum.|เพิ่มความเร็วโจมตีและแรงส่งในการต่อสู้อย่างมาก
+EX|Phased into the spirit realm.|เข้าสู่โลกวิญญาณ
+EX|The alpha's Shuriken: you flip backwards through the air, throwing 4 shurikens 125 ms apart where you aim.|ดาวกระจายแบบเวอร์ชันอัลฟา ตีลังกาถอยหลังพร้อมขว้างดาวกระจาย 4 ดอกไปยังจุดเล็ง ห่างกันดอกละ 125 มิลลิวินาที
+EX|Blink forward where you aim.|วาร์ปไปข้างหน้าตามทิศที่เล็ง
+EX|Heavy overhead slam.|ทุบลงจากเหนือศีรษะอย่างหนัก
+EX|Surrounds you in a swirling barrier that absorbs incoming damage. Retouch waits longer between uses (the cooldown here); the Mana Shield tree skill is apart from it: hits do up to 50% less damage while your mana is at least half full.|สร้างเกราะหมุนรอบตัวเพื่อดูดซับความเสียหาย ในม็อดนี้ สกิลนี้มีคูลดาวน์นานขึ้น ส่วนสกิลโล่มานาในผังสกิลทำงานแยกกัน โดยลดความเสียหายสูงสุด 50% เมื่อมีมานาอย่างน้อยครึ่งหลอด
+EX|Bursts 10 blocks around you, striking hard and stunning, then hurts every enemy inside twice a second. In the smoke monsters see you only from right beside you, and you hit harder. Upgrades: Night Shroud and Smoke Veil.|ระเบิดในรัศมี 10 บล็อก โจมตีหนักและทำให้มึนงง จากนั้นสร้างความเสียหายวินาทีละ 2 ครั้ง ในควันมอนสเตอร์จะเห็นคุณเมื่ออยู่ชิดตัวเท่านั้น และคุณโจมตีแรงขึ้น อัปเกรดด้วยม่านราตรีและม่านควัน
+EX|Defeat its boss, or destroy its Demon Portal.|กำจัดบอสหรือทำลายประตูปีศาจ
+EX|Your next hit is a sure critical.|การโจมตีครั้งถัดไปติดคริติคอลแน่นอน
+EX|Steadies your aim: your next hit within 3 seconds is a sure critical.|ตั้งสมาธิเล็ง การโจมตีครั้งถัดไปภายใน 3 วินาทีติดคริติคอลแน่นอน
+EX|Close-range kick.|เตะระยะประชิด
+EX|Quick melee kick.|เตะอย่างรวดเร็วในระยะประชิด
+EX|Latches onto terrain, buildings, trees or enemies up to 80 blocks away and zips you there. Hooking an enemy ends in a kick for 1.5 times your attack power that knocks them back. Upgrades: Long Line and Flying Kick.|ยิงตะขอเกี่ยวพื้น อาคาร ต้นไม้ หรือศัตรูในระยะ 80 บล็อกแล้วดึงตัวเข้าหา หากเกี่ยวศัตรูจะจบด้วยลูกเตะที่แรง 1.5 เท่าของพลังโจมตีและผลักศัตรูถอยไป อัปเกรดด้วยสายเกี่ยวระยะไกลและเตะเหินเวหา
+EX|Spinning whirlwind attack.|หมุนโจมตีดุจพายุ
+EX|Kicks the enemy in front of you back.|เตะศัตรูตรงหน้าให้ถอยไป
+EX|Temporarily increases maximum health.|เพิ่มพลังชีวิตสูงสุดชั่วคราว
+EX|More armor and maximum health.|เพิ่มเกราะและพลังชีวิตสูงสุด
+EX|An older version of the mod (FixPack.fip) started as well, so it has been switched off. Restart Cube World to play with Cube World Retouch.|ตรวจพบม็อดรุ่นเก่า FixPack.fip ทำงานพร้อมกัน จึงปิดการทำงานแล้ว โปรดเริ่ม Cube World ใหม่เพื่อเล่น Cube World Retouch
+EX|Releases bubbles around you that heal your allies and hurt enemies they touch.|ปล่อยฟองน้ำเวทรอบตัว รักษาพันธมิตรและทำร้ายศัตรูที่สัมผัส
+EX|Heavy strike from hiding.|โจมตีหนักจากที่ซ่อน
+EX|Shielding your ally and reducing incoming damage on yourself.|กำลังป้องกันพันธมิตรและลดความเสียหายที่คุณได้รับ
+EX|Falls up to 50 blocks away: every enemy within 9 blocks of the spot takes 70% of your attack power three times a second and walks at half speed. Upgrades: Split Shot and Eagle Eye.|ห่าธนูตกในระยะไม่เกิน 50 บล็อก ศัตรูในรัศมี 9 บล็อกได้รับความเสียหาย 70% ของพลังโจมตี วินาทีละ 3 ครั้ง และเดินช้าลงครึ่งหนึ่ง อัปเกรดด้วยศรแยกและตาเหยี่ยว
+EX|Hold to spin with your weapon, hitting every enemy around you again and again as you move.|กดค้างเพื่อหมุนอาวุธโจมตีศัตรูรอบตัวซ้ำ ๆ ขณะเคลื่อนที่
+EX|Illusory shadow clone active.|ร่างเงากำลังทำงาน
+EX|Lunges at the enemy in front of you and strikes as you arrive.|พุ่งเข้าหาศัตรูตรงหน้าและโจมตีเมื่อถึงตัว
+EX|Spends mana on a swirling water wave.|ใช้มานาสร้างคลื่นน้ำวน
+EX|Spinning melee cleave.|หมุนฟันกวาดระยะประชิด
+EX|Protected against poison and plague.|ป้องกันพิษและโรคระบาด
+EX|Solo weave: boosted HP & mana regeneration, +damage, and +15% haste.|พันธะเดี่ยว ฟื้นพลังชีวิตและมานาเร็วขึ้น เพิ่มความเสียหายและความเร่ง 15%
+EX|Springs you backwards through the air, away from enemies up close.|กระโดดถอยหลังเพื่อหนีศัตรูที่เข้ามาใกล้
+EX|You find more gold and shops pay you more.|พบทองมากขึ้นและขายของได้ราคาดีขึ้น
+EX|Defeat %d enemies with %d stars or more.|กำจัดศัตรู %d ตัวที่มีดาวตั้งแต่ %d ดวงขึ้นไป
+EX|Hurts enemies in the smoke. Inside it you are invisible and dodge more.|สร้างความเสียหายแก่ศัตรูในควัน คุณล่องหนและหลบเก่งขึ้นเมื่ออยู่ในควัน
+EX|Channeled beam of fire.|ร่ายลำแสงเพลิงอย่างต่อเนื่อง
+EX|Charges and detonates a ring of fire.|ชาร์จแล้วระเบิดไฟเป็นวง
+EX|Your basic ranged spell: builds your hit combo and can give you Instant Fire.|เวทระยะไกลพื้นฐาน สะสมคอมโบและมีโอกาสเปิดใช้ไฟฉับพลัน
+EX|Your staff's basic ranged attack: builds your hit combo and can give you Instant Fire.|การโจมตีระยะไกลพื้นฐานของไม้เท้า สะสมคอมโบและมีโอกาสเปิดใช้ไฟฉับพลัน
+EX|Hooks onto anything up to 80 blocks away and pulls you there.|เกี่ยวเป้าหมายในระยะ 80 บล็อกแล้วดึงคุณเข้าไป
+EX|Arrows rain on the spot you aimed at, striking and slowing the enemies there.|ห่าธนูตกลงตรงจุดเล็ง โจมตีศัตรูและทำให้เคลื่อนที่ช้าลง
+EX|Defeat any boss here.|กำจัดบอสตัวใดก็ได้ที่นี่
+EX|The Flame of Power you lit in this region raises your power here.|เปลวไฟแห่งพลังที่คุณจุดในเขตนี้เพิ่มพลังให้คุณที่นี่
+EX|The Flames of Power you lit in this region raise your power here.|เปลวไฟแห่งพลังที่คุณจุดในเขตนี้เพิ่มพลังให้คุณที่นี่
+EX|The %d Flames of Power you lit in this region raise your power here.|เปลวไฟแห่งพลังทั้ง %d จุดที่คุณจุดในเขตนี้เพิ่มพลังให้คุณที่นี่
+EX|Takes an ally's damage for 6s, or fortifies you alone.|รับความเสียหายแทนพันธมิตร 6 วินาที หรือเสริมการป้องกันเมื่ออยู่ลำพัง
+EX|Links you and your allies for 10s, or fills you up alone.|เชื่อมคุณกับพันธมิตร 10 วินาที หรือเติมพลังเมื่ออยู่ลำพัง
+EX|Restoring health over time.|ฟื้นพลังชีวิตอย่างต่อเนื่อง
+EX|Taking poison damage over time.|ได้รับความเสียหายจากพิษอย่างต่อเนื่อง
+EX|Explosive fire projectile.|กระสุนเพลิงระเบิด
+EX|Makes you invisible to enemies for its duration. Retouch: you move 1.5 times as fast meanwhile.|ล่องหนจากสายตาศัตรูตลอดระยะเวลาที่มีผล ในม็อดนี้ คุณจะเคลื่อนที่เร็วขึ้นเป็น 1.5 เท่าด้วย
+EX|Turns you invisible.|ทำให้คุณล่องหน
+EX|Hurts enemies in the smoke. Inside it you are invisible.|ทำร้ายศัตรูในควัน คุณล่องหนเมื่ออยู่ในควัน
+EX|Hold to heal the ally under your crosshair, or yourself, with a stream of water. Retouch: it also scalds the enemies caught in its bubble.|กดค้างเพื่อใช้สายน้ำรักษาพันธมิตรตรงเป้าเล็งหรือตัวเอง ในม็อดนี้ น้ำร้อนจะลวกศัตรูในฟองน้ำเวทด้วย
+EX|Earn %d gold, any way you like.|หาทอง %d เหรียญด้วยวิธีใดก็ได้
+EX|Gather %d plants, ores, feathers, claws and the like.|เก็บพืช แร่ ขนนก กรงเล็บ หรือวัตถุดิบอื่น ๆ %d ชิ้น
+EX|Spends mana on a charged crushing blow for heavy damage.|ใช้มานาชาร์จการโจมตีบดขยี้อย่างรุนแรง
+EX|Unleashes a ground-shattering strike in front of you for heavy burst damage.|ทุบพื้นตรงหน้าจนแตก สร้างความเสียหายรุนแรงในครั้งเดียว
+EX|Your attack while sneaking or camouflaged: heavy burst damage.|โจมตีอย่างรุนแรงขณะลอบเร้นหรือพรางตัว
+EX|Powerful legs put extra spring in your dodge roll, carry it a bit farther and make the burst of speed after it last 25% longer; your first attack within 2.5 seconds of jumping or dodging deals +25% Leap Strike bonus damage.|ขาที่แข็งแรงช่วยให้กลิ้งหลบได้ไกลขึ้นเล็กน้อยและวิ่งเร็วหลังกลิ้งได้นานขึ้น 25% การโจมตีครั้งแรกภายใน 2.5 วินาทีหลังกระโดดหรือหลบจะได้โบนัสโจมตีกระโจน 25%
+EX|Next attack deals +25% bonus damage.|การโจมตีครั้งถัดไปแรงขึ้น 25%
+EX|Next active skill consumes charges for +%d%% bonus damage.|สกิลที่ใช้ครั้งถัดไปจะใช้ประจุเพื่อเพิ่มความเสียหาย +%d%%
+EX|Protected by a friendly Berserker who takes your damage.|เบอร์เซิร์กเกอร์ฝ่ายเดียวกันกำลังรับความเสียหายแทนคุณ
+EX|Solo fury: %.0f%% less damage taken, your hits heal you for %.0f%% of their damage.|โทสะเดี่ยว รับความเสียหายลดลง %.0f%% และฟื้นพลังชีวิต %.0f%% ของความเสียหายที่ทำได้
+EX|Blocks knockback and reduces incoming damage.|ป้องกันการกระเด็นและลดความเสียหายที่ได้รับ
+EX|Shielding your target ally, reducing their incoming damage.|กำลังป้องกันพันธมิตรเป้าหมาย ลดความเสียหายที่ได้รับ
+EX|Magical barrier absorbing incoming damage.|เกราะเวทดูดซับความเสียหายที่ได้รับ
+EX|Fires a volley of fast bolts for heavy sustained damage.|ระดมยิงกระสุนเวทอย่างรวดเร็ว สร้างความเสียหายสูงต่อเนื่อง
+EX|Kills or falling below 60% HP ignite up to +35% missing-HP damage.|สังหารศัตรูหรือมีพลังชีวิตต่ำกว่า 60% จะโจมตีแรงขึ้นสูงสุด 35% ตามพลังชีวิตที่เสียไป
+EX|Dodges go a bit farther and their speed lasts 25% longer; attacks after jumping or dodging deal +25% damage.|หลบได้ไกลขึ้นเล็กน้อยและวิ่งเร็วได้นานขึ้น 25% โจมตีหลังกระโดดหรือหลบแรงขึ้น 25%
+EX|Healing over time and +%.0f%% damage from a friendly Water Mage.|จอมเวทวารีฝ่ายเดียวกันฟื้นพลังชีวิตให้ต่อเนื่องและเพิ่มความเสียหาย +%.0f%%
+EX|Sneak, harder for enemies to see.|ลอบเร้นให้ศัตรูมองเห็นยากขึ้น
+EX|Move quietly, harder to see.|เคลื่อนไหวเงียบ ๆ ให้สังเกตเห็นยากขึ้น
+EX|Close to death, you catch your breath and heal at once.|เมื่อใกล้ตายจะตั้งหลักและฟื้นพลังชีวิตทันที
+EX|Temporarily increases magical resistance.|เพิ่มความต้านทานเวทชั่วคราว
+EX|Type a seed first, or roll the dice.|พิมพ์เลขสร้างโลกหรือกดลูกเต๋าเพื่อสุ่มก่อน
+EX|Taking %.0f%% less damage from a friendly Guardian's ward.|โล่ของผู้พิทักษ์ฝ่ายเดียวกันลดความเสียหายที่ได้รับ %.0f%%
+EX|Hits hurt you much less while you hold your ground.|เมื่อยืนหยัดอยู่กับที่จะรับความเสียหายน้อยลงมาก
+EX|The arrows of your Arrow Storm split as they fall and cover more ground.|ลูกศรของพายุศรจะแตกออกขณะตกลงมา ครอบคลุมพื้นที่กว้างขึ้น
+EX|Slowed by quicksand.|เคลื่อนที่ช้าลงเพราะทรายดูด
+EX|Every 4th strike steals 12% stamina, +20% speed (3s) & bonus gold.|ทุกการโจมตีครั้งที่ 4 ขโมยความอึด 12% เพิ่มความเร็ว 20% นาน 3 วินาทีและได้ทองเพิ่ม
+EX|Enemies drop their gear more often and you find more gold.|ศัตรูดรอปอุปกรณ์บ่อยขึ้นและคุณพบทองมากขึ้น
+EX|Protected against freezing cold.|ป้องกันความหนาวจัด
+EX|When struck below 50% health (20s cooldown), you shed your scales to cleanse slows and stuns, regenerate 15% max HP over 4 seconds, and splash nearby enemies with toxic acid.|เมื่อถูกโจมตีขณะพลังชีวิตต่ำกว่า 50% จะลอกเกล็ดเพื่อล้างสถานะเชื่องช้าและมึนงง ฟื้น 15% ของพลังชีวิตสูงสุดใน 4 วินาที และสาดกรดพิษใส่ศัตรูใกล้เคียง คูลดาวน์ 20 วินาที
+EX|World deleted.|ลบโลกแล้ว
+EX|Invisible to enemies and +50% movement speed.|ศัตรูมองไม่เห็นคุณและเคลื่อนที่เร็วขึ้น 50%
+EX|Greatly increases movement and attack speed.|เพิ่มความเร็วเคลื่อนที่และโจมตีอย่างมาก
+EX|Fires a burst of fiery bolts at the enemies ahead.|ยิงกระสุนเพลิงเป็นชุดใส่ศัตรูตรงหน้า
+EX|Heavy water orb.|ลูกแก้วน้ำหนักหน่วง
+EX|Hold to block incoming attacks at the cost of stamina.|กดค้างเพื่อใช้ความอึดป้องกันการโจมตี
+EX|Hold to run fast across the land, at the cost of stamina.|กดค้างเพื่อใช้ความอึดวิ่งเร็วไปตามพื้น
+EX|Hold to dash across the battlefield, at the cost of stamina.|กดค้างเพื่อใช้ความอึดพุ่งข้ามสนามรบ
+EX|Every 3rd hit rends for +30% bonus dmg (+50% at night) & +10% stamina.|ทุกการโจมตีครั้งที่ 3 ฉีกกระชากแรงขึ้น 30% (กลางคืน 50%) และฟื้นความอึด 10%
+EX|Every 3rd consecutive strike unleashes Rending Claws, dealing +30% bonus damage (+50% at night) and restoring 10% stamina.|โจมตีติดกันครั้งที่ 3 จะใช้กรงเล็บฉีกกระชาก สร้างความเสียหายเพิ่ม 30% (กลางคืน 50%) และฟื้นความอึด 10%
+EX|Hurls a heavy fireball that hits an area; with Instant Fire it casts at once and costs no mana.|ขว้างลูกไฟหนักโจมตีเป็นพื้นที่ หากมีไฟฉับพลันจะร่ายทันทีโดยไม่เสียมานา
+EX|Spends mana on a large orb of water that hits an area.|ใช้มานาสร้างลูกแก้วน้ำขนาดใหญ่โจมตีเป็นพื้นที่
+EX|THIS PERMADEATH CHARACTER CAN NO LONGER PLAY.|ตัวละครโหมดตายถาวรนี้ไม่สามารถเล่นต่อได้
+EX|ONE LIFE: DEATH DELETES THE CHARACTER.|มีชีวิตเดียว เมื่อตายตัวละครจะถูกลบ
+EX|SPENDS MANA ON A STRONGER ATTACK THAT GROWS WITH YOUR HIT COMBO.|ใช้มานาโจมตีรุนแรงขึ้นตามคอมโบ
+EX|Absorbing ally damage; your hits heal you (Blood Pact).|รับความเสียหายแทนพันธมิตรและฟื้นพลังชีวิตเมื่อโจมตีด้วยสัญญาเลือด
+EX|Night or low-HP strikes drain 6% HP; kills grant +20% speed (4s).|โจมตีกลางคืนหรือใส่ศัตรูพลังชีวิตต่ำจะดูดเลือด 6% สังหารแล้วเพิ่มความเร็ว 20% นาน 4 วินาที
+EX|At night (or against wounded enemies below 50% HP anytime), your hits drain 6% of damage dealt as health. Every kill triggers Shadow Rush (+20% attack speed & sprint burst for 4s).|เมื่อโจมตีตอนกลางคืนหรือโจมตีศัตรูที่พลังชีวิตต่ำกว่า 50% เวลาใดก็ได้ จะฟื้นพลังชีวิต 6% ของความเสียหายที่ทำได้ ทุกการสังหารจะเปิดใช้พุ่งทะยานเงา เพิ่มความเร็วโจมตี 20% และเร่งฝีเท้า 4 วินาที
+EX|Fast strikes that build your hit combo and give back a little mana when they hit (Retouch: a tenth of the game's).|โจมตีรวดเร็วเพื่อสะสมคอมโบและฟื้นมานาเล็กน้อยเมื่อโจมตีโดน ในม็อดนี้ จะฟื้นหนึ่งในสิบของเกมเดิม
+EX|Hit below 50% HP: cleanses, heals 15% HP over 4s & bursts acid (20s CD).|ถูกโจมตีเมื่อพลังชีวิตต่ำกว่า 50% จะล้างสถานะ ฟื้นพลังชีวิต 15% ใน 4 วินาทีและพ่นกรด คูลดาวน์ 20 วินาที
+EX|Every 4th hit or kill harvests a Soul Charge (max 5, 12s), restoring 3% HP and 8% mana. Casting an active skill consumes your charges to deal +6% bonus damage per stack (up to +30%).|ทุกการโจมตีครั้งที่ 4 หรือเมื่อสังหารจะได้ประจุวิญญาณ สูงสุด 5 ชั้น นาน 12 วินาที ฟื้นพลังชีวิต 3% และมานา 8% เมื่อใช้สกิลจะใช้ประจุเพิ่มความเสียหายชั้นละ 6% สูงสุด 30%
+EX|Every 4th hit or kill harvests Soul Charges (+HP/MP); skills deal up to +30%.|ทุกการโจมตีครั้งที่ 4 หรือเมื่อสังหารจะเก็บประจุวิญญาณ ฟื้นพลังชีวิตและมานา เพิ่มความเสียหายสกิลสูงสุด 30%
+EX|Orbiting knight shields cutting the damage you take by %.0f%%.|โล่อัศวินโคจรลดความเสียหายที่ได้รับ %.0f%%
+EX|Retouch: channels a fiery vortex onto the enemy under your crosshair, burning every foe within 5 blocks twice a second for half your spell power (+|ร่ายวังวนเพลิงใส่ศัตรูตรงเป้า เผาศัตรูในรัศมี 5 บล็อกวินาทีละ 2 ครั้ง ครั้งละครึ่งหนึ่งของพลังเวท (+
+PF|Retouch: channels a fiery vortex onto the enemy under your crosshair, burning every foe within 5 blocks twice a second for half your spell power (+|ร่ายวังวนเพลิงใส่ศัตรูตรงเป้า เผาศัตรูในรัศมี 5 บล็อกวินาทีละ 2 ครั้ง ครั้งละครึ่งหนึ่งของพลังเวท (+
+EX|Retouch: charges and erupts 8 blocks around you, healing you and your allies for 2.5 times your spell power and hitting enemies for 75% of a Fire Explosion (+|ชาร์จแล้วระเบิดรอบตัวในระยะ 8 บล็อก รักษาคุณและพันธมิตร 2.5 เท่าของพลังเวท และโจมตีศัตรูแรง 75% ของระเบิดเพลิง (+
+PF|Retouch: charges and erupts 8 blocks around you, healing you and your allies for 2.5 times your spell power and hitting enemies for 75% of a Fire Explosion (+|ชาร์จแล้วระเบิดรอบตัวในระยะ 8 บล็อก รักษาคุณและพันธมิตร 2.5 เท่าของพลังเวท และโจมตีศัตรูแรง 75% ของระเบิดเพลิง (+
+EX|Hunt (find monsters)|ล่า (ค้นหามอนสเตอร์)
+EX|Teleports you forward. Retouch: costs 0.2% less mana a level, up to 20% less from level 101 (|วาร์ปไปข้างหน้า ในม็อดนี้ ใช้มานาลดลงเลเวลละ 0.2% สูงสุด 20% ตั้งแต่เลเวล 101 (
+PF|Teleports you forward. Retouch: costs 0.2% less mana a level, up to 20% less from level 101 (|วาร์ปไปข้างหน้า ในม็อดนี้ ใช้มานาลดลงเลเวลละ 0.2% สูงสุด 20% ตั้งแต่เลเวล 101 (
+EX|The health of your pet is increased by |พลังชีวิตสัตว์เลี้ยงเพิ่มขึ้น 
+EX|The health of your pet is increased by|พลังชีวิตสัตว์เลี้ยงเพิ่มขึ้น
+PF|The health of your pet is increased by |พลังชีวิตสัตว์เลี้ยงเพิ่มขึ้น 
+EX|Your attack and spell power is increased by |พลังโจมตีและพลังเวทเพิ่มขึ้น 
+EX|Your attack and spell power is increased by|พลังโจมตีและพลังเวทเพิ่มขึ้น
+PF|Your attack and spell power is increased by |พลังโจมตีและพลังเวทเพิ่มขึ้น 
+EX|Your health regeneration is increased by |การฟื้นพลังชีวิตเพิ่มขึ้น 
+EX|Your health regeneration is increased by|การฟื้นพลังชีวิตเพิ่มขึ้น
+PF|Your health regeneration is increased by |การฟื้นพลังชีวิตเพิ่มขึ้น 
+EX|Your health is increased by |พลังชีวิตเพิ่มขึ้น 
+EX|Your health is increased by|พลังชีวิตเพิ่มขึ้น
+PF|Your health is increased by |พลังชีวิตเพิ่มขึ้น 
+EX|Your health regeneration is reduced by |การฟื้นพลังชีวิตลดลง 
+EX|Your health regeneration is reduced by|การฟื้นพลังชีวิตลดลง
+PF|Your health regeneration is reduced by |การฟื้นพลังชีวิตลดลง 
+EX|Your armor and resistance are reduced by |เกราะและความต้านทานลดลง 
+EX|Your armor and resistance are reduced by|เกราะและความต้านทานลดลง
+PF|Your armor and resistance are reduced by |เกราะและความต้านทานลดลง 
+EX|Shops charge you |ร้านค้าคิดราคา 
+EX|Shops charge you|ร้านค้าคิดราคา
+PF|Shops charge you |ร้านค้าคิดราคา 
+EX|Linked allies hit |พันธมิตรที่เชื่อมโยงโจมตี 
+EX|Linked allies hit|พันธมิตรที่เชื่อมโยงโจมตี
+PF|Linked allies hit |พันธมิตรที่เชื่อมโยงโจมตี 
+EX|Your tornado pulls enemies in at |พายุของคุณดึงศัตรูเข้าหาด้วยอัตรา 
+EX|Your tornado pulls enemies in at|พายุของคุณดึงศัตรูเข้าหาด้วยอัตรา
+PF|Your tornado pulls enemies in at |พายุของคุณดึงศัตรูเข้าหาด้วยอัตรา 
+EX|Spawns a tornado that chases enemies nearby and burns everything within 5 blocks while it drains 4 mana a second. Lasts |เรียกพายุไล่ล่าศัตรูใกล้เคียง เผาทุกสิ่งในรัศมี 5 บล็อก ใช้มานาวินาทีละ 4 หน่วย มีผลนาน 
+EX|Spawns a tornado that chases enemies nearby and burns everything within 5 blocks while it drains 4 mana a second. Lasts|เรียกพายุไล่ล่าศัตรูใกล้เคียง เผาทุกสิ่งในรัศมี 5 บล็อก ใช้มานาวินาทีละ 4 หน่วย มีผลนาน
+PF|Spawns a tornado that chases enemies nearby and burns everything within 5 blocks while it drains 4 mana a second. Lasts |เรียกพายุไล่ล่าศัตรูใกล้เคียง เผาทุกสิ่งในรัศมี 5 บล็อก ใช้มานาวินาทีละ 4 หน่วย มีผลนาน 
+EX|Death Combo hits |คอมโบมรณะโจมตี 
+EX|Death Combo hits|คอมโบมรณะโจมตี
+PF|Death Combo hits |คอมโบมรณะโจมตี 
+EX|Move in any direction and press |เคลื่อนที่ไปทิศใดก็ได้แล้วกด 
+EX|Move in any direction and press|เคลื่อนที่ไปทิศใดก็ได้แล้วกด
+PF|Move in any direction and press |เคลื่อนที่ไปทิศใดก็ได้แล้วกด 
+EX|Each kill heals |สังหารแต่ละครั้งฟื้นพลังชีวิต 
+EX|Each kill heals|สังหารแต่ละครั้งฟื้นพลังชีวิต
+PF|Each kill heals |สังหารแต่ละครั้งฟื้นพลังชีวิต 
+EX|Dropping below 25% health heals |เมื่อพลังชีวิตต่ำกว่า 25% จะฟื้นพลังชีวิต 
+EX|Dropping below 25% health heals|เมื่อพลังชีวิตต่ำกว่า 25% จะฟื้นพลังชีวิต
+PF|Dropping below 25% health heals |เมื่อพลังชีวิตต่ำกว่า 25% จะฟื้นพลังชีวิต 
+EX|Needs |ต้องการ 
+EX|Needs|ต้องการ
+EX|While bound, your hits heal you for |ขณะเชื่อมพันธะ การโจมตีจะฟื้นพลังชีวิต 
+EX|While bound, your hits heal you for|ขณะเชื่อมพันธะ การโจมตีจะฟื้นพลังชีวิต
+PF|While bound, your hits heal you for |ขณะเชื่อมพันธะ การโจมตีจะฟื้นพลังชีวิต 
+EX|A killing blow leaves you at 1 health instead. Ready again after |เมื่อถูกโจมตีถึงตายจะเหลือพลังชีวิต 1 หน่วย ใช้ได้อีกครั้งหลังจาก 
+EX|A killing blow leaves you at 1 health instead. Ready again after|เมื่อถูกโจมตีถึงตายจะเหลือพลังชีวิต 1 หน่วย ใช้ได้อีกครั้งหลังจาก
+PF|A killing blow leaves you at 1 health instead. Ready again after |เมื่อถูกโจมตีถึงตายจะเหลือพลังชีวิต 1 หน่วย ใช้ได้อีกครั้งหลังจาก 
+EX|lanterns above tier |ตะเกียงที่สูงกว่าระดับ 
+EX|lanterns above tier|ตะเกียงที่สูงกว่าระดับ
+PF|lanterns above tier |ตะเกียงที่สูงกว่าระดับ 
+EX|Your boat speed amounts to |ความเร็วเรือของคุณเท่ากับ 
+EX|Your boat speed amounts to|ความเร็วเรือของคุณเท่ากับ
+PF|Your boat speed amounts to |ความเร็วเรือของคุณเท่ากับ 
+EX|Your flying speed amounts to |ความเร็วในการบินเท่ากับ 
+EX|Your flying speed amounts to|ความเร็วในการบินเท่ากับ
+PF|Your flying speed amounts to |ความเร็วในการบินเท่ากับ 
+EX|Your swimming speed amounts to |ความเร็วในการว่ายน้ำเท่ากับ 
+EX|Your swimming speed amounts to|ความเร็วในการว่ายน้ำเท่ากับ
+PF|Your swimming speed amounts to |ความเร็วในการว่ายน้ำเท่ากับ 
+EX|Your riding speed amounts to |ความเร็วในการขี่สัตว์เท่ากับ 
+EX|Your riding speed amounts to|ความเร็วในการขี่สัตว์เท่ากับ
+PF|Your riding speed amounts to |ความเร็วในการขี่สัตว์เท่ากับ 
+EX|Your climbing speed amounts to |ความเร็วในการปีนเท่ากับ 
+EX|Your climbing speed amounts to|ความเร็วในการปีนเท่ากับ
+PF|Your climbing speed amounts to |ความเร็วในการปีนเท่ากับ 
+EX|Your quest moves on to |ภารกิจของคุณดำเนินต่อที่ 
+EX|Your quest moves on to|ภารกิจของคุณดำเนินต่อที่
+PF|Your quest moves on to |ภารกิจของคุณดำเนินต่อที่ 
+EX|While you protect an ally, hits do |ขณะปกป้องพันธมิตร คุณจะรับความเสียหาย 
+EX|While you protect an ally, hits do|ขณะปกป้องพันธมิตร คุณจะรับความเสียหาย
+PF|While you protect an ally, hits do |ขณะปกป้องพันธมิตร คุณจะรับความเสียหาย 
+EX|Binds you and the allies within |เชื่อมพันธะกับพันธมิตรในระยะ 
+EX|Binds you and the allies within|เชื่อมพันธะกับพันธมิตรในระยะ
+PF|Binds you and the allies within |เชื่อมพันธะกับพันธมิตรในระยะ 
+EX|Elite: level |ศัตรูชั้นยอด เลเวล 
+EX|Elite: level|ศัตรูชั้นยอด เลเวล
+EX|Your shields block |โล่ของคุณป้องกันได้ 
+EX|Your shields block|โล่ของคุณป้องกันได้
+PF|Your shields block |โล่ของคุณป้องกันได้ 
+EX|Each kill gives back |สังหารแต่ละครั้งจะฟื้น 
+EX|Each kill gives back|สังหารแต่ละครั้งจะฟื้น
+PF|Each kill gives back |สังหารแต่ละครั้งจะฟื้น 
+EX|Launches you forward and slams the ground where you land, hitting every enemy around. Tapping |พุ่งไปข้างหน้าแล้วทุบพื้นเมื่อลงถึงพื้น โจมตีศัตรูทุกตัวรอบข้าง แตะ 
+EX|Launches you forward and slams the ground where you land, hitting every enemy around. Tapping|พุ่งไปข้างหน้าแล้วทุบพื้นเมื่อลงถึงพื้น โจมตีศัตรูทุกตัวรอบข้าง แตะ
+PF|Launches you forward and slams the ground where you land, hitting every enemy around. Tapping |พุ่งไปข้างหน้าแล้วทุบพื้นเมื่อลงถึงพื้น โจมตีศัตรูทุกตัวรอบข้าง แตะ 
+EX|Defeat any boss of |กำจัดบอสตัวใดก็ได้ของ 
+EX|Defeat any boss of|กำจัดบอสตัวใดก็ได้ของ
+PF|Defeat any boss of |กำจัดบอสตัวใดก็ได้ของ 
+EX|Inside your smoke you dodge |ในควันของคุณ โอกาสหลบหลีกเพิ่มขึ้น 
+EX|Inside your smoke you dodge|ในควันของคุณ โอกาสหลบหลีกเพิ่มขึ้น
+PF|Inside your smoke you dodge |ในควันของคุณ โอกาสหลบหลีกเพิ่มขึ้น 
+EX|Spend |ใช้ 
+EX|Spend|ใช้
+EX|/SIT TO HEAL QUICKLY|/sit เพื่อนั่งฟื้นพลังชีวิตเร็วขึ้น
+EX|  -  ESC: CANCEL  -  BACKSPACE: NO KEY|  - Esc ยกเลิก - Backspace ล้างปุ่ม
+EX|-  ESC: CANCEL  -  BACKSPACE: NO KEY|- Esc ยกเลิก - Backspace ล้างปุ่ม
+EX| ARMOR, RESISTANCE BY DAY| เกราะและความต้านทานตอนกลางวัน
+EX|ARMOR, RESISTANCE BY DAY|เกราะและความต้านทานตอนกลางวัน
+EX| SPENT| ใช้ไปแล้ว
+EX|SPENT|ใช้ไปแล้ว
+EX|SCOUT'S SWIFTNESS|ความปราดเปรียวของหน่วยลาดตระเวน
+EX|MORE STARS,|ยิ่งมีดาวมาก
+EX|FAR FROM ITS HOME,|เมื่อห่างจากถิ่นกำเนิด
+EX| ABILITIES| ความสามารถ
+EX|ABILITIES|ความสามารถ
+EX|PASSIVES & RECHARGES|สกิลติดตัวและการชาร์จ
+EX| MANA/S| มานาต่อวินาที
+EX|MANA/S|มานาต่อวินาที
+EX|20 MANA + 4/S|20 มานา + 4 ต่อวินาที
+EX|%dS COOLDOWN|คูลดาวน์ %d วินาที
+EX|BACK NEAR HOME,|เมื่อกลับมาใกล้ถิ่นกำเนิด
+EX|4TH SKILL|สกิลที่ 4
+EX|USE / TALK|ใช้ / พูดคุย
+EX|SUGGESTIONS & FEEDBACK|ข้อเสนอแนะและความคิดเห็น
+EX|QUEST TRACKER ON / OFF|เปิด / ปิดแถบภารกิจ
+EX|: SIZE|ขนาด
+EX| OR ESC TO CLOSE| หรือ Esc เพื่อปิด
+EX|OR ESC TO CLOSE|หรือ Esc เพื่อปิด
+EX| QUEST DONE| ภารกิจสำเร็จ
+EX|QUEST DONE|ภารกิจสำเร็จ
+EX| QUESTS DONE| ภารกิจสำเร็จ
+EX|QUESTS DONE|ภารกิจสำเร็จ
+EX|MOVEMENT & RACE|การเคลื่อนที่และเผ่าพันธุ์
+EX|SORT BY RARITY, LEVEL AND KIND|เรียงตามความหายาก เลเวล และชนิด
+EX|THE GAME'S LIST INSTEAD OF THE GRID|ใช้รายการแบบเดิมแทนตาราง
+EX|25 STAMINA|ความอึด 25
+EX|20 STAMINA|ความอึด 20
+EX|30 MANA|มานา 30
+EX| SKILL POINTS?| แต้มสกิลหรือไม่
+EX|SKILL POINTS?|แต้มสกิลหรือไม่
+EX|) while your mana lasts.|) ตราบเท่าที่ยังมีมานา
+EX| less XP from kills.| ค่าประสบการณ์จากการสังหารลดลง
+EX|less XP from kills.|ค่าประสบการณ์จากการสังหารลดลง
+EX| more XP from kills.| ค่าประสบการณ์จากการสังหารเพิ่มขึ้น
+EX|more XP from kills.|ค่าประสบการณ์จากการสังหารเพิ่มขึ้น
+EX| hits are sure criticals.| ครั้งจะติดคริติคอลแน่นอน
+EX|hits are sure criticals.|ครั้งจะติดคริติคอลแน่นอน
+EX|%d Mana Pumps in this region reduce your mana generation. Destroy them to end this.|เครื่องสูบมานา %d เครื่องในเขตนี้ทำให้ฟื้นมานาช้าลง ทำลายทั้งหมดเพื่อยกเลิกผล
+EX| more times.| ครั้งเพิ่มเติม
+EX|more times.|ครั้งเพิ่มเติม
+EX| less likely to drop their gear.| โอกาสดรอปอุปกรณ์ลดลง
+EX|less likely to drop their gear.|โอกาสดรอปอุปกรณ์ลดลง
+EX| more likely to drop their gear.| โอกาสดรอปอุปกรณ์เพิ่มขึ้น
+EX|more likely to drop their gear.|โอกาสดรอปอุปกรณ์เพิ่มขึ้น
+EX| while standing still does it too.| ขณะยืนอยู่กับที่ก็ได้ผลเช่นกัน
+EX|while standing still does it too.|ขณะยืนอยู่กับที่ก็ได้ผลเช่นกัน
+EX| less of the damage you take on.| ของความเสียหายที่รับแทนลดลง
+EX|less of the damage you take on.|ของความเสียหายที่รับแทนลดลง
+EX|+20% attack speed from pilfered momentum.|เพิ่มความเร็วโจมตี 20% จากแรงส่งที่ขโมยมา
+EX| to roll clear of attacks: nothing hits you while you roll.| เพื่อกลิ้งหลบ ระหว่างกลิ้งจะไม่ถูกโจมตี
+EX|to roll clear of attacks: nothing hits you while you roll.|เพื่อกลิ้งหลบ ระหว่างกลิ้งจะไม่ถูกโจมตี
+EX|+15% attack speed and +10% crit after casting a skill.|หลังใช้สกิล ความเร็วโจมตีเพิ่ม 15% และโอกาสคริติคอลเพิ่ม 10%
+EX|+20% attack speed and sprint burst after a kill.|หลังสังหาร ความเร็วโจมตีเพิ่ม 20% และวิ่งเร็วขึ้น
+EX| of your health.| ของพลังชีวิตคุณ
+EX|of your health.|ของพลังชีวิตคุณ
+EX| harder on enemies below half health.| แรงขึ้นเมื่อศัตรูมีพลังชีวิตต่ำกว่าครึ่ง
+EX|harder on enemies below half health.|แรงขึ้นเมื่อศัตรูมีพลังชีวิตต่ำกว่าครึ่ง
+EX|+25% critical hit chance after dodge rolling.|หลังกลิ้งหลบ โอกาสคริติคอลเพิ่ม 25%
+EX| blocks for 10 seconds: 2.5% health a second and 25% more damage. With no ally linked, Tidal Reservoir: another 1.5% health a second, 6% mana a second and 15% haste. Upgrades: Soul Bond and Wide Weave.| บล็อก นาน 10 วินาที ฟื้นพลังชีวิตวินาทีละ 2.5% และโจมตีแรงขึ้น 25% หากไม่ได้เชื่อมกับใครจะฟื้นพลังชีวิตเพิ่มวินาทีละ 1.5% มานาวินาทีละ 6% และเพิ่มความเร่ง 15% อัปเกรดด้วยพันธะวิญญาณและสายใยไพศาล
+EX|blocks for 10 seconds: 2.5% health a second and 25% more damage. With no ally linked, Tidal Reservoir: another 1.5% health a second, 6% mana a second and 15% haste. Upgrades: Soul Bond and Wide Weave.|บล็อก นาน 10 วินาที ฟื้นพลังชีวิตวินาทีละ 2.5% และโจมตีแรงขึ้น 25% หากไม่ได้เชื่อมกับใครจะฟื้นพลังชีวิตเพิ่มวินาทีละ 1.5% มานาวินาทีละ 6% และเพิ่มความเร่ง 15% อัปเกรดด้วยพันธะวิญญาณและสายใยไพศาล
+EX| of it at once, once a minute.| ทันที นาทีละครั้ง
+EX|of it at once, once a minute.|ทันที นาทีละครั้ง
+EX| more time.| ครั้งเพิ่มเติม
+EX|more time.|ครั้งเพิ่มเติม
+EX| of hits, taking no damage.| ของการโจมตีโดยไม่รับความเสียหาย
+EX|of hits, taking no damage.|ของการโจมตีโดยไม่รับความเสียหาย
+EX| less fall damage.| ความเสียหายจากการตกที่สูงลดลง
+EX|less fall damage.|ความเสียหายจากการตกที่สูงลดลง
+EX| more fall damage.| ความเสียหายจากการตกที่สูงเพิ่มขึ้น
+EX|more fall damage.|ความเสียหายจากการตกที่สูงเพิ่มขึ้น
+EX| less gold.| ทองน้อยลง
+EX|less gold.|ทองน้อยลง
+EX| less stamina.| ความอึดน้อยลง
+EX|less stamina.|ความอึดน้อยลง
+EX| more stamina.| ความอึดมากขึ้น
+EX|more stamina.|ความอึดมากขึ้น
+EX| RANKS: CHOOSE WHAT TO MASTER. SHIFT-CLICK A SKILL TO LEARN IT UP TO MASTERY. A MASTERED SKILL TAKES MORE POINTS, EACH WORTH LESS.| ขั้น เลือกสกิลที่ต้องการฝึกให้เชี่ยวชาญ กด Shift พร้อมคลิกเพื่อเรียนจนเชี่ยวชาญ หลังจากนั้นยังเพิ่มแต้มได้แต่แต่ละแต้มให้ผลน้อยลง
+EX|RANKS: CHOOSE WHAT TO MASTER. SHIFT-CLICK A SKILL TO LEARN IT UP TO MASTERY. A MASTERED SKILL TAKES MORE POINTS, EACH WORTH LESS.|ขั้น เลือกสกิลที่ต้องการฝึกให้เชี่ยวชาญ กด Shift พร้อมคลิกเพื่อเรียนจนเชี่ยวชาญ หลังจากนั้นยังเพิ่มแต้มได้แต่แต่ละแต้มให้ผลน้อยลง
+EX| LOOT, 2X RED GEAR ODDS.| ของดรอป โอกาสได้อุปกรณ์สีแดง 2 เท่า
+EX|LOOT, 2X RED GEAR ODDS.|ของดรอป โอกาสได้อุปกรณ์สีแดง 2 เท่า
+EX| stars+| ดาวขึ้นไป
+EX|stars+|ดาวขึ้นไป
+EX|s and deals +|วินาที และสร้างความเสียหาย +
+EX| DONE  -  BONUS FOR ALL: +| สำเร็จ  -  โบนัสเมื่อครบทุกภารกิจ +
+EX|DONE  -  BONUS FOR ALL: +|สำเร็จ  -  โบนัสเมื่อครบทุกภารกิจ +
+EX| points in | แต้มใน 
+EX|points in|แต้มใน
+PF| points in | แต้มใน 
+EX|% less at level |% น้อยลงที่เลเวล 
+EX|% less at level|% น้อยลงที่เลเวล
+PF|% less at level |% น้อยลงที่เลเวล 
+EX|% damage at level |% ความเสียหายที่เลเวล 
+EX|% damage at level|% ความเสียหายที่เลเวล
+PF|% damage at level |% ความเสียหายที่เลเวล 
+EX|% at level |% ที่เลเวล 
+EX|% at level|% ที่เลเวล
+PF|% at level |% ที่เลเวล 
+EX| levels of | เลเวลของ 
+EX|levels of|เลเวลของ
+PF| levels of | เลเวลของ 
+EX|CHARACTER|ตัวละคร
+EX|LOOT|ของดรอป
+EX|XP|ค่าประสบการณ์
+EX|RED GEAR ODDS|โอกาสได้อุปกรณ์สีแดง
+EX|2X|2 เท่า
+EX|Pet %s reached level %d|สัตว์เลี้ยง %s เลเวลถึง %d แล้ว
+EX|Opportunist's Trick|กลฉวยโอกาส
+EX|Rending Claws|กรงเล็บฉีกกระชาก
+EX|Seismic Counter|คลื่นสะเทือนสวนกลับ
+EX|Stoneform|กายาศิลา
+EX|Soul Charge|ประจุวิญญาณ
+EX|Leap Strike|โจมตีกระโจน
+EX|Mana Pump|เครื่องสูบมานา
+EX|Flame of Power|เปลวไฟแห่งพลัง
+EX|Bloodlust|กระหายเลือด
+EX|Tidal Reservoir|ธารพลัง
+EX|18S COOLDOWN|คูลดาวน์ 18 วินาที
+EX|25S COOLDOWN|คูลดาวน์ 25 วินาที
+EX|15S COOLDOWN|คูลดาวน์ 15 วินาที
+EX|22S COOLDOWN|คูลดาวน์ 22 วินาที
+EX|12S COOLDOWN|คูลดาวน์ 12 วินาที
+EX|30S COOLDOWN|คูลดาวน์ 30 วินาที
+EX|20S COOLDOWN|คูลดาวน์ 20 วินาที
+EX|War Frenzy|คลั่งศึก
+EX|versatility|รอบด้าน
+EX|brutality|ความดุดัน
+EX|vitality|พลังชีวิต
+EX|lethality|ความเฉียบคม
+EX|flurry|ฟันรัว
+EX|scrappy|ใจสู้
+EX|character window|หน้าต่างตัวละคร
+EX|much weaker than you|อ่อนแอกว่าคุณมาก
+EX|much stronger than you|แข็งแกร่งกว่าคุณมาก
+EX|a little above you|สูงกว่าคุณเล็กน้อย
+EX|Start menu|เมนูหลัก
+EX|bloodthirst|กระหายเลือด
+EX|steadfast|มั่นคง
+EX|killshot|ยิงสังหาร
+EX|at night|ตอนกลางคืน
+EX|Quests|เควส
+EX|Scout's Swiftness|ความปราดเปรียวของหน่วยลาดตระเวน
+EX|toughness|ความอึด
+EX|relentless|ไม่ลดละ
+EX|borderless|ไร้ขอบ
+EX|Shops|ร้านค้า
+EX|Skills|สกิล
+EX|Gather materials|เก็บวัตถุดิบ
+EX|aegis|โล่เทพ
+EX|Champions: bosses|แชมเปี้ยน: บอส
+EX|acrobatics|กายกรรม
+EX|predator|ผู้ล่า
+EX|executioner|เพชฌฆาต
+EX|haggler|นักต่อรองราคา
+EX|skirmisher|นักรบกองโจร
+EX|forager|นักเก็บของ
+EX|scholar|ปราชญ์
+EX|Clear|พิชิต
+EX|marksmanship|ความแม่นยำ
+EX|comradeship|มิตรภาพ
+EX|inferno|นรกเพลิง
+EX|Unknown|ไม่ทราบ
+EX|combustion|เผาไหม้
+EX|bastion|ป้อมปราการ
+EX|Regeneration|ฟื้นฟู
+EX|evasion|หลบหลีก
+EX|join|เข้าร่วม
+EX|momentum|แรงส่ง
+EX|firestorm|พายุเพลิง
+EX|random|สุ่ม
+EX|while standing still|ขณะยืนนิ่ง
+EX|for 8 seconds after a kill|นาน 8 วินาทีหลังสังหาร
+EX|around your level|ระดับใกล้เคียงกับคุณ
+EX|bulwark|ปราการ
+EX|regrowth|งอกเงย
+EX|while below 50% health|เมื่อพลังชีวิตต่ำกว่า 50%
+EX|ambush|ซุ่มโจมตี
+EX|Ambush|ซุ่มโจมตี
+EX|wellspring|บ่อน้ำมานา
+EX|cunning|เจ้าเล่ห์
+EX|swimming|การว่ายน้ำ
+EX|sailing|การเดินเรือ
+EX|kindling|จุดไฟ
+EX|riding|การขี่สัตว์
+EX|hang gliding|การร่อน
+EX|climbing|การปีน
+EX|nimble|คล่องแคล่ว
+EX|bloodrage|คลั่งเลือด
+EX|rampage|อาละวาด
+EX|Camouflage|พรางตัว
+EX|fortitude|จิตใจแข็งแกร่ง
+EX|resistance|ต้านทาน
+EX|endurance|ความทนทาน
+EX|warlord|จอมทัพ
+EX|bloodbound|พันธสัญญาเลือด
+EX|refund|รีเซ็ต
+EX|Fortune: earn gold|โชคลาภ: สะสมทอง
+EX|windowed|หน้าต่าง
+EX|V-Sync|ซิงก์แนวตั้ง
+EX|Water Magic|เวทน้ำ
+EX|Fire Magic|เวทไฟ
+EX|DISPLAY|การแสดงผล
+EX|NINJUTSU|วิชานินจา
+EX|EXPERT|เชี่ยวชาญ
+EX|FLAME TORRENT|กระแสเพลิง
+EX|LEFT SHIFT|Shift ซ้าย
+EX|COMBAT|การต่อสู้
+EX|PETS|สัตว์เลี้ยง
+EX|BORDERLESS|ไร้ขอบ
+EX|CLASS|อาชีพ
+EX|OPTIONS|ตั้งค่า
+EX|CONTROLS|การควบคุม
+EX|BUFFS|บัฟ
+EX|FRIENDS|เพื่อน
+EX|SHADOW STEP|ก้าวเงา
+EX|INFERNAL TORNADO|ทอร์นาโดเพลิงนรก
+EX|LANTERN|ตะเกียง
+EX|GUARDIAN'S PROTECTION|คุ้มกันผู้พิทักษ์
+EX|BLOODBOUND PROTECTION|พันธสัญญาเลือด
+EX|WATER EXPLOSION|ระเบิดน้ำ
+EX|FIRE EXPLOSION|ระเบิดไฟ
+EX|FULLSCREEN|เต็มจอ
+EX|ARROW STORM|พายุศร
+EX|HEALING STREAM|สายน้ำฟื้นฟู
+EX|GRAPPLING HOOK|ตะขอเกี่ยว
+EX|PAUSE|หยุดชั่วคราว
+EX|SPACE|สเปซบาร์
+EX|MANA SHIELD|โล่มานา
+EX|WINDOWED|หน้าต่าง
+EX|Diving, climbing and running drain stamina more slowly.|ดำน้ำ ปีน และวิ่งใช้พลังกายน้อยลง
+EX|Every kill makes you strike faster and more critically.|ทุกครั้งที่สังหารจะโจมตีเร็วขึ้นและติดคริติคอลมากขึ้น
+EX|While you move you strike faster and more critically.|ขณะเคลื่อนที่จะโจมตีเร็วขึ้นและติดคริติคอลมากขึ้น
+EX|With your pet or a friend near, you strike faster and more critically.|เมื่ออยู่ใกล้สัตว์เลี้ยงหรือเพื่อนจะโจมตีเร็วขึ้นและคริติคอลมากขึ้น
+EX|Close to death, you strike faster and more critically.|เมื่อใกล้ตายจะโจมตีเร็วขึ้นและคริติคอลมากขึ้น
+EX|Standing your ground, you strike faster and more critically.|เมื่อยืนนิ่งจะโจมตีเร็วขึ้นและคริติคอลมากขึ้น
+EX|Guardian's Protection blocks more of each blow, with more shields around your ally.|คุ้มกันผู้พิทักษ์ป้องกันแรงขึ้นและมีโล่ล้อมเพื่อนมากขึ้น
+EX|Warmed by the sun, you hit harder by day.|รับพลังจากดวงอาทิตย์ โจมตีแรงขึ้นในตอนกลางวัน
+EX|Heal faster, and every kill heals you.|ฟื้นฟูเร็วขึ้น และทุกครั้งที่สังหารจะฟื้นฟูพลังชีวิต
+EX|Each kill heals you.|ฆ่ามอนสเตอร์จะฟื้นฟูพลังชีวิต
+EX|You take less of the damage Bloodbound Protection passes to you.|ลดความเสียหายที่ได้รับจากพันธสัญญาเลือด
+EX|While Bloodbound Protection lasts, your hits heal you.|ระหว่างใช้พันธสัญญาเลือด การโจมตีจะฟื้นฟูพลังชีวิต
+EX|Hit harder while your pet or a friend fights beside you.|โจมตีแรงขึ้นเมื่อสู้เคียงข้างสัตว์เลี้ยงหรือเพื่อน
+EX|Faster and tougher with your pet or a friend beside you.|เร็วขึ้นและอึดขึ้นเมื่ออยู่ใกล้สัตว์เลี้ยงหรือเพื่อน
+EX|Every kill heals you, and your wounds close fast.|ทุกครั้งที่สังหารจะฟื้นฟูพลังชีวิตและแผลหายเร็วขึ้น
+EX|Deadly accuracy while unhurt.|แม่นยำถึงตายเมื่อไม่บาดเจ็บ
+EX|Faster, harder attacks while unhurt.|โจมตีเร็วและแรงขึ้นเมื่อไม่บาดเจ็บ
+EX|Defeat the boss that guards it.|กำจัดบอสที่เฝ้าอยู่
+EX|Faster and deadlier at night.|เร็วขึ้นและอันตรายขึ้นในตอนกลางคืน
+EX|Faster and tougher at night.|เร็วขึ้นและอึดขึ้นในตอนกลางคืน
+EX|Hit harder at night.|โจมตีแรงขึ้นในตอนกลางคืน
+EX|More armor and resistance at night.|เพิ่มเกราะและต้านทานในตอนกลางคืน
+EX|Death Combo strikes more blows.|คอมโบมรณะฟันโจมตีได้หลายครั้งขึ้น
+EX|Your wings break your falls and speed your flights.|ปีกช่วยลดแรงตกและร่อนเร็วขึ้น
+EX|Heal much faster between fights.|ฟื้นฟูพลังชีวิตเร็วขึ้นมากนอกการต่อสู้
+EX|Faster boats.|เดินเรือเร็วขึ้น
+EX|Hits hurt you less.|ได้รับความเสียหายลดลง
+EX|Falls hurt less.|ความเสียหายจากการตกลดลง
+EX|Heal faster and tire less.|ฟื้นฟูเร็วขึ้นและเหนื่อยน้อยลง
+EX|Faster flights with hang gliders.|ร่อนเร็วขึ้น
+EX|More effective climbing on steep walls.|ปีนกำแพงชันได้ดีขึ้น
+EX|Your Infernal Tornado grows wider and burns hotter.|ทอร์นาโดเพลิงนรกกว้างขึ้นและเผาแรงขึ้น
+EX|You swim faster, and your boats sail faster.|ว่ายน้ำและเดินเรือเร็วขึ้น
+EX|You swim faster and heal faster.|ว่ายน้ำเร็วขึ้นและฟื้นฟูเร็วขึ้น
+EX|You climb like a squirrel and heal faster.|ปีนไวดุจกระรอกและฟื้นฟูเร็วขึ้น
+EX|Being hit drives you to attack faster.|เมื่อถูกโจมตีจะทำให้โจมตีเร็วขึ้น
+EX|More resistance, and your mana comes back faster.|เพิ่มต้านทานและฟื้นฟูมานาเร็วขึ้น
+EX|Mana comes back faster.|ฟื้นฟูมานาเร็วขึ้น
+EX|A long string of hits makes you strike faster.|คอมโบต่อเนื่องทำให้โจมตีเร็วขึ้น
+EX|While you move you strike faster.|ขณะเคลื่อนที่จะโจมตีเร็วขึ้น
+EX|Land critical hits more often and strike faster.|ติดคริติคอลบ่อยขึ้นและโจมตีเร็วขึ้น
+EX|Faster swimming in water.|ว่ายน้ำเร็วขึ้น
+EX|A long string of hits makes your shots deadlier.|คอมโบต่อเนื่องทำให้การยิงแรงขึ้น
+EX|A long string of hits makes your fire deadlier.|คอมโบต่อเนื่องทำให้ไฟแรงขึ้น
+EX|By day you are tougher and deadlier.|ตอนกลางวันอึดขึ้นและโจมตีแรงขึ้น
+EX|The kick at the end of your Grappling Hook hits harder and throws enemies farther.|ลูกเตะจากตะขอเกี่ยวแรงขึ้นและกระเด็นไกลขึ้น
+EX|Your Grappling Hook reaches farther.|ตะขอเกี่ยวพุ่งได้ไกลขึ้น
+EX|Your spells are stronger.|เวทมนตร์ของคุณแรงขึ้น
+EX|Your spells, including heals, are stronger.|เวทมนตร์และสกิลรักษาของคุณแรงขึ้น
+EX|Your pets become stronger.|สัตว์เลี้ยงของคุณแข็งแกร่งขึ้น
+EX|Your Infernal Tornado drags enemies into it and lasts longer.|ทอร์นาโดเพลิงนรกดูดศัตรูเข้ากลางและอยู่นานขึ้น
+EX|While you move you hit harder.|ขณะเคลื่อนที่จะโจมตีแรงขึ้น
+EX|Every kill makes your next blows hit harder.|ทุกครั้งที่สังหารจะทำให้การโจมตีถัดไปแรงขึ้น
+EX|Trained in every art of war: your attacks and spells hit harder.|เชี่ยวชาญศาสตร์การรบ: โจมตีและเวทแรงขึ้น
+EX|Raw strength: your attacks and spells hit harder.|พละกำลังดิบ: โจมตีและเวทแรงขึ้น
+EX|Arms of the forge: your attacks and spells hit harder.|แขนจากเตาหลอม: โจมตีและเวทแรงขึ้น
+EX|Centuries of practice: your attacks and spells hit harder.|ฝึกฝนมานับศตวรรษ: โจมตีและเวทแรงขึ้น
+EX|Your attacks and spells hit harder.|การโจมตีและเวทของคุณแรงขึ้น
+EX|Your attacks hit harder.|การโจมตีของคุณแรงขึ้น
+EX|Your Tether reaches allies farther away and makes them hit harder.|สายใยรักษาเชื่อมได้ไกลขึ้นและเพิ่มพลังโจมตีให้เพื่อน
+EX|Your Smoke Bomb spreads wider and chokes harder.|ระเบิดควันกว้างขึ้นและรบกวนศัตรูแรงขึ้น
+EX|Being hit makes you hit back harder.|เมื่อถูกโจมตีจะสวนกลับแรงขึ้น
+EX|While you move you hit much harder.|ขณะเคลื่อนที่จะโจมตีแรงขึ้นมาก
+EX|While unhurt, you hit much harder.|เมื่อไม่บาดเจ็บจะโจมตีแรงขึ้นมาก
+EX|Fighting beside your pet or a friend, you hit much harder.|สู้เคียงข้างสัตว์เลี้ยงหรือเพื่อนจะโจมตีแรงขึ้นมาก
+EX|While unhurt, your attacks and spells hit much harder.|เมื่อไม่บาดเจ็บ การโจมตีและเวทแรงขึ้นมาก
+EX|Death Combo hits enemies below half health much harder.|คอมโบมรณะโจมตีศัตรูเลือดต่ำกว่าครึ่งแรงขึ้นมาก
+EX|Being hit drives you to strike faster and harder.|เมื่อถูกโจมตีจะทำให้โจมตีเร็วและแรงขึ้น
+EX|While Guardian's Protection lasts, you are shielded too.|ระหว่างคุ้มกันผู้พิทักษ์ คุณเองก็ได้รับโล่ด้วย
+EX|Inside your Smoke Bomb, blows miss you more often.|ในหมอกควัน การโจมตีศัตรูจะพลาดเป้ามากขึ้น
+EX|Strike faster and land critical hits more often.|โจมตีเร็วขึ้นและติดคริติคอลบ่อยขึ้น
+EX|Land critical hits more often.|ติดคริติคอลบ่อยขึ้น
+EX|Every kill quickens your blows and sharpens your aim.|ทุกครั้งที่สังหารจะโจมตีเร็วและแม่นยำขึ้น
+EX|Your mana guards you: hits do less damage while it is at least half full.|มานาคุ้มกันคุณ: ลดความเสียหายเมื่อมานาเกินครึ่ง
+EX|Your shots hit much harder while you stand still.|ยืนนิ่งแล้วยิงแรงขึ้นมาก
+EX|While unhurt, your aim is deadly and your hand quick.|เมื่อไม่บาดเจ็บ เล็งแม่นและโจมตีเร็วขึ้น
+EX|More maximum health.|เพิ่มพลังชีวิตสูงสุด
+EX|Become harder to kill when close to death.|อึดขึ้นมากเมื่อใกล้ตาย
+EX|Much stronger spells while your mana is high.|เวทแรงขึ้นมากเมื่อมานาสูง
+EX|Being hit makes you faster and harder to catch.|เมื่อถูกโจมตีจะเร็วขึ้นและหลบหลีกง่ายขึ้น
+EX|Enables pet riding for fast traveling.|ปลดล็อกการขี่สัตว์เลี้ยงเพื่อเดินทางไว
+EX|More maximum health and faster healing.|เพิ่มพลังชีวิตสูงสุดและฟื้นฟูเร็วขึ้น
+EX|Hit much harder while sneaking.|ลอบโจมตีแรงขึ้นมาก
+EX|Critical hits are almost certain while sneaking.|ลอบโจมตีแทบจะติดคริติคอลเสมอ
+EX|Attack faster while on the move.|โจมตีเร็วขึ้นขณะเคลื่อนที่
+EX|At night your aim is deadly and your wounds close.|ตอนกลางคืนเล็งแม่นขึ้นและฟื้นฟูบาดแผล
+EX|Shops charge you less and pay you more.|ร้านค้าขายถูกขึ้นและรับซื้อแพงขึ้น
+EX|Your Tether heals more.|สายใยรักษารักษาได้มากขึ้น
+EX|Standing your ground, you are as hard as stone.|ยืนหยัดมั่นคงแข็งแกร่งดุจศิลา
+EX|Every kill sends you into a fury for a while.|ทุกครั้งที่สังหารจะเข้าสู่สภาวะคลุ้มคลั่งชั่วคราว
+EX|Every kill feeds your flames for a while.|ทุกครั้งที่สังหารจะเร่งเปลวเพลิงชั่วคราว
+EX|Every kill fills you with unholy power for a while.|ทุกครั้งที่สังหารจะได้รับพลังอธรรมชั่วคราว
+EX|Every kill quickens you and sharpens your aim for a while.|ทุกครั้งที่สังหารจะเร็วขึ้นและแม่นยำขึ้นชั่วคราว
+EX|Every kill speeds up your blade for a while.|ทุกครั้งที่สังหารจะฟันเร็วขึ้นชั่วคราว
+EX|Now and then you slip past a blow and take no damage.|มีโอกาสหลบการโจมตีโดยไม่เสียพลังชีวิต
+EX|More armor and resistance.|เพิ่มเกราะและต้านทาน
+EX|Heal much faster when wounded.|ฟื้นฟูพลังชีวิตเร็วขึ้นมากเมื่อบาดเจ็บ
+EX|A blow that would kill you leaves you standing instead.|รอดตายจากการโจมตีถึงชีวิต (เหลือพลังชีวิต 1 หน่วย)
+EX|Every kill gives back some of your mana.|ทุกครั้งที่สังหารจะคืนมานาบางส่วน
+EX|Every kill gives you back health and mana.|ทุกครั้งที่สังหารจะฟื้นฟูพลังชีวิตและมานา
+EX|Kills give more XP.|ได้รับค่าประสบการณ์จากการสังหารมอนสเตอร์มากขึ้น
+EX|LEAP STRIKE READY|พร้อมโจมตีกระโจน
+EX|SCOUT|หน่วยลาดตระเวน
+EX|SOUL HARVEST|เก็บเกี่ยววิญญาณ
+EX|CRIMSON FEAST|งานเลี้ยงโลหิต
+EX|INSERT|แทรก
+EX|INSTANT SHOOT|ยิงฉับพลัน
+EX|AFTER KILL BONUS|โบนัสหลังสังหาร
+EX|EFFECTS|เอฟเฟกต์
+EX|CHARACTERS|ตัวละคร
+EX|STEPS|จำนวนก้าว
+EX|TOWNS|เมือง
+EX|LANTERNS|ตะเกียง
+EX|DUNGEONS|ดันเจียน
+EX|GUARDIANS|ผู้พิทักษ์
+EX|EQUALS|เท่ากับ
+EX|SETTINGS|ตั้งค่า
+EX|BUILDINGS|อาคาร
+EX|SHED SCALES|ลอกเกล็ด
+EX|PLACES|สถานที่
+EX|GRAPHICS|กราฟิก
+EX|FORMULAS|สูตร
+EX|ANCIENT POWER|พลังโบราณ
+EX|STONEFORM COUNTER|สวนกลับกายาศิลา
+EX|SNIPER|พลซุ่มยิง
+EX|BERSERKER|เบอร์เซิร์กเกอร์
+EX|HOTBAR|แถบลัด
+EX|MARKSMANSHIP|ความแม่นยำ
+EX|SPRINGING LEAP|กระโจนว่องไว
+EX|AUDIO|เสียง
+EX|MANA ABSORPTION|ดูดซับมานา
+EX|BATTLE RETALIATION|โจมตีสวนกลับ
+EX|ASSASSIN|นักลอบสังหาร
+EX|FALLEN|เสียชีวิตแล้ว
+EX|GUARDIAN|ผู้พิทักษ์
+EX|DEMON PORTAL|ประตูปีศาจ
+EX|ARMOR FLASK|ยาเพิ่มเกราะ
+EX|ATTACK FLASK|ยาเพิ่มพลังโจมตี
+EX|LIFE FLASK|ยาเพิ่มพลังชีวิต
+EX|RESISTANCE FLASK|ยาเพิ่มความต้านทาน
+EX|BULWARK|ปราการ
+EX|DEATH MARK|ตรามรณะ
+EX|FLYING KICK|เตะเหินเวหา
+EX|PERMADEATH|ตายถาวร
+EX|SHADOW RUSH|พุ่งทะยานเงา
+EX|FLAME RUSH|พุ่งทะยานเพลิง
+EX|LEAVING|กำลังออก
+EX|CLOSING|กำลังปิด
+EX|REMAINING|คงเหลือ
+EX|SUN BASKING|ผึ่งแดด
+EX|RALLYING RESOLVE|ปลุกขวัญ
+EX|GRAVE|ปุ่มตัวหนอน
+EX|DELETE|ลบ
+EX|MOUSE|เมาส์
+EX|INSTANT FIRE|ไฟฉับพลัน
+EX|SHAPE|รูปร่าง
+EX|ESCAPE|ยกเลิก
+EX|SHADOW CLONE|ร่างเงา
+EX|LONG LINE|สายเกี่ยวระยะไกล
+EX|HOME|บ้าน
+EX|LEAPING STRIKE|กระโดดฟาด
+EX|SOUL SURGE|พลังวิญญาณพลุ่งพล่าน
+EX|LUNAR POUNCE|กระโจนจันทรา
+EX|HEAT RESISTANCE|ต้านทานความร้อน
+EX|PLAGUE RESISTANCE|ต้านทานโรคระบาด
+EX|COLD RESISTANCE|ต้านทานความหนาว
+EX|WINDSTEP GRACE|พรแห่งสายลม
+EX|BACKSPACE|ลบย้อนหลัง
+EX|KEYBOARD|แป้นพิมพ์
+EX|SELF BLOODBOUND|พันธะเลือดตนเอง
+EX|QUICKSAND|ทรายดูด
+EX|LAND|พื้นดิน
+EX|SPIRIT WORLD|โลกวิญญาณ
+EX|DROWNED|จมน้ำ
+EX|POISONED|ติดพิษ
+EX|GAMEPAD|จอยเกม
+EX|NINJA|นินจา
+EX|NEXT CHARGED SHOT FIRES INSTANTLY.|ยิงชาร์จครั้งถัดไปได้ทันที
+EX|SPECIAL ATTACKS DODGE AND STRIKE CRITICALLY.|การโจมตีพิเศษจะหลบหลีกและติดคริติคอล
+EX|ABSORBING ALL DAMAGE TAKEN BY YOUR BOUND ALLY.|รับความเสียหายทั้งหมดแทนพันธมิตรที่เชื่อมพันธะ
+EX|CALLS A HAMMER OF LIGHT DOWN FROM THE SKY.|เรียกค้อนแสงลงมาจากฟ้า
+EX|CLOSE-RANGE KICK THAT PUSHES AN ENEMY AWAY.|เตะศัตรูระยะประชิดให้กระเด็น
+EX|QUICK ROLL OUT OF HARM'S WAY.|กลิ้งหลบอย่างรวดเร็ว
+EX|HOLD IN THE AIR TO HOVER AND FALL SLOWLY, TO CROSS GAPS OR STAY ABOVE THE FRAY.|กดค้างกลางอากาศเพื่อลอยตัวและค่อย ๆ ร่อนลง ใช้ข้ามเหวหรือลอยเหนือสนามรบ
+EX|BASIC WATER RAY.|รังสีน้ำพื้นฐาน
+EX|BASIC FIRE RAY.|รังสีไฟพื้นฐาน
+EX|DEFEAT ANY BOSS HERE TODAY.|กำจัดบอสตัวใดก็ได้ที่นี่ภายในวันนี้
+EX|HOLD TO DRAW A POWERFUL ARROW.|กดค้างเพื่อง้างธนูยิงศรทรงพลัง
+EX|SPINNING BOOMERANG THROW.|ขว้างบูมเมอแรงหมุน
+EX| MORE OF EACH BLOW.| ของความเสียหายแต่ละครั้งเพิ่มเติม
+EX|MORE OF EACH BLOW.|ของความเสียหายแต่ละครั้งเพิ่มเติม
+EX|BARRIER OF WATER THAT TAKES HITS FOR YOU.|เกราะน้ำรับการโจมตีแทนคุณ
+EX|BARRIER OF FIRE THAT TAKES HITS FOR YOU.|เกราะไฟรับการโจมตีแทนคุณ
+EX| LESS DAMAGE TO YOU.| ความเสียหายที่ได้รับลดลง
+EX|LESS DAMAGE TO YOU.|ความเสียหายที่ได้รับลดลง
+EX|SPENDS MANA TO SPIN WITH YOUR WEAPONS, HITTING EVERY ENEMY AROUND YOU.|ใช้มานาเพื่อหมุนอาวุธโจมตีศัตรูทุกตัวรอบกาย
+EX|LETS OUT A POWERFUL SHOUT THAT HITS THE ENEMIES AROUND YOU.|เปล่งเสียงคำรามทรงพลังโจมตีศัตรูรอบกาย
+EX|LEAPING SLAM THAT HITS THE ENEMIES AROUND YOU.|กระโดดทุบพื้นโจมตีศัตรูรอบกาย
+EX|WARCRY THAT SHAKES THE ENEMIES AROUND YOU.|คำรามศึกสะเทือนศัตรูรอบกาย
+EX|FIND THIS REGION'S MONSTERS FIRST.|ค้นหามอนสเตอร์ในเขตนี้ก่อน
+EX|THE LIST IS FULL: REMOVE A WORLD FIRST.|รายการเต็มแล้ว ลบโลกออกหนึ่งโลกก่อน
+EX|SLOWED BY FROST.|เคลื่อนที่ช้าลงเพราะน้ำแข็ง
+EX|NEXT FIREBALL CASTS INSTANTLY WITH NO MANA COST.|ร่ายลูกไฟครั้งถัดไปได้ทันทีโดยไม่เสียมานา
+EX|SPENDS MANA ON A SPINNING FIRE BLAST.|ใช้มานาปล่อยเพลิงหมุนระเบิด
+EX|RUN FAST.|วิ่งเร็ว
+EX|WHILE IT LASTS YOUR SPECIAL ATTACKS EVADE BLOWS AND LAND CRITICAL HITS, AND YOUR RIGHT BUTTON'S SPECIAL IS INTERCEPT.|ระหว่างที่มีผล ท่าพิเศษจะหลบการโจมตีและติดคริติคอล ท่าพิเศษคลิกขวาเปลี่ยนเป็นสกัดกั้น
+EX|QUICK RANGED WATER BOLT.|ยิงกระสุนน้ำระยะไกลอย่างรวดเร็ว
+EX|QUICK RANGED FIRE BOLT.|ยิงกระสุนไฟระยะไกลอย่างรวดเร็ว
+EX|HEALING LINKED ALLIES AND BOOSTING DAMAGE DEALT.|รักษาพันธมิตรที่เชื่อมโยงและเพิ่มความเสียหายที่ทำได้
+EX|SCORING A KILL TRIGGERS BLOODLUST FOR 6 SECONDS, AND FIGHTING BELOW 60% HEALTH KEEPS IT GOING: YOUR HITS DEAL UP TO +35% BONUS DAMAGE BASED ON MISSING HEALTH AND RESTORE +8% STAMINA PER HIT.|เมื่อสังหารศัตรูจะกระหายเลือด 6 วินาที ผลคงอยู่หากต่อสู้ขณะพลังชีวิตต่ำกว่า 60% โจมตีแรงขึ้นสูงสุด 35% ตามพลังชีวิตที่หายไป และฟื้นความอึด 8% ต่อครั้ง
+EX|UP TO +35% MISSING-HP HIT DAMAGE AND +8% STAMINA PER HIT.|โจมตีแรงขึ้นสูงสุด 35% ตามพลังชีวิตที่เสียไป และฟื้นความอึด 8% ต่อครั้ง
+EX|OPENS A PATCH OF QUICKSAND THAT SLOWS THE ENEMIES CAUGHT IN IT.|สร้างบ่อทรายดูดให้ศัตรูที่ติดอยู่เคลื่อนที่ช้าลง
+EX|IT COMES DOWN WHERE YOU AIM, UP TO 20 BLOCKS AWAY: EVERY ENEMY WITHIN 5 BLOCKS TAKES 5 TIMES YOUR ATTACK POWER AND IS STUNNED FOR 3 SECONDS. ITS LIGHT HEALS YOU BY 15% OF YOUR HEALTH, AND EVERY ALLY WITHIN 8 BLOCKS OF IT.|ตกลงตรงจุดเล็งในระยะ 20 บล็อก ศัตรูในรัศมี 5 บล็อกได้รับความเสียหาย 5 เท่าของพลังโจมตีและมึนงง 3 วินาที แสงจะฟื้นพลังชีวิตให้คุณ 15% และรักษาพันธมิตรในรัศมี 8 บล็อก
+EX|DASH STRIKE STRAIGHT TO YOUR TARGET.|พุ่งตรงเข้าโจมตีเป้าหมาย
+EX|ACTIVE STATUS EFFECT.|สถานะที่กำลังมีผล
+EX|HEAVY EARTHEN FIST WITH MASSIVE IMPACT.|หมัดปฐพีหนักหน่วงที่มีแรงกระแทกมหาศาล
+EX|LINKS YOU TO THE ALLY YOU AIM AT WITHIN 40 BLOCKS: FOR 6 SECONDS THE DAMAGE THEY TAKE IS YOURS INSTEAD (LESS WITH BLOOD OATH), AND BLOOD PACT HEALS YOU FOR PART OF THE DAMAGE YOU DEAL. WITH NO ALLY AROUND, SELF BLOODBOUND: 25% LESS DAMAGE TAKEN (MORE WITH BLOOD OATH) AND YOUR HITS HEAL YOU (BLOOD PACT'S SHARE, AT LEAST 6%). UPGRADES: BLOOD OATH AND BLOOD PACT.|เชื่อมพันธะกับพันธมิตรที่เล็งในระยะ 40 บล็อก รับความเสียหายแทน 6 วินาที คำสาบานเลือดช่วยลดความเสียหาย สัญญาเลือดฟื้นพลังชีวิตตามความเสียหายที่ทำได้ หากอยู่ลำพังจะรับความเสียหายลดลง 25% และดูดเลือดอย่างน้อย 6% อัปเกรดด้วยคำสาบานเลือดและสัญญาเลือด
+EX|PROTECTED AGAINST EXTREME HEAT.|ป้องกันความร้อนจัด
+EX|STRIKES FROM BEHIND THE ENEMY YOU AIM AT.|โจมตีจากด้านหลังศัตรูที่เล็งไว้
+EX|KICKS THE ENEMY IN FRONT OF YOU AWAY, MAKING ROOM FOR YOUR SHOTS.|เตะศัตรูตรงหน้าให้กระเด็นเพื่อเปิดระยะยิง
+EX|KICKS BACK ENEMIES WHO GET TOO CLOSE FOR YOUR SHOTS.|เตะศัตรูที่เข้ามาใกล้เกินระยะยิงให้ถอยไป
+EX|RAPID BURST OF CROSSBOW BOLTS.|ยิงหน้าไม้รัวเป็นชุด
+EX|RAISE YOUR SHIELD AGAINST HITS.|ยกโล่ขึ้นป้องกันการโจมตี
+EX|SHATTERS WHERE IT LANDS, POISONING THE ENEMIES IT HITS.|แตกเมื่อกระทบพื้น ทำให้ศัตรูที่โดนติดพิษ
+EX|SPECIAL ATTACKS AUTOMATICALLY DODGE AND DEAL CRITICAL HITS.|ท่าพิเศษหลบการโจมตีและติดคริติคอลโดยอัตโนมัติ
+EX|NEEDS AN ENEMY WITHIN 6 BLOCKS AND AT LEAST A QUARTER OF YOUR STAMINA, THEN SPENDS ALL OF IT ON 4 TO 8 SLASHES FROM ALL SIDES, UP TO TWICE AS STRONG WITH A FULL BAR. UPGRADES: EXECUTIONER AND RELENTLESS.|ต้องมีศัตรูในระยะ 6 บล็อกและความอึดอย่างน้อยหนึ่งในสี่ ใช้ความอึดทั้งหมดฟันจากรอบทิศ 4–8 ครั้ง แรงขึ้นสูงสุดสองเท่าเมื่อความอึดเต็ม อัปเกรดด้วยเพชฌฆาตและไม่ลดละ
+EX|LANDING YOUR 4TH COMBAT HIT TRIGGERS OPPORTUNIST'S TRICK: PILFERS 12% STAMINA, GRANTS +20% ATTACK SPEED FOR 3 SECONDS, AND SHAKES LOOSE BONUS GOLD COINS.|ทุกการโจมตีครั้งที่ 4 จะใช้กลฉวยโอกาส ขโมยความอึด 12% เพิ่มความเร็วโจมตี 20% นาน 3 วินาที และทำให้เหรียญทองหล่นเพิ่ม
+EX|BACKFLIP THROWING 4 SHURIKENS.|ตีลังกาถอยหลังพร้อมขว้างดาวกระจาย 4 ดอก
+EX|BUFF THAT SPEEDS UP YOUR ATTACKS.|บัฟเพิ่มความเร็วโจมตี
+EX|HEIGHTENED DODGE AGAINST INCOMING ATTACKS.|เพิ่มโอกาสหลบการโจมตี
+EX|A MANA PUMP IN THIS REGION REDUCES YOUR MANA GENERATION. DESTROY IT TO END THIS.|เครื่องสูบมานาในเขตนี้ทำให้ฟื้นมานาช้าลง ทำลายเครื่องเพื่อยกเลิกผล
+EX|DEFEAT A BOSS IN ONE OF THE ROOMS IN ITS DEPTHS.|กำจัดบอสในห้องใดก็ได้ที่อยู่ลึกเข้าไป
+EX|TAKING HITS BUILDS STONEFORM (UP TO 3 STACKS, 6S, -7% DAMAGE TAKEN EACH). AT 3 STACKS YOUR NEXT STRIKE UNLEASHES A SEISMIC COUNTER SHOCKWAVE DEALING +35% BONUS DAMAGE AND KNOCKING BACK NEARBY FOES.|เมื่อถูกโจมตีจะสะสมกายาศิลาสูงสุด 3 ชั้น นาน 6 วินาที ลดความเสียหายที่ได้รับชั้นละ 7% เมื่อครบ 3 ชั้น การโจมตีถัดไปจะปล่อยคลื่นสะเทือนสวนกลับ สร้างความเสียหายเพิ่ม 35% และผลักศัตรูใกล้เคียง
+EX|BARRAGE OF FIRE MISSILES.|ระดมยิงกระสุนเพลิง
+EX|CLOSE-RANGE WATER STRIKES.|โจมตีระยะประชิดด้วยน้ำ
+EX|WEAVING ANY ACTIVE SKILL INTO COMBAT TRIGGERS RALLYING RESOLVE FOR 4 SECONDS, ACCELERATING YOUR WEAPON COMBOS AND SHARPENING CRITICAL STRIKES.|ใช้สกิลระหว่างต่อสู้เพื่อปลุกขวัญ 4 วินาที ทำคอมโบอาวุธเร็วขึ้นและเพิ่มโอกาสคริติคอล
+EX|CLOSE-RANGE FIRE STRIKES.|โจมตีระยะประชิดด้วยไฟ
+EX|FIERY FUNNEL CHASING AND BURNING NEARBY ENEMIES.|พายุเพลิงไล่เผาศัตรูใกล้เคียง
+EX|BURST OF WATER THAT HEALS YOU AND HITS ENEMIES.|ระเบิดน้ำรักษาคุณและโจมตีศัตรู
+EX|SUMMONS A ROVING FIERY TORNADO THAT BURNS ENEMIES.|เรียกพายุเพลิงเคลื่อนที่ไปเผาศัตรู
+EX|STEERABLE STREAM OF FIRE THAT BURNS ENEMIES.|สายน้ำเพลิงบังคับทิศทางได้ เผาศัตรูที่โดน
+EX|QUICKSAND THAT HOLDS ENEMIES.|ทรายดูดตรึงศัตรู
+EX|SPENDS ALL YOUR STAMINA ON 4 TO 8 LETHAL SLASHES.|ใช้ความอึดทั้งหมดฟันสังหาร 4–8 ครั้ง
+EX|REGENERATING 15% MAX HP OVER 4 SECONDS.|ฟื้น 15% ของพลังชีวิตสูงสุดใน 4 วินาที
+EX|EVERY DODGE ROLL CHANNELS WINDSTEP GRACE, IMMEDIATELY REFUNDING 15% MANA AND BOOSTING CRITICAL HIT CHANCE BY 25% FOR 3 SECONDS.|ทุกครั้งที่กลิ้งหลบจะได้รับพรแห่งสายลม ฟื้นมานาทันที 15% และเพิ่มโอกาสคริติคอล 25% นาน 3 วินาที
+EX|RAPID FLURRY OF DAGGER STABS.|แทงมีดสั้นรัวอย่างรวดเร็ว
+EX|WARDS AN ALLY, OR YOU ALONE, WITH ORBITING SHIELDS FOR 8S.|สร้างโล่โคจรป้องกันพันธมิตรหรือตัวคุณเมื่ออยู่ลำพัง นาน 8 วินาที
+EX|STUNS ENEMIES, THEN HURTS THEM IN SMOKE YOU ARE INVISIBLE IN FOR 8S.|ทำให้ศัตรูมึนงงแล้วสร้างความเสียหายในควัน คุณล่องหนในควันนาน 8 วินาที
+EX|ARROWS RAIN ON THE SPOT YOU AIM AT FOR 6S.|ห่าธนูตกตรงจุดเล็งนาน 6 วินาที
+EX|CASTING SKILLS FUELS +15% ATTACK SPEED & +10% CRIT FOR 4S.|ใช้สกิลแล้วเพิ่มความเร็วโจมตี 15% และโอกาสคริติคอล 10% นาน 4 วินาที
+EX|DODGE ROLLING RESTORES 15% MANA AND GRANTS +25% CRIT FOR 3S.|กลิ้งหลบแล้วฟื้นมานา 15% และเพิ่มโอกาสคริติคอล 25% นาน 3 วินาที
+EX|TEMPORARILY INCREASES ARMOR.|เพิ่มเกราะชั่วคราว
+EX|LEVITATE THROUGH THE AIR.|ลอยตัวกลางอากาศ
+EX|RELEASES A WATER VORTEX THAT HITS THE ENEMIES AROUND YOU, STRONGER WITH SPELL POWER.|ปล่อยวังวนน้ำโจมตีศัตรูรอบตัว แรงขึ้นตามพลังเวท
+EX|HURLS A BLAZING VORTEX THAT SCORCHES THE ENEMIES AROUND YOU, STRONGER WITH SPELL POWER.|ปล่อยวังวนเพลิงเผาศัตรูรอบตัว แรงขึ้นตามพลังเวท
+EX|HOLD TO HIT THE ENEMIES ALONG A STREAM OF WATER, STRONGER WITH SPELL POWER.|กดค้างเพื่อโจมตีศัตรูตามแนวสายน้ำ แรงขึ้นตามพลังเวท
+EX|UNLEASHES A WIDE BURST OF FIRE AROUND YOU THAT HITS THE ENEMIES NEAR, STRONGER WITH SPELL POWER.|ระเบิดเพลิงเป็นวงกว้างโจมตีศัตรูใกล้ตัว แรงขึ้นตามพลังเวท
+EX|HOLD TO BURN THE ENEMIES ALONG A BEAM OF FLAME, STRONGER WITH SPELL POWER.|กดค้างเพื่อเผาศัตรูตามแนวลำแสงเพลิง แรงขึ้นตามพลังเวท
+EX|TEMPORARILY BOOSTS ATTACK AND SPELL POWER.|เพิ่มพลังโจมตีและพลังเวทชั่วคราว
+EX|HITS BUILD STONEFORM (UP TO -21% DMG); 3 STACKS TRIGGER SEISMIC COUNTER.|ถูกโจมตีแล้วสะสมกายาศิลา ลดความเสียหายสูงสุด 21% ครบ 3 ชั้นจะสวนกลับด้วยคลื่นสะเทือน
+EX|CHANNELED STREAM OF HEALING WATER.|ร่ายสายน้ำรักษาอย่างต่อเนื่อง
+EX|FLOATING BUBBLES OF WATER.|ฟองน้ำเวทลอยกลางอากาศ
+EX|CHANNELED BEAM OF WATER.|ร่ายลำแสงวารีอย่างต่อเนื่อง
+EX|BACKFLIP AWAY FROM DANGER.|ตีลังกาถอยหลังหลบอันตราย
+EX|YOUR ARROW STORM LASTS LONGER AND ITS ARROWS HIT HARDER.|พายุศรมีผลนานขึ้นและลูกศรสร้างความเสียหายมากขึ้น
+EX|BUFF THAT SPEEDS YOU UP.|บัฟเพิ่มความเร็ว
+EX|VANISH AND COME OUT BEHIND AN ENEMY UP TO 25 BLOCKS AWAY WITH A CRITICAL STRIKE. YOUR NEXT 3 HITS WITHIN 10 SECONDS ARE SURE CRITICALS TOO.|หายตัวไปด้านหลังศัตรูในระยะ 25 บล็อกแล้วโจมตีติดคริติคอล การโจมตีอีก 3 ครั้งภายใน 10 วินาทีจะติดคริติคอลแน่นอน
+EX|A SHADOW THAT DOES WHAT YOU DO.|ร่างเงาที่เลียนแบบการกระทำของคุณ
+EX|CALLS UP A SHADOW OF YOURSELF THAT SHOOTS WITH YOU AND USES YOUR SKILLS ON 1 TO 4 AS YOU DO.|เรียกร่างเงามายิงและใช้สกิลปุ่ม 1 ถึง 4 พร้อมกับคุณ
+EX|YOUR STAFF'S BASIC RANGED ATTACK: BUILDS YOUR HIT COMBO.|การโจมตีระยะไกลพื้นฐานของไม้เท้า ช่วยสะสมคอมโบ
+EX|SPENDS MANA ON QUICK PIERCING STABS THAT GROW STRONGER WITH YOUR HIT COMBO.|ใช้มานาแทงทะลวงอย่างรวดเร็ว แรงขึ้นตามคอมโบ
+EX|SPENDS MANA ON A CHARGED, HIGH-DAMAGE SHOT THAT GROWS STRONGER WITH YOUR HIT COMBO.|ใช้มานาชาร์จยิงอย่างรุนแรง แรงขึ้นตามคอมโบ
+EX|YOUR BASIC RANGED SPELL: FAST BOLTS OF WATER THAT BUILD YOUR HIT COMBO.|เวทระยะไกลพื้นฐาน ยิงกระสุนน้ำรวดเร็วเพื่อสะสมคอมโบ
+EX|LETHAL-HIT SURVIVAL EFFECT IS ON COOLDOWN.|ความสามารถรอดจากการโจมตีถึงตายกำลังคูลดาวน์
+EX|EMERGENCY HEAL BELOW 25% HEALTH IS ON COOLDOWN.|การรักษาฉุกเฉินเมื่อพลังชีวิตต่ำกว่า 25% กำลังคูลดาวน์
+EX|OUT OF MANA; TORNADO DYING DOWN.|มานาหมด พายุกำลังสลาย
+EX|THROWS A FLASK OF POISON.|ขว้างขวดยาพิษ
+EX|THE ALLY YOU AIM AT WITHIN 40 BLOCKS TAKES 40% LESS DAMAGE FOR 8 SECONDS (MORE WITH AEGIS), AND BASTION MAKES YOU TAKE LESS DAMAGE WHILE YOU PROTECT THEM. WITH NO ALLY AROUND, THE WARD IS ON YOU. UPGRADES: AEGIS AND BASTION.|พันธมิตรที่เล็งในระยะ 40 บล็อกรับความเสียหายลดลง 40% นาน 8 วินาที โล่พิทักษ์ช่วยลดได้อีก ปราการลดความเสียหายที่คุณได้รับขณะปกป้องผู้อื่น หากไม่มีพันธมิตรใกล้ตัว โล่จะป้องกันคุณแทน อัปเกรดด้วยโล่พิทักษ์และปราการ
+EX|ACTIVATES SCOUT'S SWIFTNESS, SPEEDING UP YOUR MOVEMENT AND ATTACKS FOR ITS DURATION.|ใช้ความปราดเปรียวของหน่วยลาดตระเวน เพิ่มความเร็วเคลื่อนที่และโจมตีตลอดระยะเวลาที่มีผล
+EX|ACTIVATES WAR FRENZY, GREATLY INCREASING YOUR ATTACK SPEED FOR ITS DURATION.|เข้าสู่ภาวะคลั่งศึก เพิ่มความเร็วโจมตีอย่างมากตลอดระยะเวลาที่มีผล
+EX|HOLD TO STAY UNSEEN: YOUR ATTACKS FROM HIDING ARE AMBUSHES, AND TREE SKILLS THAT WORK WHILE SNEAKING COME ON.|กดค้างเพื่อซ่อนตัว การโจมตีจากที่ซ่อนจะเป็นการซุ่มโจมตี และสกิลที่มีผลขณะลอบเร้นจะทำงาน
+EX|FLIES FORWARD THROUGH ENEMIES AND COMES BACK THROUGH THEM, HITTING THEM AGAIN.|พุ่งทะลุศัตรูแล้ววกกลับมาโจมตีซ้ำ
+EX|YOU FIND MORE GOLD AND ENEMIES DROP THEIR GEAR MORE OFTEN.|พบทองมากขึ้นและศัตรูดรอปอุปกรณ์บ่อยขึ้น
+EX|YOU FIND MORE GOLD, AND ENEMIES DROP GEAR MORE OFTEN.|พบทองมากขึ้นและศัตรูดรอปอุปกรณ์บ่อยขึ้น
+EX|HOLD TO CROUCH AND SNEAK INTO POSITION UNSEEN.|กดค้างเพื่อย่อตัวและลอบเข้าประจำตำแหน่ง
+EX|SURGING SPEED AND FIERY MOMENTUM.|เพิ่มความเร็วและแรงส่งแห่งเปลวเพลิง
+EX|GREATLY BOOSTS ATTACK SPEED AND COMBAT MOMENTUM.|เพิ่มความเร็วโจมตีและแรงส่งในการต่อสู้อย่างมาก
+EX|PHASED INTO THE SPIRIT REALM.|เข้าสู่โลกวิญญาณ
+EX|THE ALPHA'S SHURIKEN: YOU FLIP BACKWARDS THROUGH THE AIR, THROWING 4 SHURIKENS 125 MS APART WHERE YOU AIM.|ดาวกระจายแบบเวอร์ชันอัลฟา ตีลังกาถอยหลังพร้อมขว้างดาวกระจาย 4 ดอกไปยังจุดเล็ง ห่างกันดอกละ 125 มิลลิวินาที
+EX|BLINK FORWARD WHERE YOU AIM.|วาร์ปไปข้างหน้าตามทิศที่เล็ง
+EX|HEAVY OVERHEAD SLAM.|ทุบลงจากเหนือศีรษะอย่างหนัก
+EX|SURROUNDS YOU IN A SWIRLING BARRIER THAT ABSORBS INCOMING DAMAGE. RETOUCH WAITS LONGER BETWEEN USES (THE COOLDOWN HERE); THE MANA SHIELD TREE SKILL IS APART FROM IT: HITS DO UP TO 50% LESS DAMAGE WHILE YOUR MANA IS AT LEAST HALF FULL.|สร้างเกราะหมุนรอบตัวเพื่อดูดซับความเสียหาย ในม็อดนี้ สกิลนี้มีคูลดาวน์นานขึ้น ส่วนสกิลโล่มานาในผังสกิลทำงานแยกกัน โดยลดความเสียหายสูงสุด 50% เมื่อมีมานาอย่างน้อยครึ่งหลอด
+EX|BURSTS 10 BLOCKS AROUND YOU, STRIKING HARD AND STUNNING, THEN HURTS EVERY ENEMY INSIDE TWICE A SECOND. IN THE SMOKE MONSTERS SEE YOU ONLY FROM RIGHT BESIDE YOU, AND YOU HIT HARDER. UPGRADES: NIGHT SHROUD AND SMOKE VEIL.|ระเบิดในรัศมี 10 บล็อก โจมตีหนักและทำให้มึนงง จากนั้นสร้างความเสียหายวินาทีละ 2 ครั้ง ในควันมอนสเตอร์จะเห็นคุณเมื่ออยู่ชิดตัวเท่านั้น และคุณโจมตีแรงขึ้น อัปเกรดด้วยม่านราตรีและม่านควัน
+EX|DEFEAT ITS BOSS, OR DESTROY ITS DEMON PORTAL.|กำจัดบอสหรือทำลายประตูปีศาจ
+EX|YOUR NEXT HIT IS A SURE CRITICAL.|การโจมตีครั้งถัดไปติดคริติคอลแน่นอน
+EX|STEADIES YOUR AIM: YOUR NEXT HIT WITHIN 3 SECONDS IS A SURE CRITICAL.|ตั้งสมาธิเล็ง การโจมตีครั้งถัดไปภายใน 3 วินาทีติดคริติคอลแน่นอน
+EX|CLOSE-RANGE KICK.|เตะระยะประชิด
+EX|QUICK MELEE KICK.|เตะอย่างรวดเร็วในระยะประชิด
+EX|LATCHES ONTO TERRAIN, BUILDINGS, TREES OR ENEMIES UP TO 80 BLOCKS AWAY AND ZIPS YOU THERE. HOOKING AN ENEMY ENDS IN A KICK FOR 1.5 TIMES YOUR ATTACK POWER THAT KNOCKS THEM BACK. UPGRADES: LONG LINE AND FLYING KICK.|ยิงตะขอเกี่ยวพื้น อาคาร ต้นไม้ หรือศัตรูในระยะ 80 บล็อกแล้วดึงตัวเข้าหา หากเกี่ยวศัตรูจะจบด้วยลูกเตะที่แรง 1.5 เท่าของพลังโจมตีและผลักศัตรูถอยไป อัปเกรดด้วยสายเกี่ยวระยะไกลและเตะเหินเวหา
+EX|SPINNING WHIRLWIND ATTACK.|หมุนโจมตีดุจพายุ
+EX|KICKS THE ENEMY IN FRONT OF YOU BACK.|เตะศัตรูตรงหน้าให้ถอยไป
+EX|TEMPORARILY INCREASES MAXIMUM HEALTH.|เพิ่มพลังชีวิตสูงสุดชั่วคราว
+EX|MORE ARMOR AND MAXIMUM HEALTH.|เพิ่มเกราะและพลังชีวิตสูงสุด
+EX|AN OLDER VERSION OF THE MOD (FIXPACK.FIP) STARTED AS WELL, SO IT HAS BEEN SWITCHED OFF. RESTART CUBE WORLD TO PLAY WITH CUBE WORLD RETOUCH.|ตรวจพบม็อดรุ่นเก่า FixPack.fip ทำงานพร้อมกัน จึงปิดการทำงานแล้ว โปรดเริ่ม Cube World ใหม่เพื่อเล่น Cube World Retouch
+EX|RELEASES BUBBLES AROUND YOU THAT HEAL YOUR ALLIES AND HURT ENEMIES THEY TOUCH.|ปล่อยฟองน้ำเวทรอบตัว รักษาพันธมิตรและทำร้ายศัตรูที่สัมผัส
+EX|HEAVY STRIKE FROM HIDING.|โจมตีหนักจากที่ซ่อน
+EX|SHIELDING YOUR ALLY AND REDUCING INCOMING DAMAGE ON YOURSELF.|กำลังป้องกันพันธมิตรและลดความเสียหายที่คุณได้รับ
+EX|FALLS UP TO 50 BLOCKS AWAY: EVERY ENEMY WITHIN 9 BLOCKS OF THE SPOT TAKES 70% OF YOUR ATTACK POWER THREE TIMES A SECOND AND WALKS AT HALF SPEED. UPGRADES: SPLIT SHOT AND EAGLE EYE.|ห่าธนูตกในระยะไม่เกิน 50 บล็อก ศัตรูในรัศมี 9 บล็อกได้รับความเสียหาย 70% ของพลังโจมตี วินาทีละ 3 ครั้ง และเดินช้าลงครึ่งหนึ่ง อัปเกรดด้วยศรแยกและตาเหยี่ยว
+EX|HOLD TO SPIN WITH YOUR WEAPON, HITTING EVERY ENEMY AROUND YOU AGAIN AND AGAIN AS YOU MOVE.|กดค้างเพื่อหมุนอาวุธโจมตีศัตรูรอบตัวซ้ำ ๆ ขณะเคลื่อนที่
+EX|ILLUSORY SHADOW CLONE ACTIVE.|ร่างเงากำลังทำงาน
+EX|LUNGES AT THE ENEMY IN FRONT OF YOU AND STRIKES AS YOU ARRIVE.|พุ่งเข้าหาศัตรูตรงหน้าและโจมตีเมื่อถึงตัว
+EX|SPENDS MANA ON A SWIRLING WATER WAVE.|ใช้มานาสร้างคลื่นน้ำวน
+EX|SPINNING MELEE CLEAVE.|หมุนฟันกวาดระยะประชิด
+EX|PROTECTED AGAINST POISON AND PLAGUE.|ป้องกันพิษและโรคระบาด
+EX|SOLO WEAVE: BOOSTED HP & MANA REGENERATION, +DAMAGE, AND +15% HASTE.|พันธะเดี่ยว ฟื้นพลังชีวิตและมานาเร็วขึ้น เพิ่มความเสียหายและความเร่ง 15%
+EX|SPRINGS YOU BACKWARDS THROUGH THE AIR, AWAY FROM ENEMIES UP CLOSE.|กระโดดถอยหลังเพื่อหนีศัตรูที่เข้ามาใกล้
+EX|YOU FIND MORE GOLD AND SHOPS PAY YOU MORE.|พบทองมากขึ้นและขายของได้ราคาดีขึ้น
+EX|HURTS ENEMIES IN THE SMOKE. INSIDE IT YOU ARE INVISIBLE AND DODGE MORE.|สร้างความเสียหายแก่ศัตรูในควัน คุณล่องหนและหลบเก่งขึ้นเมื่ออยู่ในควัน
+EX|CHANNELED BEAM OF FIRE.|ร่ายลำแสงเพลิงอย่างต่อเนื่อง
+EX|CHARGES AND DETONATES A RING OF FIRE.|ชาร์จแล้วระเบิดไฟเป็นวง
+EX|YOUR BASIC RANGED SPELL: BUILDS YOUR HIT COMBO AND CAN GIVE YOU INSTANT FIRE.|เวทระยะไกลพื้นฐาน สะสมคอมโบและมีโอกาสเปิดใช้ไฟฉับพลัน
+EX|YOUR STAFF'S BASIC RANGED ATTACK: BUILDS YOUR HIT COMBO AND CAN GIVE YOU INSTANT FIRE.|การโจมตีระยะไกลพื้นฐานของไม้เท้า สะสมคอมโบและมีโอกาสเปิดใช้ไฟฉับพลัน
+EX|HOOKS ONTO ANYTHING UP TO 80 BLOCKS AWAY AND PULLS YOU THERE.|เกี่ยวเป้าหมายในระยะ 80 บล็อกแล้วดึงคุณเข้าไป
+EX|ARROWS RAIN ON THE SPOT YOU AIMED AT, STRIKING AND SLOWING THE ENEMIES THERE.|ห่าธนูตกลงตรงจุดเล็ง โจมตีศัตรูและทำให้เคลื่อนที่ช้าลง
+EX|DEFEAT ANY BOSS HERE.|กำจัดบอสตัวใดก็ได้ที่นี่
+EX|THE FLAME OF POWER YOU LIT IN THIS REGION RAISES YOUR POWER HERE.|เปลวไฟแห่งพลังที่คุณจุดในเขตนี้เพิ่มพลังให้คุณที่นี่
+EX|THE FLAMES OF POWER YOU LIT IN THIS REGION RAISE YOUR POWER HERE.|เปลวไฟแห่งพลังที่คุณจุดในเขตนี้เพิ่มพลังให้คุณที่นี่
+EX|TAKES AN ALLY'S DAMAGE FOR 6S, OR FORTIFIES YOU ALONE.|รับความเสียหายแทนพันธมิตร 6 วินาที หรือเสริมการป้องกันเมื่ออยู่ลำพัง
+EX|LINKS YOU AND YOUR ALLIES FOR 10S, OR FILLS YOU UP ALONE.|เชื่อมคุณกับพันธมิตร 10 วินาที หรือเติมพลังเมื่ออยู่ลำพัง
+EX|RESTORING HEALTH OVER TIME.|ฟื้นพลังชีวิตอย่างต่อเนื่อง
+EX|TAKING POISON DAMAGE OVER TIME.|ได้รับความเสียหายจากพิษอย่างต่อเนื่อง
+EX|EXPLOSIVE FIRE PROJECTILE.|กระสุนเพลิงระเบิด
+EX|MAKES YOU INVISIBLE TO ENEMIES FOR ITS DURATION. RETOUCH: YOU MOVE 1.5 TIMES AS FAST MEANWHILE.|ล่องหนจากสายตาศัตรูตลอดระยะเวลาที่มีผล ในม็อดนี้ คุณจะเคลื่อนที่เร็วขึ้นเป็น 1.5 เท่าด้วย
+EX|TURNS YOU INVISIBLE.|ทำให้คุณล่องหน
+EX|HURTS ENEMIES IN THE SMOKE. INSIDE IT YOU ARE INVISIBLE.|ทำร้ายศัตรูในควัน คุณล่องหนเมื่ออยู่ในควัน
+EX|HOLD TO HEAL THE ALLY UNDER YOUR CROSSHAIR, OR YOURSELF, WITH A STREAM OF WATER. RETOUCH: IT ALSO SCALDS THE ENEMIES CAUGHT IN ITS BUBBLE.|กดค้างเพื่อใช้สายน้ำรักษาพันธมิตรตรงเป้าเล็งหรือตัวเอง ในม็อดนี้ น้ำร้อนจะลวกศัตรูในฟองน้ำเวทด้วย
+EX|SPENDS MANA ON A CHARGED CRUSHING BLOW FOR HEAVY DAMAGE.|ใช้มานาชาร์จการโจมตีบดขยี้อย่างรุนแรง
+EX|UNLEASHES A GROUND-SHATTERING STRIKE IN FRONT OF YOU FOR HEAVY BURST DAMAGE.|ทุบพื้นตรงหน้าจนแตก สร้างความเสียหายรุนแรงในครั้งเดียว
+EX|YOUR ATTACK WHILE SNEAKING OR CAMOUFLAGED: HEAVY BURST DAMAGE.|โจมตีอย่างรุนแรงขณะลอบเร้นหรือพรางตัว
+EX|POWERFUL LEGS PUT EXTRA SPRING IN YOUR DODGE ROLL, CARRY IT A BIT FARTHER AND MAKE THE BURST OF SPEED AFTER IT LAST 25% LONGER; YOUR FIRST ATTACK WITHIN 2.5 SECONDS OF JUMPING OR DODGING DEALS +25% LEAP STRIKE BONUS DAMAGE.|ขาที่แข็งแรงช่วยให้กลิ้งหลบได้ไกลขึ้นเล็กน้อยและวิ่งเร็วหลังกลิ้งได้นานขึ้น 25% การโจมตีครั้งแรกภายใน 2.5 วินาทีหลังกระโดดหรือหลบจะได้โบนัสโจมตีกระโจน 25%
+EX|NEXT ATTACK DEALS +25% BONUS DAMAGE.|การโจมตีครั้งถัดไปแรงขึ้น 25%
+EX|PROTECTED BY A FRIENDLY BERSERKER WHO TAKES YOUR DAMAGE.|เบอร์เซิร์กเกอร์ฝ่ายเดียวกันกำลังรับความเสียหายแทนคุณ
+EX|BLOCKS KNOCKBACK AND REDUCES INCOMING DAMAGE.|ป้องกันการกระเด็นและลดความเสียหายที่ได้รับ
+EX|SHIELDING YOUR TARGET ALLY, REDUCING THEIR INCOMING DAMAGE.|กำลังป้องกันพันธมิตรเป้าหมาย ลดความเสียหายที่ได้รับ
+EX|MAGICAL BARRIER ABSORBING INCOMING DAMAGE.|เกราะเวทดูดซับความเสียหายที่ได้รับ
+EX|FIRES A VOLLEY OF FAST BOLTS FOR HEAVY SUSTAINED DAMAGE.|ระดมยิงกระสุนเวทอย่างรวดเร็ว สร้างความเสียหายสูงต่อเนื่อง
+EX|KILLS OR FALLING BELOW 60% HP IGNITE UP TO +35% MISSING-HP DAMAGE.|สังหารศัตรูหรือมีพลังชีวิตต่ำกว่า 60% จะโจมตีแรงขึ้นสูงสุด 35% ตามพลังชีวิตที่เสียไป
+EX|DODGES GO A BIT FARTHER AND THEIR SPEED LASTS 25% LONGER; ATTACKS AFTER JUMPING OR DODGING DEAL +25% DAMAGE.|หลบได้ไกลขึ้นเล็กน้อยและวิ่งเร็วได้นานขึ้น 25% โจมตีหลังกระโดดหรือหลบแรงขึ้น 25%
+EX|SNEAK, HARDER FOR ENEMIES TO SEE.|ลอบเร้นให้ศัตรูมองเห็นยากขึ้น
+EX|MOVE QUIETLY, HARDER TO SEE.|เคลื่อนไหวเงียบ ๆ ให้สังเกตเห็นยากขึ้น
+EX|CLOSE TO DEATH, YOU CATCH YOUR BREATH AND HEAL AT ONCE.|เมื่อใกล้ตายจะตั้งหลักและฟื้นพลังชีวิตทันที
+EX|TEMPORARILY INCREASES MAGICAL RESISTANCE.|เพิ่มความต้านทานเวทชั่วคราว
+EX|TYPE A SEED FIRST, OR ROLL THE DICE.|พิมพ์เลขสร้างโลกหรือกดลูกเต๋าเพื่อสุ่มก่อน
+EX|HITS HURT YOU MUCH LESS WHILE YOU HOLD YOUR GROUND.|เมื่อยืนหยัดอยู่กับที่จะรับความเสียหายน้อยลงมาก
+EX|THE ARROWS OF YOUR ARROW STORM SPLIT AS THEY FALL AND COVER MORE GROUND.|ลูกศรของพายุศรจะแตกออกขณะตกลงมา ครอบคลุมพื้นที่กว้างขึ้น
+EX|SLOWED BY QUICKSAND.|เคลื่อนที่ช้าลงเพราะทรายดูด
+EX|EVERY 4TH STRIKE STEALS 12% STAMINA, +20% SPEED (3S) & BONUS GOLD.|ทุกการโจมตีครั้งที่ 4 ขโมยความอึด 12% เพิ่มความเร็ว 20% นาน 3 วินาทีและได้ทองเพิ่ม
+EX|ENEMIES DROP THEIR GEAR MORE OFTEN AND YOU FIND MORE GOLD.|ศัตรูดรอปอุปกรณ์บ่อยขึ้นและคุณพบทองมากขึ้น
+EX|PROTECTED AGAINST FREEZING COLD.|ป้องกันความหนาวจัด
+EX|WHEN STRUCK BELOW 50% HEALTH (20S COOLDOWN), YOU SHED YOUR SCALES TO CLEANSE SLOWS AND STUNS, REGENERATE 15% MAX HP OVER 4 SECONDS, AND SPLASH NEARBY ENEMIES WITH TOXIC ACID.|เมื่อถูกโจมตีขณะพลังชีวิตต่ำกว่า 50% จะลอกเกล็ดเพื่อล้างสถานะเชื่องช้าและมึนงง ฟื้น 15% ของพลังชีวิตสูงสุดใน 4 วินาที และสาดกรดพิษใส่ศัตรูใกล้เคียง คูลดาวน์ 20 วินาที
+EX|WORLD DELETED.|ลบโลกแล้ว
+EX|INVISIBLE TO ENEMIES AND +50% MOVEMENT SPEED.|ศัตรูมองไม่เห็นคุณและเคลื่อนที่เร็วขึ้น 50%
+EX|GREATLY INCREASES MOVEMENT AND ATTACK SPEED.|เพิ่มความเร็วเคลื่อนที่และโจมตีอย่างมาก
+EX|FIRES A BURST OF FIERY BOLTS AT THE ENEMIES AHEAD.|ยิงกระสุนเพลิงเป็นชุดใส่ศัตรูตรงหน้า
+EX|HEAVY WATER ORB.|ลูกแก้วน้ำหนักหน่วง
+EX|HOLD TO BLOCK INCOMING ATTACKS AT THE COST OF STAMINA.|กดค้างเพื่อใช้ความอึดป้องกันการโจมตี
+EX|HOLD TO RUN FAST ACROSS THE LAND, AT THE COST OF STAMINA.|กดค้างเพื่อใช้ความอึดวิ่งเร็วไปตามพื้น
+EX|HOLD TO DASH ACROSS THE BATTLEFIELD, AT THE COST OF STAMINA.|กดค้างเพื่อใช้ความอึดพุ่งข้ามสนามรบ
+EX|EVERY 3RD HIT RENDS FOR +30% BONUS DMG (+50% AT NIGHT) & +10% STAMINA.|ทุกการโจมตีครั้งที่ 3 ฉีกกระชากแรงขึ้น 30% (กลางคืน 50%) และฟื้นความอึด 10%
+EX|EVERY 3RD CONSECUTIVE STRIKE UNLEASHES RENDING CLAWS, DEALING +30% BONUS DAMAGE (+50% AT NIGHT) AND RESTORING 10% STAMINA.|โจมตีติดกันครั้งที่ 3 จะใช้กรงเล็บฉีกกระชาก สร้างความเสียหายเพิ่ม 30% (กลางคืน 50%) และฟื้นความอึด 10%
+EX|HURLS A HEAVY FIREBALL THAT HITS AN AREA; WITH INSTANT FIRE IT CASTS AT ONCE AND COSTS NO MANA.|ขว้างลูกไฟหนักโจมตีเป็นพื้นที่ หากมีไฟฉับพลันจะร่ายทันทีโดยไม่เสียมานา
+EX|SPENDS MANA ON A LARGE ORB OF WATER THAT HITS AN AREA.|ใช้มานาสร้างลูกแก้วน้ำขนาดใหญ่โจมตีเป็นพื้นที่
+EX|ABSORBING ALLY DAMAGE; YOUR HITS HEAL YOU (BLOOD PACT).|รับความเสียหายแทนพันธมิตรและฟื้นพลังชีวิตเมื่อโจมตีด้วยสัญญาเลือด
+EX|NIGHT OR LOW-HP STRIKES DRAIN 6% HP; KILLS GRANT +20% SPEED (4S).|โจมตีกลางคืนหรือใส่ศัตรูพลังชีวิตต่ำจะดูดเลือด 6% สังหารแล้วเพิ่มความเร็ว 20% นาน 4 วินาที
+EX|AT NIGHT (OR AGAINST WOUNDED ENEMIES BELOW 50% HP ANYTIME), YOUR HITS DRAIN 6% OF DAMAGE DEALT AS HEALTH. EVERY KILL TRIGGERS SHADOW RUSH (+20% ATTACK SPEED & SPRINT BURST FOR 4S).|เมื่อโจมตีตอนกลางคืนหรือโจมตีศัตรูที่พลังชีวิตต่ำกว่า 50% เวลาใดก็ได้ จะฟื้นพลังชีวิต 6% ของความเสียหายที่ทำได้ ทุกการสังหารจะเปิดใช้พุ่งทะยานเงา เพิ่มความเร็วโจมตี 20% และเร่งฝีเท้า 4 วินาที
+EX|FAST STRIKES THAT BUILD YOUR HIT COMBO AND GIVE BACK A LITTLE MANA WHEN THEY HIT (RETOUCH: A TENTH OF THE GAME'S).|โจมตีรวดเร็วเพื่อสะสมคอมโบและฟื้นมานาเล็กน้อยเมื่อโจมตีโดน ในม็อดนี้ จะฟื้นหนึ่งในสิบของเกมเดิม
+EX|HIT BELOW 50% HP: CLEANSES, HEALS 15% HP OVER 4S & BURSTS ACID (20S CD).|ถูกโจมตีเมื่อพลังชีวิตต่ำกว่า 50% จะล้างสถานะ ฟื้นพลังชีวิต 15% ใน 4 วินาทีและพ่นกรด คูลดาวน์ 20 วินาที
+EX|EVERY 4TH HIT OR KILL HARVESTS A SOUL CHARGE (MAX 5, 12S), RESTORING 3% HP AND 8% MANA. CASTING AN ACTIVE SKILL CONSUMES YOUR CHARGES TO DEAL +6% BONUS DAMAGE PER STACK (UP TO +30%).|ทุกการโจมตีครั้งที่ 4 หรือเมื่อสังหารจะได้ประจุวิญญาณ สูงสุด 5 ชั้น นาน 12 วินาที ฟื้นพลังชีวิต 3% และมานา 8% เมื่อใช้สกิลจะใช้ประจุเพิ่มความเสียหายชั้นละ 6% สูงสุด 30%
+EX|EVERY 4TH HIT OR KILL HARVESTS SOUL CHARGES (+HP/MP); SKILLS DEAL UP TO +30%.|ทุกการโจมตีครั้งที่ 4 หรือเมื่อสังหารจะเก็บประจุวิญญาณ ฟื้นพลังชีวิตและมานา เพิ่มความเสียหายสกิลสูงสุด 30%
+EX|RETOUCH: CHANNELS A FIERY VORTEX ONTO THE ENEMY UNDER YOUR CROSSHAIR, BURNING EVERY FOE WITHIN 5 BLOCKS TWICE A SECOND FOR HALF YOUR SPELL POWER (+|ร่ายวังวนเพลิงใส่ศัตรูตรงเป้า เผาศัตรูในรัศมี 5 บล็อกวินาทีละ 2 ครั้ง ครั้งละครึ่งหนึ่งของพลังเวท (+
+EX|RETOUCH: CHARGES AND ERUPTS 8 BLOCKS AROUND YOU, HEALING YOU AND YOUR ALLIES FOR 2.5 TIMES YOUR SPELL POWER AND HITTING ENEMIES FOR 75% OF A FIRE EXPLOSION (+|ชาร์จแล้วระเบิดรอบตัวในระยะ 8 บล็อก รักษาคุณและพันธมิตร 2.5 เท่าของพลังเวท และโจมตีศัตรูแรง 75% ของระเบิดเพลิง (+
+EX|HUNT (FIND MONSTERS)|ล่า (ค้นหามอนสเตอร์)
+EX|TELEPORTS YOU FORWARD. RETOUCH: COSTS 0.2% LESS MANA A LEVEL, UP TO 20% LESS FROM LEVEL 101 (|วาร์ปไปข้างหน้า ในม็อดนี้ ใช้มานาลดลงเลเวลละ 0.2% สูงสุด 20% ตั้งแต่เลเวล 101 (
+EX|THE HEALTH OF YOUR PET IS INCREASED BY |พลังชีวิตสัตว์เลี้ยงเพิ่มขึ้น 
+EX|THE HEALTH OF YOUR PET IS INCREASED BY|พลังชีวิตสัตว์เลี้ยงเพิ่มขึ้น
+EX|YOUR ATTACK AND SPELL POWER IS INCREASED BY |พลังโจมตีและพลังเวทเพิ่มขึ้น 
+EX|YOUR ATTACK AND SPELL POWER IS INCREASED BY|พลังโจมตีและพลังเวทเพิ่มขึ้น
+EX|YOUR HEALTH REGENERATION IS INCREASED BY |การฟื้นพลังชีวิตเพิ่มขึ้น 
+EX|YOUR HEALTH REGENERATION IS INCREASED BY|การฟื้นพลังชีวิตเพิ่มขึ้น
+EX|YOUR HEALTH IS INCREASED BY |พลังชีวิตเพิ่มขึ้น 
+EX|YOUR HEALTH IS INCREASED BY|พลังชีวิตเพิ่มขึ้น
+EX|YOUR HEALTH REGENERATION IS REDUCED BY |การฟื้นพลังชีวิตลดลง 
+EX|YOUR HEALTH REGENERATION IS REDUCED BY|การฟื้นพลังชีวิตลดลง
+EX|YOUR ARMOR AND RESISTANCE ARE REDUCED BY |เกราะและความต้านทานลดลง 
+EX|YOUR ARMOR AND RESISTANCE ARE REDUCED BY|เกราะและความต้านทานลดลง
+EX|SHOPS CHARGE YOU |ร้านค้าคิดราคา 
+EX|SHOPS CHARGE YOU|ร้านค้าคิดราคา
+EX|LINKED ALLIES HIT |พันธมิตรที่เชื่อมโยงโจมตี 
+EX|LINKED ALLIES HIT|พันธมิตรที่เชื่อมโยงโจมตี
+EX|YOUR TORNADO PULLS ENEMIES IN AT |พายุของคุณดึงศัตรูเข้าหาด้วยอัตรา 
+EX|YOUR TORNADO PULLS ENEMIES IN AT|พายุของคุณดึงศัตรูเข้าหาด้วยอัตรา
+EX|SPAWNS A TORNADO THAT CHASES ENEMIES NEARBY AND BURNS EVERYTHING WITHIN 5 BLOCKS WHILE IT DRAINS 4 MANA A SECOND. LASTS |เรียกพายุไล่ล่าศัตรูใกล้เคียง เผาทุกสิ่งในรัศมี 5 บล็อก ใช้มานาวินาทีละ 4 หน่วย มีผลนาน 
+EX|SPAWNS A TORNADO THAT CHASES ENEMIES NEARBY AND BURNS EVERYTHING WITHIN 5 BLOCKS WHILE IT DRAINS 4 MANA A SECOND. LASTS|เรียกพายุไล่ล่าศัตรูใกล้เคียง เผาทุกสิ่งในรัศมี 5 บล็อก ใช้มานาวินาทีละ 4 หน่วย มีผลนาน
+EX|DEATH COMBO HITS |คอมโบมรณะโจมตี 
+EX|DEATH COMBO HITS|คอมโบมรณะโจมตี
+EX|MOVE IN ANY DIRECTION AND PRESS |เคลื่อนที่ไปทิศใดก็ได้แล้วกด 
+EX|MOVE IN ANY DIRECTION AND PRESS|เคลื่อนที่ไปทิศใดก็ได้แล้วกด
+EX|EACH KILL HEALS |สังหารแต่ละครั้งฟื้นพลังชีวิต 
+EX|DROPPING BELOW 25% HEALTH HEALS |เมื่อพลังชีวิตต่ำกว่า 25% จะฟื้นพลังชีวิต 
+EX|DROPPING BELOW 25% HEALTH HEALS|เมื่อพลังชีวิตต่ำกว่า 25% จะฟื้นพลังชีวิต
+EX|NEEDS |ต้องการ 
+EX|NEEDS|ต้องการ
+EX|WHILE BOUND, YOUR HITS HEAL YOU FOR |ขณะเชื่อมพันธะ การโจมตีจะฟื้นพลังชีวิต 
+EX|WHILE BOUND, YOUR HITS HEAL YOU FOR|ขณะเชื่อมพันธะ การโจมตีจะฟื้นพลังชีวิต
+EX|A KILLING BLOW LEAVES YOU AT 1 HEALTH INSTEAD. READY AGAIN AFTER |เมื่อถูกโจมตีถึงตายจะเหลือพลังชีวิต 1 หน่วย ใช้ได้อีกครั้งหลังจาก 
+EX|A KILLING BLOW LEAVES YOU AT 1 HEALTH INSTEAD. READY AGAIN AFTER|เมื่อถูกโจมตีถึงตายจะเหลือพลังชีวิต 1 หน่วย ใช้ได้อีกครั้งหลังจาก
+EX|LANTERNS ABOVE TIER |ตะเกียงที่สูงกว่าระดับ 
+EX|LANTERNS ABOVE TIER|ตะเกียงที่สูงกว่าระดับ
+EX|YOUR BOAT SPEED AMOUNTS TO |ความเร็วเรือของคุณเท่ากับ 
+EX|YOUR BOAT SPEED AMOUNTS TO|ความเร็วเรือของคุณเท่ากับ
+EX|YOUR FLYING SPEED AMOUNTS TO |ความเร็วในการบินเท่ากับ 
+EX|YOUR FLYING SPEED AMOUNTS TO|ความเร็วในการบินเท่ากับ
+EX|YOUR SWIMMING SPEED AMOUNTS TO |ความเร็วในการว่ายน้ำเท่ากับ 
+EX|YOUR SWIMMING SPEED AMOUNTS TO|ความเร็วในการว่ายน้ำเท่ากับ
+EX|YOUR RIDING SPEED AMOUNTS TO |ความเร็วในการขี่สัตว์เท่ากับ 
+EX|YOUR RIDING SPEED AMOUNTS TO|ความเร็วในการขี่สัตว์เท่ากับ
+EX|YOUR CLIMBING SPEED AMOUNTS TO |ความเร็วในการปีนเท่ากับ 
+EX|YOUR CLIMBING SPEED AMOUNTS TO|ความเร็วในการปีนเท่ากับ
+EX|YOUR QUEST MOVES ON TO |ภารกิจของคุณดำเนินต่อที่ 
+EX|YOUR QUEST MOVES ON TO|ภารกิจของคุณดำเนินต่อที่
+EX|WHILE YOU PROTECT AN ALLY, HITS DO |ขณะปกป้องพันธมิตร คุณจะรับความเสียหาย 
+EX|WHILE YOU PROTECT AN ALLY, HITS DO|ขณะปกป้องพันธมิตร คุณจะรับความเสียหาย
+EX|BINDS YOU AND THE ALLIES WITHIN |เชื่อมพันธะกับพันธมิตรในระยะ 
+EX|BINDS YOU AND THE ALLIES WITHIN|เชื่อมพันธะกับพันธมิตรในระยะ
+EX|ELITE: LEVEL |ศัตรูชั้นยอด เลเวล 
+EX|ELITE: LEVEL|ศัตรูชั้นยอด เลเวล
+EX|YOUR SHIELDS BLOCK |โล่ของคุณป้องกันได้ 
+EX|YOUR SHIELDS BLOCK|โล่ของคุณป้องกันได้
+EX|EACH KILL GIVES BACK |สังหารแต่ละครั้งจะฟื้น 
+EX|LAUNCHES YOU FORWARD AND SLAMS THE GROUND WHERE YOU LAND, HITTING EVERY ENEMY AROUND. TAPPING |พุ่งไปข้างหน้าแล้วทุบพื้นเมื่อลงถึงพื้น โจมตีศัตรูทุกตัวรอบข้าง แตะ 
+EX|LAUNCHES YOU FORWARD AND SLAMS THE GROUND WHERE YOU LAND, HITTING EVERY ENEMY AROUND. TAPPING|พุ่งไปข้างหน้าแล้วทุบพื้นเมื่อลงถึงพื้น โจมตีศัตรูทุกตัวรอบข้าง แตะ
+EX|DEFEAT ANY BOSS OF |กำจัดบอสตัวใดก็ได้ของ 
+EX|DEFEAT ANY BOSS OF|กำจัดบอสตัวใดก็ได้ของ
+EX|INSIDE YOUR SMOKE YOU DODGE |ในควันของคุณ โอกาสหลบหลีกเพิ่มขึ้น 
+EX|INSIDE YOUR SMOKE YOU DODGE|ในควันของคุณ โอกาสหลบหลีกเพิ่มขึ้น
+EX|SPEND |ใช้ 
+EX|SPEND|ใช้
+EX|) WHILE YOUR MANA LASTS.|) ตราบเท่าที่ยังมีมานา
+EX| LESS XP FROM KILLS.| ค่าประสบการณ์จากการสังหารลดลง
+EX|LESS XP FROM KILLS.|ค่าประสบการณ์จากการสังหารลดลง
+EX| MORE XP FROM KILLS.| ค่าประสบการณ์จากการสังหารเพิ่มขึ้น
+EX|MORE XP FROM KILLS.|ค่าประสบการณ์จากการสังหารเพิ่มขึ้น
+EX| HITS ARE SURE CRITICALS.| ครั้งจะติดคริติคอลแน่นอน
+EX|HITS ARE SURE CRITICALS.|ครั้งจะติดคริติคอลแน่นอน
+EX| MORE TIMES.| ครั้งเพิ่มเติม
+EX|MORE TIMES.|ครั้งเพิ่มเติม
+EX| LESS LIKELY TO DROP THEIR GEAR.| โอกาสดรอปอุปกรณ์ลดลง
+EX|LESS LIKELY TO DROP THEIR GEAR.|โอกาสดรอปอุปกรณ์ลดลง
+EX| MORE LIKELY TO DROP THEIR GEAR.| โอกาสดรอปอุปกรณ์เพิ่มขึ้น
+EX|MORE LIKELY TO DROP THEIR GEAR.|โอกาสดรอปอุปกรณ์เพิ่มขึ้น
+EX| WHILE STANDING STILL DOES IT TOO.| ขณะยืนอยู่กับที่ก็ได้ผลเช่นกัน
+EX|WHILE STANDING STILL DOES IT TOO.|ขณะยืนอยู่กับที่ก็ได้ผลเช่นกัน
+EX| LESS OF THE DAMAGE YOU TAKE ON.| ของความเสียหายที่รับแทนลดลง
+EX|LESS OF THE DAMAGE YOU TAKE ON.|ของความเสียหายที่รับแทนลดลง
+EX|+20% ATTACK SPEED FROM PILFERED MOMENTUM.|เพิ่มความเร็วโจมตี 20% จากแรงส่งที่ขโมยมา
+EX| TO ROLL CLEAR OF ATTACKS: NOTHING HITS YOU WHILE YOU ROLL.| เพื่อกลิ้งหลบ ระหว่างกลิ้งจะไม่ถูกโจมตี
+EX|TO ROLL CLEAR OF ATTACKS: NOTHING HITS YOU WHILE YOU ROLL.|เพื่อกลิ้งหลบ ระหว่างกลิ้งจะไม่ถูกโจมตี
+EX|+15% ATTACK SPEED AND +10% CRIT AFTER CASTING A SKILL.|หลังใช้สกิล ความเร็วโจมตีเพิ่ม 15% และโอกาสคริติคอลเพิ่ม 10%
+EX|+20% ATTACK SPEED AND SPRINT BURST AFTER A KILL.|หลังสังหาร ความเร็วโจมตีเพิ่ม 20% และวิ่งเร็วขึ้น
+EX| OF YOUR HEALTH.| ของพลังชีวิตคุณ
+EX|OF YOUR HEALTH.|ของพลังชีวิตคุณ
+EX| HARDER ON ENEMIES BELOW HALF HEALTH.| แรงขึ้นเมื่อศัตรูมีพลังชีวิตต่ำกว่าครึ่ง
+EX|HARDER ON ENEMIES BELOW HALF HEALTH.|แรงขึ้นเมื่อศัตรูมีพลังชีวิตต่ำกว่าครึ่ง
+EX|+25% CRITICAL HIT CHANCE AFTER DODGE ROLLING.|หลังกลิ้งหลบ โอกาสคริติคอลเพิ่ม 25%
+EX| BLOCKS FOR 10 SECONDS: 2.5% HEALTH A SECOND AND 25% MORE DAMAGE. WITH NO ALLY LINKED, TIDAL RESERVOIR: ANOTHER 1.5% HEALTH A SECOND, 6% MANA A SECOND AND 15% HASTE. UPGRADES: SOUL BOND AND WIDE WEAVE.| บล็อก นาน 10 วินาที ฟื้นพลังชีวิตวินาทีละ 2.5% และโจมตีแรงขึ้น 25% หากไม่ได้เชื่อมกับใครจะฟื้นพลังชีวิตเพิ่มวินาทีละ 1.5% มานาวินาทีละ 6% และเพิ่มความเร่ง 15% อัปเกรดด้วยพันธะวิญญาณและสายใยไพศาล
+EX|BLOCKS FOR 10 SECONDS: 2.5% HEALTH A SECOND AND 25% MORE DAMAGE. WITH NO ALLY LINKED, TIDAL RESERVOIR: ANOTHER 1.5% HEALTH A SECOND, 6% MANA A SECOND AND 15% HASTE. UPGRADES: SOUL BOND AND WIDE WEAVE.|บล็อก นาน 10 วินาที ฟื้นพลังชีวิตวินาทีละ 2.5% และโจมตีแรงขึ้น 25% หากไม่ได้เชื่อมกับใครจะฟื้นพลังชีวิตเพิ่มวินาทีละ 1.5% มานาวินาทีละ 6% และเพิ่มความเร่ง 15% อัปเกรดด้วยพันธะวิญญาณและสายใยไพศาล
+EX| OF IT AT ONCE, ONCE A MINUTE.| ทันที นาทีละครั้ง
+EX|OF IT AT ONCE, ONCE A MINUTE.|ทันที นาทีละครั้ง
+EX| MORE TIME.| ครั้งเพิ่มเติม
+EX|MORE TIME.|ครั้งเพิ่มเติม
+EX| OF HITS, TAKING NO DAMAGE.| ของการโจมตีโดยไม่รับความเสียหาย
+EX|OF HITS, TAKING NO DAMAGE.|ของการโจมตีโดยไม่รับความเสียหาย
+EX| LESS FALL DAMAGE.| ความเสียหายจากการตกที่สูงลดลง
+EX|LESS FALL DAMAGE.|ความเสียหายจากการตกที่สูงลดลง
+EX| MORE FALL DAMAGE.| ความเสียหายจากการตกที่สูงเพิ่มขึ้น
+EX|MORE FALL DAMAGE.|ความเสียหายจากการตกที่สูงเพิ่มขึ้น
+EX| LESS GOLD.| ทองน้อยลง
+EX|LESS GOLD.|ทองน้อยลง
+EX| LESS STAMINA.| ความอึดน้อยลง
+EX|LESS STAMINA.|ความอึดน้อยลง
+EX| MORE STAMINA.| ความอึดมากขึ้น
+EX|MORE STAMINA.|ความอึดมากขึ้น
+EX| STARS+| ดาวขึ้นไป
+EX|STARS+|ดาวขึ้นไป
+EX|S AND DEALS +|วินาที และสร้างความเสียหาย +
+EX| POINTS IN | แต้มใน 
+EX|POINTS IN|แต้มใน
+EX|% LESS AT LEVEL |% น้อยลงที่เลเวล 
+EX|% LESS AT LEVEL|% น้อยลงที่เลเวล
+EX|% DAMAGE AT LEVEL |% ความเสียหายที่เลเวล 
+EX|% DAMAGE AT LEVEL|% ความเสียหายที่เลเวล
+EX|% AT LEVEL |% ที่เลเวล 
+EX|% AT LEVEL|% ที่เลเวล
+EX| LEVELS OF | เลเวลของ 
+EX|LEVELS OF|เลเวลของ
+EX|OPPORTUNIST'S TRICK|กลฉวยโอกาส
+EX|RENDING CLAWS|กรงเล็บฉีกกระชาก
+EX|SEISMIC COUNTER|คลื่นสะเทือนสวนกลับ
+EX|STONEFORM|กายาศิลา
+EX|SOUL CHARGE|ประจุวิญญาณ
+EX|LEAP STRIKE|โจมตีกระโจน
+EX|MANA PUMP|เครื่องสูบมานา
+EX|FLAME OF POWER|เปลวไฟแห่งพลัง
+EX|BLOODLUST|กระหายเลือด
+EX|TIDAL RESERVOIR|ธารพลัง
+EX|VERSATILITY|รอบด้าน
+EX|BRUTALITY|ความดุดัน
+EX|LETHALITY|ความเฉียบคม
+EX|FLURRY|ฟันรัว
+EX|SCRAPPY|ใจสู้
+EX|START MENU|เมนูหลัก
+EX|BLOODTHIRST|กระหายเลือด
+EX|STEADFAST|มั่นคง
+EX|KILLSHOT|ยิงสังหาร
+EX|RELENTLESS|ไม่ลดละ
+EX|AEGIS|โล่เทพ
+EX|PREDATOR|ผู้ล่า
+EX|EXECUTIONER|เพชฌฆาต
+EX|SKIRMISHER|นักรบกองโจร
+EX|FORAGER|นักเก็บของ
+EX|SCHOLAR|ปราชญ์
+EX|COMRADESHIP|มิตรภาพ
+EX|INFERNO|นรกเพลิง
+EX|UNKNOWN|ไม่ทราบ
+EX|COMBUSTION|เผาไหม้
+EX|BASTION|ป้อมปราการ
+EX|EVASION|หลบหลีก
+EX|MOMENTUM|แรงส่ง
+EX|FIRESTORM|พายุเพลิง
+EX|REGROWTH|งอกเงย
+EX|CUNNING|เจ้าเล่ห์
+EX|KINDLING|จุดไฟ
+EX|NIMBLE|คล่องแคล่ว
+EX|BLOODRAGE|คลั่งเลือด
+EX|RAMPAGE|อาละวาด
+EX|WARLORD|จอมทัพ
+EX|Slain in combat|เสียชีวิตในการต่อสู้
+EX|SLAIN IN COMBAT|เสียชีวิตในการต่อสู้
+EX|Mana Pump station|สถานีสูบมานา
+EX|MANA PUMP STATION|สถานีสูบมานา
+EX|Fell to their death|ตกจากที่สูงเสียชีวิต
+EX|FELL TO THEIR DEATH|ตกจากที่สูงเสียชีวิต
+EX|Hosting this world|กำลังเป็นโฮสต์ของโลกนี้
+EX|HOSTING THIS WORLD|กำลังเป็นโฮสต์ของโลกนี้
+EX|No other players in the world|ไม่มีผู้เล่นอื่นในโลกนี้
+EX|NO OTHER PLAYERS IN THE WORLD|ไม่มีผู้เล่นอื่นในโลกนี้
+EX|Entered the world|เข้าสู่โลกแล้ว
+EX|ENTERED THE WORLD|เข้าสู่โลกแล้ว
+EX|own world|โลกของคุณ
+EX|OWN WORLD|โลกของคุณ
+EX|joined world|เข้าร่วมโลกแล้ว
+EX|JOINED WORLD|เข้าร่วมโลกแล้ว
+EX|Seed:|เลขสร้างโลก
+EX|SEED:|เลขสร้างโลก
+EX|Quest tracker ON|เปิดแถบภารกิจ
+EX|QUEST TRACKER ON|เปิดแถบภารกิจ
+EX|Quest tracker OFF|ปิดแถบภารกิจ
+EX|QUEST TRACKER OFF|ปิดแถบภารกิจ
+EX|Buff HUD ON|เปิดแถบบัฟ
+EX|BUFF HUD ON|เปิดแถบบัฟ
+EX|Buff HUD OFF|ปิดแถบบัฟ
+EX|BUFF HUD OFF|ปิดแถบบัฟ
+EX|PvP: ON|เปิดต่อสู้ระหว่างผู้เล่น
+EX|PVP: ON|เปิดต่อสู้ระหว่างผู้เล่น
+EX|PvP: OFF|ปิดต่อสู้ระหว่างผู้เล่น
+EX|PVP: OFF|ปิดต่อสู้ระหว่างผู้เล่น
+
+# Character creation and skill tooltips
+EX|IT CAN'T BE CHANGED ONCE THE CHARACTER IS CREATED.|เปลี่ยนการตั้งค่านี้ไม่ได้หลังสร้างตัวละคร
+EX|+25% XP, +25% GOLD, +25% LOOT, 2X RED GEAR ODDS.|ค่าประสบการณ์ ทอง และของดรอป +25% โอกาสได้อุปกรณ์แดง ×2
+EX|CASTING SKILLS FUELS +15% ATTACK SPEED &|ใช้สกิลแล้วเพิ่มความเร็วโจมตี 15%
+EX|+10% CRIT FOR 4S.|และโอกาสคริติคอล 10% นาน 4 วินาที
+EX|CASTING SKILLS FUELS +15% ATTACK SPEED & +10% CRIT FOR 4S|ใช้สกิลแล้วเพิ่มความเร็วโจมตี 15% และโอกาสคริติคอล 10% นาน 4 วินาที
+EX|SIGHTSEEING|เที่ยวชมสถานที่
+EX|DAILY QUESTS|ภารกิจรายวัน
+EX|M1|เมาส์ซ้าย
+EX|M2|เมาส์ขวา
+EX|CLICK A SKILL TO LEARN IT  -  HOVER FOR DETAILS  -  K OR ESC TO CLOSE|คลิกเพื่อเรียนสกิล  -  ชี้เพื่อดูรายละเอียด  -  กด K หรือ Esc เพื่อปิด
+EX|VAMPIRE TRAITS|คุณลักษณะแวมไพร์
+EX|AND|และ
+EX|AT|เมื่อ
+EX|NIGHT.|กลางคืน
+EX|DAY.|กลางวัน
+EX|RACIAL ABILITY: CRIMSON FEAST|สกิลประจำเผ่า งานเลี้ยงโลหิต
+EX|%d ABILITIES|%d ความสามารถ
+EX|SWIRL|วังวน
+EX|%d STAMINA|ความอึด %d
+EX|OR |หรือ 
+EX|TAP |แตะ 
+EX|HOLD |กดค้าง 
+EX|L SHIFT|Shift ซ้าย
+EX|MOVE|เคลื่อนที่
+EX|AUTOMATIC|อัตโนมัติ
+EX|HOVER FOR DETAILS  -  K OR ESC TO CLOSE|ชี้เพื่อดูรายละเอียด  -  กด K หรือ Esc เพื่อปิด
+EX|[MOUSE 1]  -  ATTACK|[เมาส์ซ้าย]  -  โจมตี
+EX|FREE|ไม่ใช้พลัง
+EX|YOUR WEAPON'S BASIC ATTACK.|การโจมตีพื้นฐานของอาวุธ
+EX|BUILDS YOUR HIT COMBO, AND ITS HITS GIVE BACK MANA.|สะสมคอมโบและฟื้นมานาเมื่อโจมตีโดน
+EX|[MOUSE 2]  -  ATTACK|[เมาส์ขวา]  -  โจมตี
+EX|[1 OR TAP MOUSE 3]  -  HOTBAR|[1 หรือแตะเมาส์กลาง]  -  แถบลัด
+EX|LAUNCHES YOU FORWARD AND SLAMS THE GROUND WHERE YOU LAND, HITTING EVERY ENEMY AROUND. TAPPING MOUSE 3 WHILE STANDING STILL DOES IT TOO.|พุ่งไปข้างหน้าแล้วทุบพื้นโจมตีศัตรูรอบจุดลง แตะเมาส์กลางขณะยืนอยู่กับที่ก็ใช้ท่านี้ได้
+EX|[2]  -  ULTIMATE|[2]  -  ท่าไม้ตาย
+EX|BUFF HUD: ON|แถบบัฟ เปิด
+EX|BUFF HUD: OFF|แถบบัฟ ปิด
+EX|TRACKER: ON|ติดตามภารกิจ เปิด
+EX|TRACKER: OFF|ติดตามภารกิจ ปิด
+EX|%d QUESTS DONE|สำเร็จแล้ว %d ภารกิจ
+EX|%d QUEST DONE|สำเร็จแล้ว %d ภารกิจ
+EX|THIS REGION|เขตนี้
+EX|+%d XP|ค่าประสบการณ์ +%d
+EX|%d/%d XP|ค่าประสบการณ์ %d/%d
+EX|%d / %d XP|ค่าประสบการณ์ %d / %d
+EX|LANDMARKS.|จุดสำคัญ
+EX|WHERE YOU ARE: AROUND YOUR LEVEL|เขตปัจจุบันมีเลเวลใกล้เคียงกับคุณ
+EX|F9: ON AND OFF  -  F7, F8: SIZE|F9 เปิดหรือปิด  -  F7, F8 ปรับขนาด
+EX|FOR %d SECONDS AFTER YOU ARE HIT|นาน %d วินาทีหลังถูกโจมตี
+EX|NEEDS %d LEVELS OF PET MASTER|ต้องมีสกิลผู้เชี่ยวชาญสัตว์เลี้ยง %d ระดับ
+EX|MUSIC|ดนตรี
+EX|MODE|โหมด
+EX|SIZE|ขนาด
+EX|STARS|ดาว
+EX|SAVE|บันทึก
+EX|%d HZ|%d เฮิรตซ์
+EX|%d FPS|%d เฟรมต่อวินาที
+EX|%d X %d|%d × %d
+EX|HUMAN TRAITS|คุณลักษณะมนุษย์
+EX|ELF TRAITS|คุณลักษณะเอลฟ์
+EX|DWARF TRAITS|คุณลักษณะคนแคระ
+EX|ORC TRAITS|คุณลักษณะออร์ค
+EX|GOBLIN TRAITS|คุณลักษณะก็อบลิน
+EX|FROGMAN TRAITS|คุณลักษณะมนุษย์กบ
+EX|LIZARDMAN TRAITS|คุณลักษณะมนุษย์กิ้งก่า
+EX|WEREWOLF TRAITS|คุณลักษณะมนุษย์หมาป่า
+EX|RACIAL ABILITY: RALLYING RESOLVE|สกิลประจำเผ่า ปลุกขวัญ
+EX|RACIAL ABILITY: SHED SCALES|สกิลประจำเผ่า ลอกเกล็ด
+EX|RACIAL ABILITY: WINDSTEP GRACE|สกิลประจำเผ่า พรแห่งสายลม
+EX|RACIAL ABILITY: SOUL HARVEST|สกิลประจำเผ่า เก็บเกี่ยววิญญาณ
+EX|RACIAL ABILITY: LUNAR POUNCE|สกิลประจำเผ่า กระโจนจันทรา
+EX|RACIAL ABILITY: STONEFORM|สกิลประจำเผ่า กายาศิลา
+EX|RACIAL ABILITY: SPRINGING LEAP|สกิลประจำเผ่า กระโจนว่องไว
+EX|RACIAL ABILITY: OPPORTUNIST'S TRICK|สกิลประจำเผ่า กลฉวยโอกาส
+EX|RACIAL ABILITY: RENDING CLAWS|สกิลประจำเผ่า กรงเล็บฉีกกระชาก
+EX|RACIAL ABILITY: BLOODLUST|สกิลประจำเผ่า กระหายเลือด
+
+# Character list and racial descriptions
+EX|Create|สร้าง
+EX|CREATE|สร้าง
+EX|[PERMADEATH]|[ตายถาวร]
+EX|[Permadeath]|[ตายถาวร]
+EX|Human Warrior|นักรบ มนุษย์
+EX|HUMAN WARRIOR|นักรบ มนุษย์
+EX|Human Ranger|นักธนู มนุษย์
+EX|HUMAN RANGER|นักธนู มนุษย์
+EX|Human Mage|นักเวท มนุษย์
+EX|HUMAN MAGE|นักเวท มนุษย์
+EX|Human Rogue|โจร มนุษย์
+EX|HUMAN ROGUE|โจร มนุษย์
+EX|Elf Warrior|นักรบ เอลฟ์
+EX|ELF WARRIOR|นักรบ เอลฟ์
+EX|Elf Ranger|นักธนู เอลฟ์
+EX|ELF RANGER|นักธนู เอลฟ์
+EX|Elf Mage|นักเวท เอลฟ์
+EX|ELF MAGE|นักเวท เอลฟ์
+EX|Elf Rogue|โจร เอลฟ์
+EX|ELF ROGUE|โจร เอลฟ์
+EX|Dwarf Warrior|นักรบ คนแคระ
+EX|DWARF WARRIOR|นักรบ คนแคระ
+EX|Dwarf Ranger|นักธนู คนแคระ
+EX|DWARF RANGER|นักธนู คนแคระ
+EX|Dwarf Mage|นักเวท คนแคระ
+EX|DWARF MAGE|นักเวท คนแคระ
+EX|Dwarf Rogue|โจร คนแคระ
+EX|DWARF ROGUE|โจร คนแคระ
+EX|Orc Warrior|นักรบ ออร์ค
+EX|ORC WARRIOR|นักรบ ออร์ค
+EX|Orc Ranger|นักธนู ออร์ค
+EX|ORC RANGER|นักธนู ออร์ค
+EX|Orc Mage|นักเวท ออร์ค
+EX|ORC MAGE|นักเวท ออร์ค
+EX|Orc Rogue|โจร ออร์ค
+EX|ORC ROGUE|โจร ออร์ค
+EX|Goblin Warrior|นักรบ ก็อบลิน
+EX|GOBLIN WARRIOR|นักรบ ก็อบลิน
+EX|Goblin Ranger|นักธนู ก็อบลิน
+EX|GOBLIN RANGER|นักธนู ก็อบลิน
+EX|Goblin Mage|นักเวท ก็อบลิน
+EX|GOBLIN MAGE|นักเวท ก็อบลิน
+EX|Goblin Rogue|โจร ก็อบลิน
+EX|GOBLIN ROGUE|โจร ก็อบลิน
+EX|Undead Warrior|นักรบ อันเดด
+EX|UNDEAD WARRIOR|นักรบ อันเดด
+EX|Undead Ranger|นักธนู อันเดด
+EX|UNDEAD RANGER|นักธนู อันเดด
+EX|Undead Mage|นักเวท อันเดด
+EX|UNDEAD MAGE|นักเวท อันเดด
+EX|Undead Rogue|โจร อันเดด
+EX|UNDEAD ROGUE|โจร อันเดด
+EX|Frogman Warrior|นักรบ มนุษย์กบ
+EX|FROGMAN WARRIOR|นักรบ มนุษย์กบ
+EX|Frogman Ranger|นักธนู มนุษย์กบ
+EX|FROGMAN RANGER|นักธนู มนุษย์กบ
+EX|Frogman Mage|นักเวท มนุษย์กบ
+EX|FROGMAN MAGE|นักเวท มนุษย์กบ
+EX|Frogman Rogue|โจร มนุษย์กบ
+EX|FROGMAN ROGUE|โจร มนุษย์กบ
+EX|Lizardman Warrior|นักรบ มนุษย์กิ้งก่า
+EX|LIZARDMAN WARRIOR|นักรบ มนุษย์กิ้งก่า
+EX|Lizardman Ranger|นักธนู มนุษย์กิ้งก่า
+EX|LIZARDMAN RANGER|นักธนู มนุษย์กิ้งก่า
+EX|Lizardman Mage|นักเวท มนุษย์กิ้งก่า
+EX|LIZARDMAN MAGE|นักเวท มนุษย์กิ้งก่า
+EX|Lizardman Rogue|โจร มนุษย์กิ้งก่า
+EX|LIZARDMAN ROGUE|โจร มนุษย์กิ้งก่า
+EX|Vampire Warrior|นักรบ แวมไพร์
+EX|VAMPIRE WARRIOR|นักรบ แวมไพร์
+EX|Vampire Ranger|นักธนู แวมไพร์
+EX|VAMPIRE RANGER|นักธนู แวมไพร์
+EX|Vampire Mage|นักเวท แวมไพร์
+EX|VAMPIRE MAGE|นักเวท แวมไพร์
+EX|Vampire Rogue|โจร แวมไพร์
+EX|VAMPIRE ROGUE|โจร แวมไพร์
+EX|Werewolf Warrior|นักรบ มนุษย์หมาป่า
+EX|WEREWOLF WARRIOR|นักรบ มนุษย์หมาป่า
+EX|Werewolf Ranger|นักธนู มนุษย์หมาป่า
+EX|WEREWOLF RANGER|นักธนู มนุษย์หมาป่า
+EX|Werewolf Mage|นักเวท มนุษย์หมาป่า
+EX|WEREWOLF MAGE|นักเวท มนุษย์หมาป่า
+EX|Werewolf Rogue|โจร มนุษย์หมาป่า
+EX|WEREWOLF ROGUE|โจร มนุษย์หมาป่า
+EX|Lizard Warrior|นักรบ มนุษย์กิ้งก่า
+EX|LIZARD WARRIOR|นักรบ มนุษย์กิ้งก่า
+EX|Lizard Ranger|นักธนู มนุษย์กิ้งก่า
+EX|LIZARD RANGER|นักธนู มนุษย์กิ้งก่า
+EX|Lizard Mage|นักเวท มนุษย์กิ้งก่า
+EX|LIZARD MAGE|นักเวท มนุษย์กิ้งก่า
+EX|Lizard Rogue|โจร มนุษย์กิ้งก่า
+EX|LIZARD ROGUE|โจร มนุษย์กิ้งก่า
+EX|Frog Warrior|นักรบ มนุษย์กบ
+EX|FROG WARRIOR|นักรบ มนุษย์กบ
+EX|Frog Ranger|นักธนู มนุษย์กบ
+EX|FROG RANGER|นักธนู มนุษย์กบ
+EX|Frog Mage|นักเวท มนุษย์กบ
+EX|FROG MAGE|นักเวท มนุษย์กบ
+EX|Frog Rogue|โจร มนุษย์กบ
+EX|FROG ROGUE|โจร มนุษย์กบ
+EX|Frog Man Warrior|นักรบ มนุษย์กบ
+EX|FROG MAN WARRIOR|นักรบ มนุษย์กบ
+EX|Frog Man Ranger|นักธนู มนุษย์กบ
+EX|FROG MAN RANGER|นักธนู มนุษย์กบ
+EX|Frog Man Mage|นักเวท มนุษย์กบ
+EX|FROG MAN MAGE|นักเวท มนุษย์กบ
+EX|Frog Man Rogue|โจร มนุษย์กบ
+EX|FROG MAN ROGUE|โจร มนุษย์กบ
+EX|Lizard Man Warrior|นักรบ มนุษย์กิ้งก่า
+EX|LIZARD MAN WARRIOR|นักรบ มนุษย์กิ้งก่า
+EX|Lizard Man Ranger|นักธนู มนุษย์กิ้งก่า
+EX|LIZARD MAN RANGER|นักธนู มนุษย์กิ้งก่า
+EX|Lizard Man Mage|นักเวท มนุษย์กิ้งก่า
+EX|LIZARD MAN MAGE|นักเวท มนุษย์กิ้งก่า
+EX|Lizard Man Rogue|โจร มนุษย์กิ้งก่า
+EX|LIZARD MAN ROGUE|โจร มนุษย์กิ้งก่า
+EX|DODGE ROLLING RESTORES 15% MANA AND|กลิ้งหลบแล้วฟื้นมานา 15%
+EX|GRANTS +25% CRIT FOR 3S.|และเพิ่มโอกาสคริติคอล 25% นาน 3 วินาที
+EX|HITS BUILD STONEFORM (UP TO -21% DMG); 3|ถูกตีสะสมกายาศิลา ลดความเสียหายได้ถึง 21%
+EX|STACKS TRIGGER SEISMIC COUNTER.|ครบ 3 ชั้นจะสวนกลับด้วยคลื่นสะเทือน
+EX|BLOODLUST FURY|โทสะกระหายเลือด
+EX|KILLS OR FALLING BELOW 60% HP IGNITE UP TO|สังหารศัตรูหรือพลังชีวิตต่ำกว่า 60%
+EX|+35% MISSING-HP DAMAGE.|โจมตีแรงขึ้นสูงสุด 35% ตามพลังชีวิตที่เสียไป
+EX|EVERY 4TH STRIKE STEALS 12% STAMINA, +20%|ทุกครั้งที่โจมตีครบ 4 ครั้ง ขโมยความอึด 12%
+EX|SPEED (3S) & BONUS GOLD.|เพิ่มความเร็ว 20% นาน 3 วินาทีและได้ทองเพิ่ม
+EX|HIT BELOW 50% HP: CLEANSES, HEALS 15% HP|ถูกโจมตีเมื่อพลังชีวิตต่ำกว่า 50% ล้างสถานะ
+EX|OVER 4S & BURSTS ACID (20S CD).|ฟื้นชีวิต 15% ใน 4 วิ พ่นกรด คูลดาวน์ 20 วิ
+
+# Character creation - race panels
+EX|40% MORE STAMINA USE IN WATER|ใช้พลังกายในน้ำเพิ่มขึ้น 40%
+EX|KILLS HEAL 5% OF YOUR HEALTH|สังหารศัตรูแล้วฟื้นพลังชีวิต 5%
+EX|EVERY 4TH HIT OR KILL HARVESTS SOUL|ตีครบ 4 ครั้งหรือสังหารจะเก็บวิญญาณ
+EX|CHARGES (+HP/MP); SKILLS DEAL UP TO +30%.|ฟื้นชีวิตและมานา สกิลแรงขึ้นสูงสุด 30%
+EX|DODGES GO A BIT FARTHER AND THEIR SPEED|กลิ้งหลบได้ไกลขึ้นเล็กน้อย
+EX|LASTS 25% LONGER; ATTACKS AFTER JUMPING|วิ่งเร็วหลังหลบได้นานขึ้น 25%
+EX|OR DODGING DEAL +25% DAMAGE.|โจมตีหลังกระโดดหรือหลบแรงขึ้น 25%
+EX|NIGHT OR LOW-HP STRIKES DRAIN 6% HP; KILLS|ดูดเลือด 6% ตอนกลางคืนหรือเมื่อศัตรูเลือดน้อย
+EX|GRANT +20% SPEED (4S).|สังหารแล้วเพิ่มความเร็ว 20% นาน 4 วินาที
+EX|-12% ARMOR, RESISTANCE BY DAY|กลางวัน เกราะและความต้านทานลดลง 12%
+EX|EVERY 3RD HIT RENDS FOR +30% BONUS DMG|โจมตีทุกครั้งที่ 3 แรงขึ้น 30%
+EX|(+50% AT NIGHT) & +10% STAMINA.|(กลางคืน 50%) และฟื้นพลังกาย 10%
+EX|40% MORE FALL DAMAGE|รับความเสียหายจากการตกเพิ่มขึ้น 40%
+EX|50% LESS FALL DAMAGE|รับความเสียหายจากการตกลดลง 50%
+EX|20% LESS STAMINA USE|ใช้พลังกายลดลง 20%
+EX|10% LESS STAMINA USE|ใช้พลังกายลดลง 10%
+
+# Daily quest cards, tracker and controls
+EX|STANDARD|มาตรฐาน
+EX|+%d POINT [K]|+%d แต้ม [K]
+EX|+%d POINTS [K]|+%d แต้ม [K]
+EX|DUNGEON CRAWL|ตะลุยดันเจียน
+EX|EXPLORE|สำรวจ
+EX|EXPLORATION|การสำรวจ
+EX|LIST|รายการ
+EX|SORT|จัดเรียง
+EX|ALL REGIONS|ทุกภูมิภาค
+EX|SELLS FOR %d|ราคาขาย %d
+EX|DEATH|ความตาย
+EX|COMBO|คอมโบ
+EX|HITS|โจมตี
+EX|HARDER|แรงขึ้น
+EX|BELOW|ต่ำกว่า
+EX|HALF|ครึ่งหนึ่ง
+EX|BLOOD RUSH|โลหิตเดือด
+EX|HITS,|โจมตี
+EX|TAKING|ได้รับ
+EX|NO|ไม่
+EX|WHILE SNEAKING|ขณะลอบเร้น
+EX|MOON HUNT|ล่าใต้แสงจันทร์
+EX|%d.%dS COOLDOWN|คูลดาวน์ %d.%d วินาที
+EX|ALL STAMINA (25+)|พลังกายทั้งหมด (อย่างน้อย 25)
+EX|[1 OR LEFT SHIFT + MOUSE 2]  -  HOTBAR|[1 หรือ Shift ซ้าย + เมาส์ขวา]  -  แถบลัด
+EX|[SHIFT + 1 OR TAP MOUSE 3]  -  CLASS|[Shift + 1 หรือแตะเมาส์กลาง]  -  สกิลอาชีพ
+EX|[3]  -  HOTBAR|[3]  -  แถบลัด
+EX|[AUTOMATIC]  -  RACIAL|[อัตโนมัติ]  -  สกิลประจำเผ่า
+EX|[MOVE + MOUSE 3]  -  DEFENSE|[เคลื่อนที่ + เมาส์กลาง]  -  ป้องกัน
+EX|[HOLD LEFT SHIFT]  -  CLASS|[กด Shift ซ้ายค้าง]  -  สกิลอาชีพ
+EX|[2]  -  HOTBAR|[2]  -  แถบลัด
+EX|NEXT LEVEL (LVL %d)|เลเวลถัดไป (เลเวล %d)
+EX|TIPS|คำแนะนำ
+EX|NEXT|ถัดไป
+EX|CALL / RIDE PET|เรียก / ขี่สัตว์เลี้ยง
+EX|CHAT|แชต
+EX|SCROLL|เลื่อนล้อเมาส์
+EX|CLOSE|ปิด
+EX|GEAR|อุปกรณ์
+EX|WORLD|โลก
+EX|HUNT|ล่ามอนสเตอร์
+EX|CHAMPIONS|ปราบแชมเปี้ยน
+EX|ELITE|ศัตรูชั้นยอด
+EX|FORTUNE|โชคลาภ
+EX|PET RIDE|ขี่สัตว์เลี้ยง
+EX|RIDE YOUR PET|ขี่สัตว์เลี้ยง
+EX|TRAVEL|เดินทาง
+EX|GATHER|เก็บวัตถุดิบ
+EX|DUNGEON|ดันเจียน
+EX|DAILY|รายวัน
+EX|REGION|ภูมิภาค
+EX|REGIONS|ภูมิภาค
+EX|REWARD|รางวัล
+EX|REWARDS|รางวัล
+EX|BONUS FOR ALL|โบนัสเมื่อทำครบ
+EX|QUEST|ภารกิจ
+EX|QUEST LOG|บันทึกภารกิจ
+EX|DAILY QUESTS [L]|ภารกิจรายวัน [L]
+EX|CLEAR %d DIFFERENT DUNGEONS: THEIR|พิชิตดันเจียนต่างกัน %d แห่ง โดยกำจัด
+EX|BOSSES, STATIONS OR DEMON PORTALS.|บอส ทำลายสถานีหรือประตูปีศาจ
+EX|CLEAR %d DIFFERENT DUNGEONS:|พิชิตดันเจียนต่างกัน %d แห่ง
+EX|THEIR BOSSES, STATIONS OR DEMON PORTALS.|กำจัดบอส ทำลายสถานีหรือประตูปีศาจ
+EX|CLEAR %d DIFFERENT DUNGEONS: THEIR BOSSES,|พิชิตดันเจียนต่างกัน %d แห่ง โดยกำจัดบอส
+EX|STATIONS OR DEMON PORTALS.|ทำลายสถานีหรือประตูปีศาจ
+EX|VISIT %d VILLAGES, DUNGEONS OR|เยี่ยมชม %d แห่ง ทั้งหมู่บ้าน ดันเจียน หรือ
+EX|VISIT %d VILLAGES, DUNGEONS OR LANDMARKS.|เยี่ยมชมหมู่บ้าน ดันเจียน หรือจุดสำคัญ %d แห่ง
+EX|GATHER %d PLANTS, ORES, FEATHERS, CLAWS|เก็บพืช แร่ ขนนก กรงเล็บ รวม %d ชิ้น
+EX|AND THE LIKE.|หรือวัตถุดิบอื่น ๆ
+EX|GATHER %d PLANTS, ORES, FEATHERS,|เก็บวัตถุดิบ %d ชิ้น เช่น พืช แร่ ขนนก
+EX|CLAWS AND THE LIKE.|กรงเล็บ และอื่น ๆ
+EX|GATHER %d PLANTS, ORES, FEATHERS, CLAWS AND|เก็บพืช แร่ ขนนก กรงเล็บ รวม %d ชิ้น
+EX|THE LIKE.|หรือวัตถุดิบอื่น ๆ
+EX|DEFEAT %d ENEMIES OF LEVEL %d OR|กำจัดศัตรู %d ตัว เลเวล %d
+EX|HIGHER.|ขึ้นไป
+EX|DEFEAT %d ENEMIES WITH %d STARS OR|กำจัดศัตรู %d ตัว ระดับ %d ดาว
+EX|DEFEAT A BOSS IN ONE OF THE ROOMS IN|กำจัดบอสในห้องใดก็ได้
+EX|ITS DEPTHS.|ที่อยู่ลึกเข้าไป
+EX|DEFEAT A BOSS IN ONE OF THE ROOMS|กำจัดบอสในห้องใดก็ได้
+EX|IN ITS DEPTHS.|ที่อยู่ลึกเข้าไป
+EX|DEFEAT ITS BOSS, OR DESTROY ITS DEMON|กำจัดบอสหรือทำลาย
+EX|PORTAL.|ประตูปีศาจ
+EX|DEFEAT ITS BOSS, OR DESTROY ITS|กำจัดบอสหรือทำลาย
+EX|DEMON PORTAL.|ประตูปีศาจ
+EX|%d DONE  -  BONUS FOR ALL: +%d XP  +%d GOLD|สำเร็จ %d ภารกิจ  -  โบนัสครบชุด +%d ค่าประสบการณ์ +%d ทอง
+EX|+%d XP  +%d GOLD|ค่าประสบการณ์ +%d ทอง +%d
+EX|+%d GOLD|ทอง +%d
+EX|DEFEAT %d ENEMIES AT NIGHT.|กำจัดศัตรู %d ตัวตอนกลางคืน
+EX|DESTROY ALL %d OF ITS STATIONS.|ทำลายสถานีทั้งหมด %d แห่ง
+EX|CLEAR %d DIFFERENT DUNGEONS: THEIR BOSSES, STATIONS OR DEMON PORTALS.|พิชิตดันเจียนต่างกัน %d แห่ง โดยกำจัดบอส ทำลายสถานีหรือประตูปีศาจ
+EX|RIDE YOUR PET FOR %d BLOCKS.|ขี่สัตว์เลี้ยงเป็นระยะทาง %d บล็อก
+EX|DEFEAT %d BOSSES.|กำจัดบอส %d ตัว
+EX|TRAVEL TO %d DIFFERENT PLACES.|เดินทางไปยังสถานที่ต่างกัน %d แห่ง
+EX|DEFEAT %d %s.|กำจัด %d ตัว ชนิด %s
+EX|DEFEAT %d ENEMIES OF LEVEL %d OR HIGHER.|กำจัดศัตรู %d ตัวที่มีเลเวลตั้งแต่ %d ขึ้นไป
+EX|DEFEAT %d ENEMIES WITH %d STARS OR MORE.|กำจัดศัตรู %d ตัวที่มีดาวตั้งแต่ %d ดวงขึ้นไป
+EX|EARN %d GOLD, ANY WAY YOU LIKE.|หาทอง %d เหรียญด้วยวิธีใดก็ได้
+EX|GATHER %d PLANTS, ORES, FEATHERS, CLAWS AND THE LIKE.|เก็บพืช แร่ ขนนก กรงเล็บ หรือวัตถุดิบอื่น ๆ %d ชิ้น
+PF|DESTROY THE DEMON PORTAL AT |ทำลายประตูปีศาจที่ 
+PF|DEFEAT THE BOSS IN |กำจัดบอสที่ 
+PF|DESTROY THE STATIONS OF |ทำลายสถานีของ 
+PF|HUNT: |ล่า 
+PF|DAILY: |รายวัน 
+PF|ELITE: |ศัตรูชั้นยอด 
+PF|DEFEAT ANY BOSS OF |กำจัดบอสตัวใดก็ได้ของ 
+
+# Localized hunt targets
+EX|HUNT: WIZARD|ล่า พ่อมด
+EX|HUNT: WIZARDS|ล่า พ่อมด
+EX|HUNT: SORCERER|ล่า จอมเวท
+EX|HUNT: SORCERERS|ล่า จอมเวท
+EX|HUNT: NECROMANCER|ล่า เนโครแมนเซอร์
+EX|HUNT: NECROMANCERS|ล่า เนโครแมนเซอร์
+EX|HUNT: OLD MAN|ล่า ชายชรา
+EX|HUNT: OLD MANS|ล่า ชายชรา
+EX|HUNT: LIZARDMAN|ล่า มนุษย์กิ้งก่า
+EX|HUNT: LIZARDMEN|ล่า มนุษย์กิ้งก่า
+EX|HUNT: GOBLIN|ล่า ก็อบลิน
+EX|HUNT: GOBLINS|ล่า ก็อบลิน
+EX|HUNT: CROW|ล่า อีกา
+EX|HUNT: CROWS|ล่า อีกา
+EX|HUNT: PARROT|ล่า นกแก้ว
+EX|HUNT: PARROTS|ล่า นกแก้ว
+EX|HUNT: PEACOCK|ล่า นกยูง
+EX|HUNT: PEACOCKS|ล่า นกยูง
+EX|HUNT: SEAGULL|ล่า นกนางนวล
+EX|HUNT: SEAGULLS|ล่า นกนางนวล
+EX|HUNT: BAT|ล่า ค้างคาว
+EX|HUNT: BATS|ล่า ค้างคาว
+EX|HUNT: TOUCAN|ล่า นกทูแคน
+EX|HUNT: TOUCANS|ล่า นกทูแคน
+EX|HUNT: FLAMINGO|ล่า นกฟลามิงโก
+EX|HUNT: FLAMINGOS|ล่า นกฟลามิงโก
+EX|HUNT: HORNET|ล่า แตน
+EX|HUNT: HORNETS|ล่า แตน
+EX|HUNT: BUMBLEBEE|ล่า แมลงภู่
+EX|HUNT: BUMBLEBEES|ล่า แมลงภู่
+EX|HUNT: KOALA|ล่า โคอาล่า
+EX|HUNT: KOALAS|ล่า โคอาล่า
+EX|HUNT: BEAVER|ล่า บีเวอร์
+EX|HUNT: BEAVERS|ล่า บีเวอร์
+EX|HUNT: MOOSE|ล่า กวางมูส
+EX|HUNT: MANA DEER|ล่า กวางมานา
+EX|HUNT: ZEBRA|ล่า ม้าลาย
+EX|HUNT: ZEBRAS|ล่า ม้าลาย
+EX|HUNT: ELEPHANT|ล่า ช้าง
+EX|HUNT: ELEPHANTS|ล่า ช้าง
+EX|HUNT: ICELING|ล่า ภูตน้ำแข็ง
+EX|HUNT: ICELINGS|ล่า ภูตน้ำแข็ง
+EX|HUNT: RHINO|ล่า แรด
+EX|HUNT: RHINOS|ล่า แรด
+EX|HUNT: LION|ล่า สิงโต
+EX|HUNT: LIONS|ล่า สิงโต
+EX|HUNT: SNOW LION|ล่า สิงโตหิมะ
+EX|HUNT: SNOW LIONS|ล่า สิงโตหิมะ
+EX|HUNT: SNOW LEOPARD|ล่า เสือดาวหิมะ
+EX|HUNT: SNOW LEOPARDS|ล่า เสือดาวหิมะ
+EX|HUNT: SILVER LION|ล่า สิงโตเงิน
+EX|HUNT: SILVER LIONS|ล่า สิงโตเงิน
+EX|HUNT: OSTRICH|ล่า นกกระจอกเทศ
+EX|HUNT: OSTRICHES|ล่า นกกระจอกเทศ
+EX|HUNT: INSECT GUARD|ล่า ทหารแมลง
+EX|HUNT: INSECT GUARDS|ล่า ทหารแมลง
+EX|HUNT: MANTIS|ล่า ตั๊กแตนตำข้าว
+EX|HUNT: MANTISES|ล่า ตั๊กแตนตำข้าว
+EX|HUNT: PLAIN RUNNER|ล่า นักวิ่งทุ่งราบ
+EX|HUNT: PLAIN RUNNERS|ล่า นักวิ่งทุ่งราบ
+EX|HUNT: LEAF RUNNER|ล่า นักวิ่งใบไม้
+EX|HUNT: LEAF RUNNERS|ล่า นักวิ่งใบไม้
+EX|HUNT: SNOW RUNNER|ล่า นักวิ่งหิมะ
+EX|HUNT: SNOW RUNNERS|ล่า นักวิ่งหิมะ
+EX|HUNT: DESERT RUNNER|ล่า นักวิ่งทะเลทราย
+EX|HUNT: DESERT RUNNERS|ล่า นักวิ่งทะเลทราย
+EX|HUNT: FROG|ล่า กบ
+EX|HUNT: FROGS|ล่า กบ
+EX|HUNT: DWARF|ล่า คนแคระ
+EX|HUNT: DWARVES|ล่า คนแคระ
+EX|HUNT: FROGMAN|ล่า มนุษย์กบ
+EX|HUNT: FROGMEN|ล่า มนุษย์กบ
+EX|HUNT: MOLE|ล่า ตัวตุ่น
+EX|HUNT: MOLES|ล่า ตัวตุ่น
+EX|HUNT: HORUS|ล่า ผู้พิทักษ์โบราณ
+EX|HUNT: HORUSES|ล่า ผู้พิทักษ์โบราณ
+EX|HUNT: ANUBIS|ล่า ผู้พิทักษ์โบราณ
+EX|HUNT: ANUBISES|ล่า ผู้พิทักษ์โบราณ
+EX|HUNT: BITER|ล่า ไบเตอร์
+EX|HUNT: BITERS|ล่า ไบเตอร์
+EX|HUNT: SQUIRREL|ล่า กระรอก
+EX|HUNT: SQUIRRELS|ล่า กระรอก
+EX|HUNT: RACCOON|ล่า แรคคูน
+EX|HUNT: RACCOONS|ล่า แรคคูน
+EX|HUNT: DUCKBILL|ล่า ตุ่นปากเป็ด
+EX|HUNT: DUCKBILLS|ล่า ตุ่นปากเป็ด
+EX|HUNT: CROCODILE|ล่า จระเข้
+EX|HUNT: CROCODILES|ล่า จระเข้
+EX|HUNT: OWL|ล่า นกฮูก
+EX|HUNT: OWLS|ล่า นกฮูก
+EX|HUNT: CRAB|ล่า ปู
+EX|HUNT: CRABS|ล่า ปู
+EX|HUNT: CRAWLER|ล่า ตัวคลาน
+EX|HUNT: CRAWLERS|ล่า ตัวคลาน
+EX|HUNT: BARK BEETLE|ล่า ด้วงเปลือกไม้
+EX|HUNT: BARK BEETLES|ล่า ด้วงเปลือกไม้
+EX|HUNT: CATERPILLAR|ล่า หนอนผีเสื้อ
+EX|HUNT: CATERPILLARS|ล่า หนอนผีเสื้อ
+EX|HUNT: EARTH CATERPILLAR|ล่า หนอนดิน
+EX|HUNT: EARTH CATERPILLARS|ล่า หนอนดิน
+EX|HUNT: SNAIL|ล่า หอยทาก
+EX|HUNT: SNAILS|ล่า หอยทาก
+EX|HUNT: SNOUT BEETLE|ล่า ด้วงจมูกยาว
+EX|HUNT: SNOUT BEETLES|ล่า ด้วงจมูกยาว
+EX|HUNT: LEMON BEETLE|ล่า ด้วงมะนาว
+EX|HUNT: LEMON BEETLES|ล่า ด้วงมะนาว
+EX|HUNT: FIRE BEETLE|ล่า ด้วงไฟ
+EX|HUNT: FIRE BEETLES|ล่า ด้วงไฟ
+EX|HUNT: LEMON FISH|ล่า ปลาเลมอน
+EX|HUNT: SAPPHIRE FISH|ล่า ปลาแซฟไฟร์
+EX|HUNT: SHARK|ล่า ฉลาม
+EX|HUNT: SHARKS|ล่า ฉลาม
+EX|HUNT: LANTERN FISH|ล่า ปลาโคมไฟ
+EX|HUNT: MAW FISH|ล่า ปลาปากกว้าง
+EX|HUNT: PIRANHA|ล่า ปิรันย่า
+EX|HUNT: PIRANHAS|ล่า ปิรันย่า
+EX|HUNT: BLOWFISH|ล่า ปลาปักเป้า
+EX|HUNT: SEAHORSE|ล่า ม้าน้ำ
+EX|HUNT: SEAHORSES|ล่า ม้าน้ำ
+EX|HUNT: SEA CRAB|ล่า ปูทะเล
+EX|HUNT: SEA CRABS|ล่า ปูทะเล
+EX|HUNT: PENGUIN|ล่า เพนกวิน
+EX|HUNT: PENGUINS|ล่า เพนกวิน
+EX|HUNT: ORC|ล่า ออร์ค
+EX|HUNT: ORCS|ล่า ออร์ค
+EX|HUNT: UNDEAD|ล่า อันเดด
+EX|HUNT: UNDEADS|ล่า อันเดด
+EX|HUNT: SKELETON|ล่า โครงกระดูก
+EX|HUNT: SKELETONS|ล่า โครงกระดูก
+EX|HUNT: SKELETON KNIGHT|ล่า อัศวินโครงกระดูก
+EX|HUNT: SKELETON KNIGHTS|ล่า อัศวินโครงกระดูก
+EX|HUNT: SKELETON HORSE|ล่า ม้าโครงกระดูก
+EX|HUNT: SKELETON HORSES|ล่า ม้าโครงกระดูก
+EX|HUNT: GOLD KNIGHT HORSE|ล่า ม้า
+EX|HUNT: GOLD KNIGHT HORSES|ล่า ม้า
+EX|HUNT: DRAGON|ล่า มังกร
+EX|HUNT: DRAGONS|ล่า มังกร
+EX|HUNT: HUMAN|ล่า มนุษย์
+EX|HUNT: HUMANS|ล่า มนุษย์
+EX|HUNT: ELF|ล่า เอลฟ์
+EX|HUNT: ELVES|ล่า เอลฟ์
+EX|HUNT: BUNNY|ล่า กระต่าย
+EX|HUNT: BUNNIES|ล่า กระต่าย
+EX|HUNT: PORCUPINE|ล่า เม่น
+EX|HUNT: PORCUPINES|ล่า เม่น
+EX|HUNT: COLLIE|ล่า สุนัขคอลลี่
+EX|HUNT: COLLIES|ล่า สุนัขคอลลี่
+EX|HUNT: SAVAGE DOG|ล่า สุนัขดุร้าย
+EX|HUNT: SAVAGE DOGS|ล่า สุนัขดุร้าย
+EX|HUNT: ALPHA DOG|ล่า จ่าฝูงสุนัข
+EX|HUNT: ALPHA DOGS|ล่า จ่าฝูงสุนัข
+EX|HUNT: SHEPHERD DOG|ล่า สุนัขต้อนแกะ
+EX|HUNT: SHEPHERD DOGS|ล่า สุนัขต้อนแกะ
+EX|HUNT: COW|ล่า วัว
+EX|HUNT: COWS|ล่า วัว
+EX|HUNT: ALPACA|ล่า อัลปาก้า
+EX|HUNT: ALPACAS|ล่า อัลปาก้า
+EX|HUNT: BROWN ALPACA|ล่า อัลปาก้าน้ำตาล
+EX|HUNT: BROWN ALPACAS|ล่า อัลปาก้าน้ำตาล
+EX|HUNT: SKULL BULL|ล่า วัวกะโหลก
+EX|HUNT: SKULL BULLS|ล่า วัวกะโหลก
+EX|HUNT: TURTLE|ล่า เต่า
+EX|HUNT: TURTLES|ล่า เต่า
+EX|HUNT: BLUE TURTLE|ล่า เต่าฟ้า
+EX|HUNT: BLUE TURTLES|ล่า เต่าฟ้า
+EX|HUNT: LAVA TURTLE|ล่า เต่าลาวา
+EX|HUNT: LAVA TURTLES|ล่า เต่าลาวา
+EX|HUNT: TERRIER|ล่า สุนัขเทอร์เรียร์
+EX|HUNT: TERRIERS|ล่า สุนัขเทอร์เรียร์
+EX|HUNT: SCOTTISH TERRIER|ล่า สุนัขสก็อตติชเทอร์เรียร์
+EX|HUNT: SCOTTISH TERRIERS|ล่า สุนัขสก็อตติชเทอร์เรียร์
+EX|HUNT: PANTHER|ล่า เสือดำ
+EX|HUNT: PANTHERS|ล่า เสือดำ
+EX|HUNT: CAT|ล่า แมว
+EX|HUNT: CATS|ล่า แมว
+EX|HUNT: BROWN CAT|ล่า แมวน้ำตาล
+EX|HUNT: BROWN CATS|ล่า แมวน้ำตาล
+EX|HUNT: WHITE CAT|ล่า แมวขาว
+EX|HUNT: WHITE CATS|ล่า แมวขาว
+EX|HUNT: PIG|ล่า หมู
+EX|HUNT: PIGS|ล่า หมู
+EX|HUNT: SHEEP|ล่า แกะ
+EX|HUNT: HORSE|ล่า ม้า
+EX|HUNT: HORSES|ล่า ม้า
+EX|HUNT: CAMEL|ล่า อูฐ
+EX|HUNT: CAMELS|ล่า อูฐ
+EX|HUNT: MONKEY|ล่า ลิง
+EX|HUNT: MONKEYS|ล่า ลิง
+EX|HUNT: MAKAKE|ล่า ลิงแสม
+EX|HUNT: MAKAKES|ล่า ลิงแสม
+EX|HUNT: SKELETON DOG|ล่า สุนัขโครงกระดูก
+EX|HUNT: SKELETON DOGS|ล่า สุนัขโครงกระดูก
+EX|HUNT: CHICKEN|ล่า ไก่
+EX|HUNT: CHICKENS|ล่า ไก่
+EX|HUNT: WOLF|ล่า หมาป่า
+EX|HUNT: WOLVES|ล่า หมาป่า
+EX|HUNT: HYENA|ล่า ไฮยีน่า
+EX|HUNT: HYENAS|ล่า ไฮยีน่า
+EX|HUNT: GIRAFFE|ล่า ยีราฟ
+EX|HUNT: GIRAFFES|ล่า ยีราฟ
+EX|HUNT: WARTHOG|ล่า หมูป่า
+EX|HUNT: WARTHOGS|ล่า หมูป่า
+EX|HUNT: ANTELOPE|ล่า แอนทีโลป
+EX|HUNT: ANTELOPES|ล่า แอนทีโลป
+EX|HUNT: DEVOURER|ล่า อสูรเขมือบ
+EX|HUNT: DEVOURERS|ล่า อสูรเขมือบ
+EX|HUNT: FLY|ล่า แมลงวัน
+EX|HUNT: FLIES|ล่า แมลงวัน
+EX|HUNT: MIDGE|ล่า ริ้น
+EX|HUNT: MIDGES|ล่า ริ้น
+EX|HUNT: MOSQUITO|ล่า ยุง
+EX|HUNT: MOSQUITOS|ล่า ยุง
+EX|HUNT: GREEN SLIME|ล่า สไลม์เขียว
+EX|HUNT: GREEN SLIMES|ล่า สไลม์เขียว
+EX|HUNT: PINK SLIME|ล่า สไลม์ชมพู
+EX|HUNT: PINK SLIMES|ล่า สไลม์ชมพู
+EX|HUNT: YELLOW SLIME|ล่า สไลม์เหลือง
+EX|HUNT: YELLOW SLIMES|ล่า สไลม์เหลือง
+EX|HUNT: BLUE SLIME|ล่า สไลม์ฟ้า
+EX|HUNT: BLUE SLIMES|ล่า สไลม์ฟ้า
+EX|HUNT: WITCH|ล่า แม่มด
+EX|HUNT: WITCHES|ล่า แม่มด
+EX|HUNT: GNOBOLD|ล่า โนโบลด์
+EX|HUNT: GNOBOLDS|ล่า โนโบลด์
+EX|HUNT: SNOW GNOBOLD|ล่า โนโบลด์หิมะ
+EX|HUNT: SNOW GNOBOLDS|ล่า โนโบลด์หิมะ
+EX|HUNT: GNOME|ล่า โนม
+EX|HUNT: GNOMES|ล่า โนม
+EX|HUNT: INSECTOID|ล่า มนุษย์แมลง
+EX|HUNT: INSECTOIDS|ล่า มนุษย์แมลง
+EX|HUNT: JESTER|ล่า ตัวตลก
+EX|HUNT: JESTERS|ล่า ตัวตลก
+EX|HUNT: DARK JESTER|ล่า ตัวตลกมืด
+EX|HUNT: DARK JESTERS|ล่า ตัวตลกมืด
+EX|HUNT: GNOLL|ล่า โนลล์
+EX|HUNT: GNOLLS|ล่า โนลล์
+EX|HUNT: POLAR GNOLL|ล่า โนลล์ขั้วโลก
+EX|HUNT: POLAR GNOLLS|ล่า โนลล์ขั้วโลก
+EX|HUNT: MERMAID|ล่า นางเงือก
+EX|HUNT: MERMAIDS|ล่า นางเงือก
+EX|HUNT: MERMAN|ล่า นายเงือก
+EX|HUNT: MERMEN|ล่า นายเงือก
+EX|HUNT: EMPIRE SOLDIER|ล่า ทหาร
+EX|HUNT: EMPIRE SOLDIERS|ล่า ทหาร
+EX|HUNT: EMPRESS|ล่า จักรพรรดินี
+EX|HUNT: EMPRESSES|ล่า จักรพรรดินี
+EX|HUNT: HALF DEMON|ล่า ครึ่งปีศาจ
+EX|HUNT: HALF DEMONS|ล่า ครึ่งปีศาจ
+EX|HUNT: ARCHDRUID|ล่า มหาดรูอิด
+EX|HUNT: ARCHDRUIDS|ล่า มหาดรูอิด
+EX|HUNT: GHOST PREACHER|ล่า นักเทศน์วิญญาณ
+EX|HUNT: GHOST PREACHERS|ล่า นักเทศน์วิญญาณ
+EX|HUNT: LEGENDARY PALADIN|ล่า พาลาดินในตำนาน
+EX|HUNT: LEGENDARY PALADINS|ล่า พาลาดินในตำนาน
+EX|HUNT: ANGEL|ล่า ทูตสวรรค์
+EX|HUNT: ANGELS|ล่า ทูตสวรรค์
+EX|HUNT: MANA MECH|ล่า จักรกลมานา
+EX|HUNT: MANA MECHES|ล่า จักรกลมานา
+EX|HUNT: TREANT|ล่า พฤกษายักษ์
+EX|HUNT: TREANTS|ล่า พฤกษายักษ์
+EX|HUNT: FIRE RUNESTONE|ล่า หินรูนไฟ
+EX|HUNT: FIRE RUNESTONES|ล่า หินรูนไฟ
+EX|HUNT: WATER RUNESTONE|ล่า หินรูนน้ำ
+EX|HUNT: WATER RUNESTONES|ล่า หินรูนน้ำ
+EX|HUNT: ICE RUNESTONE|ล่า หินรูนน้ำแข็ง
+EX|HUNT: ICE RUNESTONES|ล่า หินรูนน้ำแข็ง
+EX|HUNT: WIND RUNESTONE|ล่า หินรูนลม
+EX|HUNT: WIND RUNESTONES|ล่า หินรูนลม
+EX|HUNT: MONSTROSITY|ล่า อสุรกาย
+EX|HUNT: MONSTROSITYS|ล่า อสุรกาย
+EX|HUNT: SKULL SLATER|ล่า กะโหลกสเลเตอร์
+EX|HUNT: SKULL SLATERS|ล่า กะโหลกสเลเตอร์
+EX|HUNT: MAMMOTH|ล่า แมมมอธ
+EX|HUNT: MAMMOTHS|ล่า แมมมอธ
+EX|HUNT: CYCLOPS|ล่า ไซคลอปส์
+EX|HUNT: CYCLOPES|ล่า ไซคลอปส์
+EX|HUNT: RUNE GIANT|ล่า ยักษ์รูน
+EX|HUNT: RUNE GIANTS|ล่า ยักษ์รูน
+EX|HUNT: YETI|ล่า เยติ
+EX|HUNT: YETIS|ล่า เยติ
+EX|HUNT: GOLEM|ล่า โกเลม
+EX|HUNT: GOLEMS|ล่า โกเลม
+EX|HUNT: EMBER GOLEM|ล่า โกเลมถ่านไฟ
+EX|HUNT: EMBER GOLEMS|ล่า โกเลมถ่านไฟ
+EX|HUNT: SNOW GOLEM|ล่า โกเลมหิมะ
+EX|HUNT: SNOW GOLEMS|ล่า โกเลมหิมะ
+EX|HUNT: HELL DEMON|ล่า ปีศาจนรก
+EX|HUNT: HELL DEMONS|ล่า ปีศาจนรก
+EX|HUNT: OGRE|ล่า โอเกอร์
+EX|HUNT: OGRES|ล่า โอเกอร์
+EX|HUNT: ROCKLING|ล่า ภูตหิน
+EX|HUNT: ROCKLINGS|ล่า ภูตหิน
+EX|HUNT: SPIKE CREATURE|ล่า อสูรหนาม
+EX|HUNT: SPIKE CREATURES|ล่า อสูรหนาม
+EX|HUNT: SPECTRINO|ล่า สเปกตริโน
+EX|HUNT: SPECTRINOS|ล่า สเปกตริโน
+EX|HUNT: DJINN|ล่า จินนี่
+EX|HUNT: DJINNS|ล่า จินนี่
+EX|HUNT: MINOTAUR|ล่า มิโนทอร์
+EX|HUNT: MINOTAURS|ล่า มิโนทอร์
+EX|HUNT: FRIGHTENER|ล่า อสูรเขย่าขวัญ
+EX|HUNT: FRIGHTENERS|ล่า อสูรเขย่าขวัญ
+EX|HUNT: WRAITH|ล่า เรธ
+EX|HUNT: WRAITHS|ล่า เรธ
+EX|HUNT: SAND HORROR|ล่า อสูรทราย
+EX|HUNT: SAND HORRORS|ล่า อสูรทราย
+EX|HUNT: IMP|ล่า อิมป์
+EX|HUNT: IMPS|ล่า อิมป์
+EX|HUNT: VAMPIRE|ล่า แวมไพร์
+EX|HUNT: VAMPIRES|ล่า แวมไพร์
+EX|HUNT: SPITTER|ล่า ตัวพ่นพิษ
+EX|HUNT: SPITTERS|ล่า ตัวพ่นพิษ
+EX|HUNT: PLANT CREATURE|ล่า ภูตพืช
+EX|HUNT: PLANT CREATURES|ล่า ภูตพืช
+EX|HUNT: BABY ELEPHANT|ล่า ลูกช้าง
+EX|HUNT: BABY ELEPHANTS|ล่า ลูกช้าง
+EX|HUNT: BABY MAMMOTH|ล่า ลูกแมมมอธ
+EX|HUNT: BABY MAMMOTHS|ล่า ลูกแมมมอธ
+EX|HUNT: PLANT CREATURE SPROUT|ล่า หน่อภูตพืช
+EX|HUNT: PLANT CREATURE SPROUTS|ล่า หน่อภูตพืช
+EX|HUNT: RADISH CREATURE|ล่า ภูตหัวไชเท้า
+EX|HUNT: RADISH CREATURES|ล่า ภูตหัวไชเท้า
+EX|HUNT: RADISH CREATURE SPROUT|ล่า หน่อภูตหัวไชเท้า
+EX|HUNT: RADISH CREATURE SPROUTS|ล่า หน่อภูตหัวไชเท้า
+EX|HUNT: ONIONLING|ล่า ภูตหัวหอม
+EX|HUNT: ONIONLINGS|ล่า ภูตหัวหอม
+EX|HUNT: CHILING|ล่า ภูตพริก
+EX|HUNT: CHILINGS|ล่า ภูตพริก
+EX|HUNT: SLIME|ล่า สไลม์
+EX|HUNT: SLIMES|ล่า สไลม์
+EX|HUNT: BEETLE|ล่า ด้วง
+EX|HUNT: BEETLES|ล่า ด้วง
+EX|HUNT: DOG|ล่า สุนัข
+EX|HUNT: DOGS|ล่า สุนัข
+EX|HUNT: WEREWOLF|ล่า มนุษย์หมาป่า
+EX|HUNT: WEREWOLFS|ล่า มนุษย์หมาป่า
+EX|HUNT: WEREWOLVES|ล่า มนุษย์หมาป่า
+EX|HUNT: BANDIT|ล่า โจร
+EX|HUNT: BANDITS|ล่า โจร
+EX|HUNT: BOSS|ล่า บอส
+EX|HUNT: MINI-BOSS|ล่า มินิบอส
+EX|[4]  -  4TH SKILL|[4]  -  สกิลที่ 4
+EX|%dS|%d วิ
+EX|%d.%dS|%d.%d วิ
+# Retouch 1.1 skill and status text
+EX|Soul Charge (%d/5)|ประจุวิญญาณ (%d/5)
+EX|Stoneform (%d/3)|กายาศิลา (%d/3)
+EX|Effect #%d|ผลสถานะลำดับที่ %d
+EX|+%.0f%% empowered shadow damage on hits (%d left).|เมื่อโจมตีโดน สร้างความเสียหายเงาเพิ่ม %.0f%% (เหลือ %d ครั้ง)
+EX|-%d%% damage taken.|ได้รับความเสียหายลดลง %d%%
+EX|-%d%% damage taken. Next attack unleashes Seismic Counter!|ได้รับความเสียหายลดลง %d%% การโจมตีครั้งถัดไปจะปล่อยคลื่นสะเทือนสวนกลับ!
+EX|Next attack unleashes Seismic Counter!|การโจมตีครั้งถัดไปจะปล่อยคลื่นสะเทือนสวนกลับ!
+EX|Your next %d hits are sure criticals.|การโจมตี %d ครั้งถัดไปจะติดคริติคอลแน่นอน
+EX|Shops charge you %d%% less gold.|ร้านค้าลดราคาให้คุณ %d%%
+EX|Linked allies hit %d%% harder.|พันธมิตรที่เชื่อมพันธะโจมตีแรงขึ้น %d%%
+EX|Death Combo hits %d%% harder on enemies below half health.|คอมโบมรณะโจมตีศัตรูที่เหลือพลังชีวิตต่ำกว่าครึ่งแรงขึ้น %d%%
+EX|Each kill heals %d%% of your health.|สังหารศัตรูแต่ละตัวจะฟื้นพลังชีวิต %d%% ของพลังชีวิตสูงสุด
+EX|Each kill gives back %d%% mana.|สังหารศัตรูแต่ละตัวจะฟื้นมานา %d%%
+EX|Each kill gives back %d mana.|สังหารศัตรูแต่ละตัวจะฟื้นมานา %d หน่วย
+EX|While bound, your hits heal you for %d%% of the damage you deal.|ขณะเชื่อมพันธะ การโจมตีจะฟื้นพลังชีวิตให้คุณ %d%% ของความเสียหายที่ทำได้
+EX|Dropping below 25% health heals %d%% of it at once, once a minute.|เมื่อพลังชีวิตต่ำกว่า 25% จะฟื้นพลังชีวิตทันที %d%% เกิดได้หนึ่งครั้งต่อนาที
+EX|A killing blow leaves you at 1 health instead. Ready again after %d seconds.|เมื่อถูกโจมตีถึงตายจะเหลือพลังชีวิต 1 หน่วย ใช้ได้อีกครั้งใน %d วินาที
+EX|A killing blow leaves you at 1 health instead. Ready again after %ds.|เมื่อถูกโจมตีถึงตายจะเหลือพลังชีวิต 1 หน่วย ใช้ได้อีกครั้งใน %d วินาที
+EX|While you protect an ally, hits do %d%% less damage to you.|ขณะปกป้องพันธมิตร คุณจะได้รับความเสียหายลดลง %d%%
+EX|Your shields block %d%% more of each blow.|โล่ของคุณป้องกันความเสียหายจากแต่ละการโจมตีได้เพิ่มขึ้น %d%%
+EX|Inside your smoke you dodge %d%% of hits, taking no damage.|เมื่ออยู่ในควันของคุณ มีโอกาส %d%% ที่จะหลบการโจมตีได้โดยไม่เสียพลังชีวิต
+EX|Your spells, including heals, are %d%% stronger.|เวทมนตร์และสกิลรักษาของคุณแรงขึ้น %d%%
+EX|Your attacks and spells hit %d%% harder.|การโจมตีและเวทมนตร์ของคุณแรงขึ้น %d%%
+EX|Your tornado pulls enemies in at %d blocks per second.|พายุของคุณดึงศัตรูเข้าหาด้วยความเร็ว %d บล็อกต่อวินาที
+EX|Your tornado pulls enemies in at %d blocks a second.|พายุของคุณดึงศัตรูเข้าหาด้วยความเร็ว %d บล็อกต่อวินาที
+EX|while in water|ขณะอยู่ในน้ำ
+EX|with your pet or a friend near|เมื่อมีสัตว์เลี้ยงหรือเพื่อนอยู่ใกล้
+EX|while above 80% health|เมื่อพลังชีวิตสูงกว่า 80%
+EX|while below 30% health|เมื่อพลังชีวิตต่ำกว่า 30%
+EX|while moving|ขณะเคลื่อนที่
+EX|while sneaking|ขณะลอบเร้น
+EX|with a combo of 20 hits or more|เมื่อคอมโบถึง 20 ครั้งขึ้นไป
+EX|while above 80% mana|เมื่อมานาสูงกว่า 80%
+EX|health regeneration|การฟื้นฟูพลังชีวิต
+EX|mana regeneration|การฟื้นฟูมานา
+EX|maximum health|พลังชีวิตสูงสุด
+EX|Fourth skill|สกิลที่สี่
+EX|to unlock|เพื่อปลดล็อก
+EX|wider.|กว้างขึ้น
+EX|. Upgrades: Firestorm and Eye of the Storm.| อัปเกรดด้วยพายุเพลิงและตาพายุ
+EX|CAUSE: SLAIN IN COMBAT|เสียชีวิตในการต่อสู้
+EX|DELETE & MENU|ลบตัวละครแล้วกลับเมนู
+EX|RETURN TO MENU|กลับสู่เมนู
+EX|ENEMY HEALTH|พลังชีวิตศัตรู
+EX|ENEMY DAMAGE|ความเสียหายที่ศัตรูสร้าง
+EX|Fire Mage|นักเวทไฟ
+EX|Water Mage|นักเวทน้ำ
+EX|spell power|พลังเวท
+EX|attack power|พลังโจมตี
+EX|fall damage|ความเสียหายจากการตกที่สูง
+EX|critical chance|โอกาสคริติคอล
+EX|attack speed|ความเร็วโจมตี
+EX|health bar|แถบพลังชีวิต
+EX|stealth bar|แถบลอบเร้น
+EX|werewolf without powers|มนุษย์หมาป่าที่สูญเสียพลัง
+EX|vampire without powers|แวมไพร์ที่สูญเสียพลัง
+EX|no longer a werewolf|สิ้นสภาพมนุษย์หมาป่า
+EX|no longer a vampire|สิ้นสภาพแวมไพร์
+EX|%d%% less XP from kills.|ได้รับค่าประสบการณ์จากการสังหารลดลง %d%%
+EX|%d%% more XP from kills.|ได้รับค่าประสบการณ์จากการสังหารเพิ่มขึ้น %d%%
+EX|%d%% less likely to drop their gear.|โอกาสดรอปอุปกรณ์ลดลง %d%%
+EX|%d%% more likely to drop their gear.|โอกาสดรอปอุปกรณ์เพิ่มขึ้น %d%%
+EX|%d%% less fall damage.|ความเสียหายจากการตกที่สูงลดลง %d%%
+EX|%d%% more fall damage.|ความเสียหายจากการตกที่สูงเพิ่มขึ้น %d%%
+EX|%d%% less stamina.|ใช้ความอึดลดลง %d%%
+EX|%d%% more stamina.|ใช้ความอึดเพิ่มขึ้น %d%%
+EX|%d%% wider.|กว้างขึ้น %d%%
+EX|%d more times.|เพิ่มอีก %d ครั้ง
+EX|%d more time.|เพิ่มอีก %d ครั้ง
+EX|%d%% of your health.|%d%% ของพลังชีวิตของคุณ
+EX|%d%% less of the damage you take on.|ความเสียหายที่รับแทนลดลง %d%%
+EX|KILLS HEAL %d%% OF YOUR HEALTH|สังหารศัตรูแล้วฟื้นพลังชีวิต %d%%
+EX|SHOPS CHARGE %d%% LESS|ร้านค้าลดราคา %d%%
+EX|SHOPS CHARGE %d%% MORE|ร้านค้าขึ้นราคา %d%%
+EX|%d%% less at level %d|ลดลง %d%% ที่เลเวล %d
+EX|%d%% damage at level %d|ความเสียหาย %d%% ที่เลเวล %d
+EX|%d%% at level %d|%d%% ที่เลเวล %d
+EX|Retouch: channels a fiery vortex onto the enemy under your crosshair, burning every foe within 5 blocks twice a second for half your spell power (+%d%% at level %d).|ร่ายวังวนเพลิงใส่ศัตรูตรงเป้า เผาศัตรูในรัศมี 5 บล็อกวินาทีละ 2 ครั้ง ครั้งละครึ่งหนึ่งของพลังเวท (+%d%% ที่เลเวล %d)
+EX|Retouch: channels a fiery vortex onto the enemy under your crosshair, burning every foe within 5 blocks twice a second for half your spell power (+%d%% at level %d). Upgrades: Firestorm and Eye of the Storm.|ร่ายวังวนเพลิงใส่ศัตรูตรงเป้า เผาศัตรูในรัศมี 5 บล็อกวินาทีละ 2 ครั้ง ครั้งละครึ่งหนึ่งของพลังเวท (+%d%% ที่เลเวล %d) อัปเกรดด้วยพายุเพลิงและตาพายุ
+EX|Retouch: channels a fiery vortex onto the enemy under your crosshair, burning every foe within 5 blocks twice a second for half your spell power (+%d%% at level %d)|ร่ายวังวนเพลิงใส่ศัตรูตรงเป้า เผาศัตรูในรัศมี 5 บล็อกวินาทีละ 2 ครั้ง ครั้งละครึ่งหนึ่งของพลังเวท (+%d%% ที่เลเวล %d)
+EX|Retouch: channels a fiery vortex onto the enemy under your crosshair, burning every foe within 5 blocks twice a second for half your spell power (+%d%% damage at level %d).|ร่ายวังวนเพลิงใส่ศัตรูตรงเป้า เผาศัตรูในรัศมี 5 บล็อกวินาทีละ 2 ครั้ง ครั้งละครึ่งหนึ่งของพลังเวท (+%d%% ความเสียหายที่เลเวล %d)
+EX|Retouch: channels a fiery vortex onto the enemy under your crosshair, burning every foe within 5 blocks twice a second for half your spell power (+%d%% damage at level %d). Upgrades: Firestorm and Eye of the Storm.|ร่ายวังวนเพลิงใส่ศัตรูตรงเป้า เผาศัตรูในรัศมี 5 บล็อกวินาทีละ 2 ครั้ง ครั้งละครึ่งหนึ่งของพลังเวท (+%d%% ความเสียหายที่เลเวล %d) อัปเกรดด้วยพายุเพลิงและตาพายุ
+EX|Retouch: channels a fiery vortex onto the enemy under your crosshair, burning every foe within 5 blocks twice a second for half your spell power (+%d%% damage at level %d)|ร่ายวังวนเพลิงใส่ศัตรูตรงเป้า เผาศัตรูในรัศมี 5 บล็อกวินาทีละ 2 ครั้ง ครั้งละครึ่งหนึ่งของพลังเวท (+%d%% ความเสียหายที่เลเวล %d)
+EX|Retouch: channels a fiery vortex onto the enemy under your crosshair, burning every foe within 5 blocks twice a second for half your spell power (+%d%% less at level %d).|ร่ายวังวนเพลิงใส่ศัตรูตรงเป้า เผาศัตรูในรัศมี 5 บล็อกวินาทีละ 2 ครั้ง ครั้งละครึ่งหนึ่งของพลังเวท (+%d%% ลดลงที่เลเวล %d)
+EX|Retouch: channels a fiery vortex onto the enemy under your crosshair, burning every foe within 5 blocks twice a second for half your spell power (+%d%% less at level %d). Upgrades: Firestorm and Eye of the Storm.|ร่ายวังวนเพลิงใส่ศัตรูตรงเป้า เผาศัตรูในรัศมี 5 บล็อกวินาทีละ 2 ครั้ง ครั้งละครึ่งหนึ่งของพลังเวท (+%d%% ลดลงที่เลเวล %d) อัปเกรดด้วยพายุเพลิงและตาพายุ
+EX|Retouch: channels a fiery vortex onto the enemy under your crosshair, burning every foe within 5 blocks twice a second for half your spell power (+%d%% less at level %d)|ร่ายวังวนเพลิงใส่ศัตรูตรงเป้า เผาศัตรูในรัศมี 5 บล็อกวินาทีละ 2 ครั้ง ครั้งละครึ่งหนึ่งของพลังเวท (+%d%% ลดลงที่เลเวล %d)
+EX|Retouch: charges and erupts 8 blocks around you, healing you and your allies for 2.5 times your spell power and hitting enemies for 75% of a Fire Explosion (+%d%% at level %d).|ชาร์จแล้วระเบิดรอบตัวในระยะ 8 บล็อก รักษาคุณและพันธมิตร 2.5 เท่าของพลังเวท และโจมตีศัตรูแรง 75% ของระเบิดเพลิง (+%d%% ที่เลเวล %d)
+EX|Retouch: charges and erupts 8 blocks around you, healing you and your allies for 2.5 times your spell power and hitting enemies for 75% of a Fire Explosion (+%d%% at level %d). Upgrades: Firestorm and Eye of the Storm.|ชาร์จแล้วระเบิดรอบตัวในระยะ 8 บล็อก รักษาคุณและพันธมิตร 2.5 เท่าของพลังเวท และโจมตีศัตรูแรง 75% ของระเบิดเพลิง (+%d%% ที่เลเวล %d) อัปเกรดด้วยพายุเพลิงและตาพายุ
+EX|Retouch: charges and erupts 8 blocks around you, healing you and your allies for 2.5 times your spell power and hitting enemies for 75% of a Fire Explosion (+%d%% at level %d)|ชาร์จแล้วระเบิดรอบตัวในระยะ 8 บล็อก รักษาคุณและพันธมิตร 2.5 เท่าของพลังเวท และโจมตีศัตรูแรง 75% ของระเบิดเพลิง (+%d%% ที่เลเวล %d)
+EX|Retouch: charges and erupts 8 blocks around you, healing you and your allies for 2.5 times your spell power and hitting enemies for 75% of a Fire Explosion (+%d%% damage at level %d).|ชาร์จแล้วระเบิดรอบตัวในระยะ 8 บล็อก รักษาคุณและพันธมิตร 2.5 เท่าของพลังเวท และโจมตีศัตรูแรง 75% ของระเบิดเพลิง (+%d%% ความเสียหายที่เลเวล %d)
+EX|Retouch: charges and erupts 8 blocks around you, healing you and your allies for 2.5 times your spell power and hitting enemies for 75% of a Fire Explosion (+%d%% damage at level %d). Upgrades: Firestorm and Eye of the Storm.|ชาร์จแล้วระเบิดรอบตัวในระยะ 8 บล็อก รักษาคุณและพันธมิตร 2.5 เท่าของพลังเวท และโจมตีศัตรูแรง 75% ของระเบิดเพลิง (+%d%% ความเสียหายที่เลเวล %d) อัปเกรดด้วยพายุเพลิงและตาพายุ
+EX|Retouch: charges and erupts 8 blocks around you, healing you and your allies for 2.5 times your spell power and hitting enemies for 75% of a Fire Explosion (+%d%% damage at level %d)|ชาร์จแล้วระเบิดรอบตัวในระยะ 8 บล็อก รักษาคุณและพันธมิตร 2.5 เท่าของพลังเวท และโจมตีศัตรูแรง 75% ของระเบิดเพลิง (+%d%% ความเสียหายที่เลเวล %d)
+EX|Retouch: charges and erupts 8 blocks around you, healing you and your allies for 2.5 times your spell power and hitting enemies for 75% of a Fire Explosion (+%d%% less at level %d).|ชาร์จแล้วระเบิดรอบตัวในระยะ 8 บล็อก รักษาคุณและพันธมิตร 2.5 เท่าของพลังเวท และโจมตีศัตรูแรง 75% ของระเบิดเพลิง (+%d%% ลดลงที่เลเวล %d)
+EX|Retouch: charges and erupts 8 blocks around you, healing you and your allies for 2.5 times your spell power and hitting enemies for 75% of a Fire Explosion (+%d%% less at level %d). Upgrades: Firestorm and Eye of the Storm.|ชาร์จแล้วระเบิดรอบตัวในระยะ 8 บล็อก รักษาคุณและพันธมิตร 2.5 เท่าของพลังเวท และโจมตีศัตรูแรง 75% ของระเบิดเพลิง (+%d%% ลดลงที่เลเวล %d) อัปเกรดด้วยพายุเพลิงและตาพายุ
+EX|Retouch: charges and erupts 8 blocks around you, healing you and your allies for 2.5 times your spell power and hitting enemies for 75% of a Fire Explosion (+%d%% less at level %d)|ชาร์จแล้วระเบิดรอบตัวในระยะ 8 บล็อก รักษาคุณและพันธมิตร 2.5 เท่าของพลังเวท และโจมตีศัตรูแรง 75% ของระเบิดเพลิง (+%d%% ลดลงที่เลเวล %d)
+EX|Teleports you forward. Retouch: costs 0.2% less mana a level, up to 20% less from level 101 (%d%% at level %d).|วาร์ปไปข้างหน้า ใช้มานาลดลงเลเวลละ 0.2% สูงสุด 20% ตั้งแต่เลเวล 101 (%d%% ที่เลเวล %d)
+EX|Teleports you forward. Retouch: costs 0.2% less mana a level, up to 20% less from level 101 (%d%% at level %d). Upgrades: Firestorm and Eye of the Storm.|วาร์ปไปข้างหน้า ใช้มานาลดลงเลเวลละ 0.2% สูงสุด 20% ตั้งแต่เลเวล 101 (%d%% ที่เลเวล %d) อัปเกรดด้วยพายุเพลิงและตาพายุ
+EX|Teleports you forward. Retouch: costs 0.2% less mana a level, up to 20% less from level 101 (%d%% at level %d)|วาร์ปไปข้างหน้า ใช้มานาลดลงเลเวลละ 0.2% สูงสุด 20% ตั้งแต่เลเวล 101 (%d%% ที่เลเวล %d)
+EX|Teleports you forward. Retouch: costs 0.2% less mana a level, up to 20% less from level 101 (%d%% damage at level %d).|วาร์ปไปข้างหน้า ใช้มานาลดลงเลเวลละ 0.2% สูงสุด 20% ตั้งแต่เลเวล 101 (%d%% ความเสียหายที่เลเวล %d)
+EX|Teleports you forward. Retouch: costs 0.2% less mana a level, up to 20% less from level 101 (%d%% damage at level %d). Upgrades: Firestorm and Eye of the Storm.|วาร์ปไปข้างหน้า ใช้มานาลดลงเลเวลละ 0.2% สูงสุด 20% ตั้งแต่เลเวล 101 (%d%% ความเสียหายที่เลเวล %d) อัปเกรดด้วยพายุเพลิงและตาพายุ
+EX|Teleports you forward. Retouch: costs 0.2% less mana a level, up to 20% less from level 101 (%d%% damage at level %d)|วาร์ปไปข้างหน้า ใช้มานาลดลงเลเวลละ 0.2% สูงสุด 20% ตั้งแต่เลเวล 101 (%d%% ความเสียหายที่เลเวล %d)
+EX|Teleports you forward. Retouch: costs 0.2% less mana a level, up to 20% less from level 101 (%d%% less at level %d).|วาร์ปไปข้างหน้า ใช้มานาลดลงเลเวลละ 0.2% สูงสุด 20% ตั้งแต่เลเวล 101 (%d%% ลดลงที่เลเวล %d)
+EX|Teleports you forward. Retouch: costs 0.2% less mana a level, up to 20% less from level 101 (%d%% less at level %d). Upgrades: Firestorm and Eye of the Storm.|วาร์ปไปข้างหน้า ใช้มานาลดลงเลเวลละ 0.2% สูงสุด 20% ตั้งแต่เลเวล 101 (%d%% ลดลงที่เลเวล %d) อัปเกรดด้วยพายุเพลิงและตาพายุ
+EX|Teleports you forward. Retouch: costs 0.2% less mana a level, up to 20% less from level 101 (%d%% less at level %d)|วาร์ปไปข้างหน้า ใช้มานาลดลงเลเวลละ 0.2% สูงสุด 20% ตั้งแต่เลเวล 101 (%d%% ลดลงที่เลเวล %d)
+EX|The health of your pet is increased by %d%%|พลังชีวิตสัตว์เลี้ยงเพิ่มขึ้น %d%%
+EX|The health of your pet is increased by %d%%.|พลังชีวิตสัตว์เลี้ยงเพิ่มขึ้น %d%%
+EX|Your attack and spell power is increased by %d%%|พลังโจมตีและพลังเวทเพิ่มขึ้น %d%%
+EX|Your attack and spell power is increased by %d%%.|พลังโจมตีและพลังเวทเพิ่มขึ้น %d%%
+EX|Your health regeneration is increased by %d%%|การฟื้นพลังชีวิตเพิ่มขึ้น %d%%
+EX|Your health regeneration is increased by %d%%.|การฟื้นพลังชีวิตเพิ่มขึ้น %d%%
+EX|Your health is increased by %d%%|พลังชีวิตเพิ่มขึ้น %d%%
+EX|Your health is increased by %d%%.|พลังชีวิตเพิ่มขึ้น %d%%
+EX|Your health regeneration is reduced by %d%%|การฟื้นพลังชีวิตลดลง %d%%
+EX|Your health regeneration is reduced by %d%%.|การฟื้นพลังชีวิตลดลง %d%%
+EX|Your armor and resistance are reduced by %d%%|เกราะและความต้านทานลดลง %d%%
+EX|Your armor and resistance are reduced by %d%%.|เกราะและความต้านทานลดลง %d%%
+EX|Spawns a tornado that chases enemies nearby and burns everything within 5 blocks while it drains 4 mana a second. Lasts %ds and deals +%d%% damage.|เรียกพายุไล่ล่าศัตรูใกล้เคียง เผาทุกสิ่งในรัศมี 5 บล็อก ใช้มานาวินาทีละ 4 หน่วย มีผลนาน %d วินาที และสร้างความเสียหายเพิ่ม %d%%
+EX|Spawns a tornado that chases enemies nearby and burns everything within 5 blocks while it drains 4 mana a second. Lasts %ds and deals +%d%%.|เรียกพายุไล่ล่าศัตรูใกล้เคียง เผาทุกสิ่งในรัศมี 5 บล็อก ใช้มานาวินาทีละ 4 หน่วย มีผลนาน %d วินาที และสร้างความเสียหายเพิ่ม %d%%
+EX|Spawns a tornado that chases enemies nearby and burns everything within 5 blocks while it drains 4 mana a second. Lasts %ds and deals +%d%% damage|เรียกพายุไล่ล่าศัตรูใกล้เคียง เผาทุกสิ่งในรัศมี 5 บล็อก ใช้มานาวินาทีละ 4 หน่วย มีผลนาน %d วินาที และสร้างความเสียหายเพิ่ม %d%%
+EX|Your boat speed amounts to %d%%|ความเร็วเรือของคุณเท่ากับ %d%%
+EX|Your boat speed amounts to %d%%.|ความเร็วเรือของคุณเท่ากับ %d%%
+EX|Your flying speed amounts to %d%%|ความเร็วในการบินเท่ากับ %d%%
+EX|Your flying speed amounts to %d%%.|ความเร็วในการบินเท่ากับ %d%%
+EX|Your swimming speed amounts to %d%%|ความเร็วในการว่ายน้ำเท่ากับ %d%%
+EX|Your swimming speed amounts to %d%%.|ความเร็วในการว่ายน้ำเท่ากับ %d%%
+EX|Your riding speed amounts to %d%%|ความเร็วในการขี่สัตว์เท่ากับ %d%%
+EX|Your riding speed amounts to %d%%.|ความเร็วในการขี่สัตว์เท่ากับ %d%%
+EX|Your climbing speed amounts to %d%%|ความเร็วในการปีนเท่ากับ %d%%
+EX|Your climbing speed amounts to %d%%.|ความเร็วในการปีนเท่ากับ %d%%
+EX|Binds you and the allies within %d blocks for 10 seconds: 2.5% health a second and 25% more damage. With no ally linked, Tidal Reservoir: another 1.5% health a second, 6% mana a second and 15% haste. Upgrades: Soul Bond and Wide Weave.|เชื่อมพันธะกับพันธมิตรในระยะ %d บล็อก นาน 10 วินาที ฟื้นพลังชีวิตวินาทีละ 2.5% และโจมตีแรงขึ้น 25% หากไม่ได้เชื่อมกับใครจะฟื้นพลังชีวิตเพิ่มวินาทีละ 1.5% มานาวินาทีละ 6% และเพิ่มความเร่ง 15% อัปเกรดด้วยพันธะวิญญาณและสายใยไพศาล
+EX|in water|ในน้ำ
+EX|%d%% MORE STAMINA USE IN WATER|ใช้ความอึดในน้ำเพิ่มขึ้น %d%%
+EX|%d%% LESS STAMINA USE IN WATER|ใช้ความอึดในน้ำลดลง %d%%
+EX|%d%% MORE STAMINA USE|ใช้ความอึดเพิ่มขึ้น %d%%
+EX|%d%% LESS STAMINA USE|ใช้ความอึดลดลง %d%%
+EX|%d%% DAMAGE AT NIGHT|ความเสียหายตอนกลางคืน %d%%
+EX|%d%% HEALTH REGENERATION BY DAY|การฟื้นฟูพลังชีวิตตอนกลางวัน %d%%
+EX|%d%% ARMOR, RESISTANCE BY DAY|เกราะและความต้านทานตอนกลางวัน %d%%
+EX|%d%% XP FROM KILLS|ค่าประสบการณ์จากการสังหาร %d%%
+EX|%d%% OF YOUR HEALTH|%d%% ของพลังชีวิต
+EX|%d%% stronger.|แรงขึ้น %d%%
+EX|%d%% harder.|แรงขึ้น %d%%
+EX|%d seconds.|%d วินาที
+EX|%d%% less gold.|ใช้ทองลดลง %d%%
+EX|%d%% more of each blow.|ป้องกันความเสียหายแต่ละครั้งเพิ่มขึ้น %d%%
+EX|%d%% less damage to you.|คุณได้รับความเสียหายลดลง %d%%
+EX|%d%% of hits, taking no damage.|หลบการโจมตีได้ %d%% โดยไม่เสียพลังชีวิต
+EX|%d hits are sure criticals.|โจมตีติดคริติคอลแน่นอน %d ครั้ง
+EX|%d%% harder on enemies below half health.|โจมตีศัตรูที่เหลือพลังชีวิตต่ำกว่าครึ่งแรงขึ้น %d%%
+EX|%d%% of it at once, once a minute.|ฟื้นทันที %d%% ได้หนึ่งครั้งต่อนาที

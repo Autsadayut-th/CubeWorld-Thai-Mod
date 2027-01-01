@@ -1,6 +1,12 @@
 # Cube World Thai Universal — review materials
 
-Nexus Mods file version 1. This is a source snapshot for review. The installer scripts require the Data directory from the distribution ZIP. The scripts and translation files were compared with the local release archive. No game executable, compiled mod, loader binary or saves are included.
+This source snapshot includes the Thai localization update for Cube World Retouch 1.1. The installer scripts require the Data directory from the distribution ZIP. No game executable, compiled mod, loader binary or saves are included. SHA256.txt and the original build comparison below refer to Nexus Mods file version 1.
+
+## Retouch 1.1 localization
+
+The update covers character selection, quests, skills and status effects, including tooltips assembled at runtime. Copy the rebuilt DLL to `Mods/ThaiMod.dll` and the two translation text files to `Mods/ThaiMod/` in an existing installation. Preserve spaces in the translation tables because some entries are sentence fragments.
+
+If the game has lost characters in a Thai player name, put the original spelling in `Mods/ThaiMod/player_names.txt` in UTF-8, one name per line. This optional local file affects display only.
 
 ## ThaiMod.dll
 
