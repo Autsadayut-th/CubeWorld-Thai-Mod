@@ -2,14 +2,28 @@
 
 ## [v1.2.1](https://github.com/Autsadayut-th/CubeWorld-Thai-Mod/releases/tag/v1.2.1)
 
-[ตัวติดตั้งเต็ม](https://github.com/Autsadayut-th/CubeWorld-Thai-Mod/releases/download/v1.2.1/CubeWorld-Thai-Setup-v1.2.1.exe) · [แพตช์สำหรับ v1.2.0](https://github.com/Autsadayut-th/CubeWorld-Thai-Mod/releases/download/v1.2.1/ThaiMod-Patch-v1.2.1.zip)
+[### [ดาวน์โหลด ZIP แบบลากวางครบชุด ไม่มี EXE](https://github.com/Autsadayut-th/CubeWorld-Thai-Mod/releases/download/v1.2.1/CubeWorld-Thai-v1.2.1-Manual.zip)
+
+ใช้ ZIP นี้ไฟล์เดียวได้ทั้งการติดตั้งใหม่และอัปเดต ปิดเกมก่อน หากใช้ R4 ให้คืนไฟล์เดิมก่อนติดตั้ง
+
+1. แตก ZIP นอกโฟลเดอร์เกม เลือก **Vanilla** สำหรับเกมหลักที่ยังไม่มีตัวโหลด หรือ **Retouch** สำหรับเกมที่ติดตั้ง Retouch 1.1 แล้ว ห้ามรวมสองชุด
+2. สำรองไฟล์ที่จะทับและ mods-settings.cwb แล้วลากทุกอย่าง **ข้างในโฟลเดอร์ที่เลือก** ไปวางข้าง CubeWorld.exe
+3. เปิดผ่าน Steam เลือก Yes หากเกมถามว่าจะโหลดม็อดหรือไม่ ตั้งภาษาเป็น English แล้วเปิดเกมใหม่ ดูวิธีถอนใน README-TH.txt
+
+Microsoft Defender สแกน ZIP และไฟล์ที่แตกแล้วไม่พบภัยคุกคาม ชุดนี้มี ThaiMod.dll และชุด Vanilla มี CubeModLoader 7.3 ผลสแกนนี้ครอบคลุมเฉพาะชุดลากวาง
+
+SHA-256 ของ ZIP  D6709FF5F0B011FDBAF04CE75D0530FF5EF9C9BDEE68B77A84B8551DEECCDA9D
+
+### ตัวเลือกอื่น
+
+ตัวติดตั้งเต็ม](https://github.com/Autsadayut-th/CubeWorld-Thai-Mod/releases/download/v1.2.1/CubeWorld-Thai-Setup-v1.2.1.exe) · [แพตช์สำหรับ v1.2.0](https://github.com/Autsadayut-th/CubeWorld-Thai-Mod/releases/download/v1.2.1/ThaiMod-Patch-v1.2.1.zip)
 
 เพิ่มการจดจำชื่อไทยตอนสร้างตัวละครและขยับชื่อให้พ้นเลขเลเวลบน HUD ชื่อเก่าที่เหลือเพียง ?? อาจกู้คืนไม่ได้ หากย้ายเครื่องให้เก็บไฟล์ Mods/ThaiMod/thai_names.tsv ไปพร้อมเซฟ
 
-- **ติดตั้งใหม่** ปิดเกม เปิด CubeWorld-Thai-Setup-v1.2.1.exe เลือกโฟลเดอร์ Cube World แล้วตั้งภาษาเกมเป็น English หากใช้ R4 ให้คืนไฟล์เดิมก่อน
+- **ติดตั้งด้วย EXE** ปิดเกม เปิด CubeWorld-Thai-Setup-v1.2.1.exe เลือกโฟลเดอร์ Cube World แล้วตั้งภาษาเกมเป็น English หากใช้ R4 ให้คืนไฟล์เดิมก่อน
 - **อัปเดตจาก v1.2.0** ปิดเกม สำรอง Mods/ThaiMod.dll แล้วแตก ThaiMod-Patch-v1.2.1.zip ลงโฟลเดอร์ที่มี CubeWorld.exe
 
-**ข้อควรทราบ** รุ่นนี้ยังไม่ได้ทดสอบในเกมหรือสแกนไวรัส ตัวติดตั้งไม่มีลายเซ็นดิจิทัล DLL รุ่นเก่าเคยถูกแจ้งเตือน 2 ค่าย ยังไม่ยืนยันสาเหตุ หากระบบแจ้งเตือนให้หยุดติดตั้งและอย่าปิดระบบป้องกัน
+**ข้อควรทราบ** ตัวติดตั้งไม่มีลายเซ็นดิจิทัล DLL รุ่นเก่าเคยถูกแจ้งเตือน 2 ค่าย ยังไม่ยืนยันสาเหตุ หากระบบแจ้งเตือนให้หยุดติดตั้งและอย่าปิดระบบป้องกัน
 
 ## รุ่นเดิม Universal Data R4
 
